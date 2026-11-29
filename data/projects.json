@@ -2,7 +2,7 @@
   "generated": "2026-11",
   "totals": {
     "repos": 121,
-    "stars": 367
+    "stars": 369
   },
   "languages": [
     {
@@ -1689,7 +1689,7 @@
       "cat": 2,
       "dex": 31,
       "dexLabel": "031",
-      "stars": 3,
+      "stars": 4,
       "forks": 1,
       "language": "Rust",
       "topics": [
@@ -1708,8 +1708,8 @@
       "poke": {
         "type1": "ghost",
         "type2": "fire",
-        "hp": 150,
-        "level": 32,
+        "hp": 160,
+        "level": 34,
         "rarity": "uncommon",
         "weakness": "dark",
         "moves": [
@@ -2160,7 +2160,7 @@
       "cat": 2,
       "dex": 40,
       "dexLabel": "040",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "language": "Rust",
       "topics": [
@@ -2179,18 +2179,18 @@
       "poke": {
         "type1": "grass",
         "type2": "fire",
-        "hp": 150,
-        "level": 30,
+        "hp": 160,
+        "level": 31,
         "rarity": "uncommon",
         "weakness": "fire",
         "moves": [
           {
             "name": "comics",
-            "dmg": 80
+            "dmg": 90
           },
           {
             "name": "image to video",
-            "dmg": 50
+            "dmg": 60
           }
         ],
         "sprite": [
