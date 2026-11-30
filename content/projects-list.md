@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 121 dépôts publics · ⭐ 369 étoiles**
+**📦 123 dépôts publics · ⭐ 375 étoiles**
 
 ---
 
@@ -182,6 +182,13 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — Mes stars GitHub, triées et mises à jour chaque jour par starsmith. · [démo](https://maxgfr.github.io/awesome-stars/)
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Tap Homebrew pour mes outils CLI.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Code source du site d'un écrivain. · [site](https://www.michelgolfier.fr)
+
+---
+
+## 🆕 Non classés
+
+- **[neoteny](https://github.com/maxgfr/neoteny)** — Poucet: a small language model that keeps learning as it lives — episodic pebbles by day, a nightly fold into its weights, a parent it outgrows. Runs in the browser (GGUF + WASM).
+- **[webslm](https://github.com/maxgfr/webslm)** — Run small LLMs and VLMs in the browser from original Hugging Face checkpoints, on WebGPU or the CPU (Rust + WebAssembly)
 
 ---
 

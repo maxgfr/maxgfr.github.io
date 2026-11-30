@@ -1,8 +1,8 @@
 {
   "generated": "2026-11",
   "totals": {
-    "repos": 121,
-    "stars": 369
+    "repos": 123,
+    "stars": 375
   },
   "languages": [
     {
@@ -15,11 +15,15 @@
     },
     {
       "name": "Rust",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Shell",
       "count": 10
+    },
+    {
+      "name": "Python",
+      "count": 2
     },
     {
       "name": "Go",
@@ -27,10 +31,6 @@
     },
     {
       "name": "HTML",
-      "count": 1
-    },
-    {
-      "name": "Python",
       "count": 1
     },
     {
@@ -93,6 +93,11 @@
       "fr": "🧩 Autres",
       "en": "🧩 Other",
       "slug": "other"
+    },
+    {
+      "fr": "🆕 Non classés",
+      "en": "🆕 Uncategorized",
+      "slug": "uncategorized"
     }
   ],
   "repos": [
@@ -631,7 +636,7 @@
       "cat": 0,
       "dex": 11,
       "dexLabel": "011",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "JavaScript",
       "topics": [
@@ -650,18 +655,18 @@
       "poke": {
         "type1": "dark",
         "type2": "electric",
-        "hp": 130,
-        "level": 27,
+        "hp": 140,
+        "level": 28,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
           {
             "name": "crypto",
-            "dmg": 30
+            "dmg": 40
           },
           {
             "name": "etf",
-            "dmg": 30
+            "dmg": 40
           }
         ],
         "sprite": [
@@ -952,7 +957,7 @@
       "cat": 1,
       "dex": 17,
       "dexLabel": "017",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "language": "TypeScript",
       "topics": [
@@ -971,18 +976,18 @@
       "poke": {
         "type1": "dragon",
         "type2": "water",
-        "hp": 130,
-        "level": 27,
+        "hp": 140,
+        "level": 29,
         "rarity": "uncommon",
         "weakness": "ice",
         "moves": [
           {
             "name": "call graph",
-            "dmg": 60
+            "dmg": 70
           },
           {
             "name": "code index",
-            "dmg": 70
+            "dmg": 80
           }
         ],
         "sprite": [
@@ -1689,7 +1694,7 @@
       "cat": 2,
       "dex": 31,
       "dexLabel": "031",
-      "stars": 4,
+      "stars": 5,
       "forks": 1,
       "language": "Rust",
       "topics": [
@@ -1708,8 +1713,8 @@
       "poke": {
         "type1": "ghost",
         "type2": "fire",
-        "hp": 160,
-        "level": 34,
+        "hp": 170,
+        "level": 35,
         "rarity": "uncommon",
         "weakness": "dark",
         "moves": [
@@ -2160,7 +2165,7 @@
       "cat": 2,
       "dex": 40,
       "dexLabel": "040",
-      "stars": 3,
+      "stars": 5,
       "forks": 0,
       "language": "Rust",
       "topics": [
@@ -2179,8 +2184,8 @@
       "poke": {
         "type1": "grass",
         "type2": "fire",
-        "hp": 160,
-        "level": 31,
+        "hp": 180,
+        "level": 34,
         "rarity": "uncommon",
         "weakness": "fire",
         "moves": [
@@ -5047,8 +5052,8 @@
       "cat": 5,
       "dex": 94,
       "dexLabel": "094",
-      "stars": 0,
-      "forks": 0,
+      "stars": 1,
+      "forks": 1,
       "language": "TypeScript",
       "topics": [
         "canvas",
@@ -5066,18 +5071,18 @@
       "poke": {
         "type1": "dragon",
         "type2": "water",
-        "hp": 80,
-        "level": 16,
+        "hp": 100,
+        "level": 20,
         "rarity": "common",
         "weakness": "ice",
         "moves": [
           {
             "name": "mini games",
-            "dmg": 50
+            "dmg": 60
           },
           {
             "name": "multiplayer",
-            "dmg": 40
+            "dmg": 50
           }
         ],
         "sprite": [
@@ -6539,6 +6544,84 @@
           "M2 0h1v1h-1zM9 0h1v1h-1zM2 1h3v1h-3zM7 1h3v1h-3zM2 2h8v1h-8zM1 3h10v1h-10zM5 5h2v1h-2z",
           "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h4v1h-4zM7 5h4v1h-4zM2 6h3v1h-3zM7 6h3v1h-3zM1 7h10v1h-10zM1 8h10v1h-10z",
           "M2 9h8v1h-8zM2 10h8v1h-8zM2 11h2v1h-2zM8 11h2v1h-2z"
+        ]
+      }
+    },
+    {
+      "name": "neoteny",
+      "url": "https://github.com/maxgfr/neoteny",
+      "home": null,
+      "homeLabel": null,
+      "desc": {
+        "fr": "Poucet: a small language model that keeps learning as it lives — episodic pebbles by day, a nightly fold into its weights, a parent it outgrows. Runs in the browser (GGUF + WASM).",
+        "en": "Poucet: a small language model that keeps learning as it lives — episodic pebbles by day, a nightly fold into its weights, a parent it outgrows. Runs in the browser (GGUF + WASM)."
+      },
+      "cat": 11,
+      "dex": 122,
+      "dexLabel": "122",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "created": "2026-11",
+      "pushed": "2026-11",
+      "license": "Apache-2.0",
+      "poke": {
+        "type1": "grass",
+        "type2": null,
+        "hp": 70,
+        "level": 15,
+        "rarity": "common",
+        "weakness": "fire",
+        "moves": [
+          {
+            "name": "Python",
+            "dmg": 60
+          }
+        ],
+        "sprite": [
+          "M3 3h6v1h-6z",
+          "M2 4h8v1h-8zM1 5h2v1h-2zM4 5h4v1h-4zM9 5h2v1h-2zM1 6h2v1h-2zM4 6h4v1h-4zM9 6h2v1h-2zM0 7h5v1h-5zM7 7h5v1h-5zM0 8h12v1h-12z",
+          "M0 9h12v1h-12zM0 10h12v1h-12zM1 11h4v1h-4zM7 11h4v1h-4z"
+        ]
+      }
+    },
+    {
+      "name": "webslm",
+      "url": "https://github.com/maxgfr/webslm",
+      "home": null,
+      "homeLabel": null,
+      "desc": {
+        "fr": "Run small LLMs and VLMs in the browser from original Hugging Face checkpoints, on WebGPU or the CPU (Rust + WebAssembly)",
+        "en": "Run small LLMs and VLMs in the browser from original Hugging Face checkpoints, on WebGPU or the CPU (Rust + WebAssembly)"
+      },
+      "cat": 11,
+      "dex": 123,
+      "dexLabel": "123",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [],
+      "created": "2026-11",
+      "pushed": "2026-11",
+      "license": "MIT",
+      "poke": {
+        "type1": "fire",
+        "type2": null,
+        "hp": 50,
+        "level": 10,
+        "rarity": "common",
+        "weakness": "water",
+        "moves": [
+          {
+            "name": "Rust",
+            "dmg": 40
+          }
+        ],
+        "sprite": [
+          "M4 0h1v1h-1zM7 0h1v1h-1zM3 1h2v1h-2zM7 1h2v1h-2zM3 2h2v1h-2zM7 2h2v1h-2zM2 3h8v1h-8zM4 6h1v1h-1zM7 6h1v1h-1zM4 7h4v1h-4zM4 8h4v1h-4zM2 9h1v1h-1zM9 9h1v1h-1z",
+          "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h2v1h-2zM4 5h4v1h-4zM9 5h2v1h-2zM2 6h2v1h-2zM8 6h2v1h-2zM2 7h2v1h-2zM8 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2zM4 9h4v1h-4z",
+          "M3 9h1v1h-1zM8 9h1v1h-1zM2 10h3v1h-3zM7 10h3v1h-3zM2 11h2v1h-2zM8 11h2v1h-2z"
         ]
       }
     }

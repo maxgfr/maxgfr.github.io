@@ -2,7 +2,7 @@
 title = "Projets open source"
 +++
 
-Mes 121 dépôts publics, totalisant 369 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 123 dépôts publics, totalisant 375 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -10,6 +10,7 @@ Mes 121 dépôts publics, totalisant 369 étoiles — [github.com/maxgfr](https:
 - **[construct](https://github.com/maxgfr/construct)** — Transforme une idée produit en cahier des charges réalisable (SRD/PRD).
 - **[ultrasearch](https://github.com/maxgfr/ultrasearch)** — Recherche web sans clé d'API, livrée en rapport aux sources vérifiées.
 - **[ultrasec](https://github.com/maxgfr/ultrasec)** — Agent d'audit de sécurité qui suit les failles entre fichiers et vérifie…
+- **[ultrastock](https://github.com/maxgfr/ultrastock)** — Copilote d'investissement pour agents : actions, ETF, crypto, chiffres…
 - **[skills](https://github.com/maxgfr/skills)** — Mes skills d'agent, qui changent sa façon de travailler. Installation : `npx…
 - **[ultradoc](https://github.com/maxgfr/ultradoc)** — Questions-réponses sourcées et docs de référence pour tout projet open…
 - **[ultraeval](https://github.com/maxgfr/ultraeval)** — Évalue une skill ou un codebase et sort des constats sourcés avec un backlog…
@@ -17,7 +18,6 @@ Mes 121 dépôts publics, totalisant 369 étoiles — [github.com/maxgfr](https:
 - **[ultrai18n](https://github.com/maxgfr/ultrai18n)** — Trouve, traduit et vérifie toutes les chaînes visibles d'un dépôt, avec des…
 - **[ultraindex](https://github.com/maxgfr/ultraindex)** — Indexe un très gros dépôt en encyclopédie navigable par l'IA.
 - **[ultraprospect](https://github.com/maxgfr/ultraprospect)** — Transforme un lieu en liste de prospects sourcée. Sans clé d'API.
-- **[ultrastock](https://github.com/maxgfr/ultrastock)** — Copilote d'investissement pour agents : actions, ETF, crypto, chiffres…
 - **[ultraview](https://github.com/maxgfr/ultraview)** — Vois ton app au lieu de lire son code : une carte sourcée que tu peux…
 - **[ultrawatch](https://github.com/maxgfr/ultrawatch)** — Permet à un agent de regarder des vidéos : transcriptions et images…
 
@@ -44,8 +44,8 @@ Mes 121 dépôts publics, totalisant 369 étoiles — [github.com/maxgfr](https:
 
 - **[brutifi](https://github.com/maxgfr/brutifi)** — Outil de test de sécurité WiFi en Rust, pour l'apprentissage et les audits…
 - **[andro](https://github.com/maxgfr/andro)** — Lance des applis Android depuis le terminal macOS sur un émulateur jetable…
-- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scanne les projets JS à la recherche de paquets npm vulnérables.
 - **[manga-anim](https://github.com/maxgfr/manga-anim)** — Transforme des planches de manga en vidéos narrées, en local sur Apple…
+- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scanne les projets JS à la recherche de paquets npm vulnérables.
 - **[leboncoin-cdp](https://github.com/maxgfr/leboncoin-cdp)** — Publie et gère tes annonces Leboncoin depuis du markdown, sans détection de…
 - **[subtool](https://github.com/maxgfr/subtool)** — CLI tout-en-un pour les sous-titres : télécharger, traduire, convertir…
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Script Bash qui surveille API et sites web et prévient en cas de changement.
@@ -113,8 +113,8 @@ Mes 121 dépôts publics, totalisant 369 étoiles — [github.com/maxgfr](https:
 
 ### 🎮 Jeux
 
-- **[terravia](https://github.com/maxgfr/terravia)** — RPG de capture de créatures dans un monde procédural, dans le navigateur.
 - **[versus](https://github.com/maxgfr/versus)** — 100+ mini-jeux à deux, face à face sur un seul téléphone.
+- **[terravia](https://github.com/maxgfr/terravia)** — RPG de capture de créatures dans un monde procédural, dans le navigateur.
 
 ### 📈 Trading & finance
 
@@ -157,4 +157,9 @@ Mes 121 dépôts publics, totalisant 369 étoiles — [github.com/maxgfr](https:
 - **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — Mes stars GitHub, triées et mises à jour chaque jour par starsmith.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Code source du site d'un écrivain.
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Tap Homebrew pour mes outils CLI.
+
+### 🆕 Non classés
+
+- **[neoteny](https://github.com/maxgfr/neoteny)** — Poucet: a small language model that keeps learning as it lives — episodic…
+- **[webslm](https://github.com/maxgfr/webslm)** — Run small LLMs and VLMs in the browser from original Hugging Face…
 
