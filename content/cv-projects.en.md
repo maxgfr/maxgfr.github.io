@@ -36,6 +36,7 @@ My 123 public repositories, totalling 375 stars — [github.com/maxgfr](https://
 - **[codexify](https://github.com/maxgfr/codexify)** — Companion toolbox for Codex: model profiles, notifications, backups (Rust).
 - **[git-pilot](https://github.com/maxgfr/git-pilot)** — AI git automation: commits, conflict resolution and rebase. Pure Bash.
 - **[git-recap](https://github.com/maxgfr/git-recap)** — Monthly commit recap with AI summaries.
+- **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser.
 - **[scopelet](https://github.com/maxgfr/scopelet)** — Rust CLI skill that filters evidence locally before it reaches the model…
 - **[termrevive](https://github.com/maxgfr/termrevive)** — Restores your terminal sessions and coding agents after a reboot, on macOS…
 - **[webindex](https://github.com/maxgfr/webindex)** — Turns any URL, document or video into clean, citable text, as a CLI and MCP…
@@ -138,6 +139,7 @@ My 123 public repositories, totalling 375 stars — [github.com/maxgfr](https://
 - **[ts-essentials-functions](https://github.com/maxgfr/ts-essentials-functions)** — Essential zero-dependency TypeScript helpers.
 - **[regressio](https://github.com/maxgfr/regressio)** — Zero-dependency TypeScript regression and stats library, with a Rust/WASM…
 - **[rn-simple-modal](https://github.com/maxgfr/rn-simple-modal)** — Lightweight React Native modal.
+- **[webslm](https://github.com/maxgfr/webslm)** — Runs small Hugging Face language models in the browser, Node or a server…
 
 ### ⚙️ GitHub Actions
 
@@ -157,9 +159,4 @@ My 123 public repositories, totalling 375 stars — [github.com/maxgfr](https://
 - **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — My GitHub stars, sorted and rebuilt daily by starsmith.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Source of a writer's website.
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Homebrew tap for my CLI tools.
-
-### 🆕 Uncategorized
-
-- **[neoteny](https://github.com/maxgfr/neoteny)** — Poucet: a small language model that keeps learning as it lives — episodic…
-- **[webslm](https://github.com/maxgfr/webslm)** — Run small LLMs and VLMs in the browser from original Hugging Face…
 

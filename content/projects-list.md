@@ -30,6 +30,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 🤖 IA & outils de dev
 
+- **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur.
 - **[feelc](https://github.com/maxgfr/feelc)** — Moteur de règles métier en Go : un LLM écrit les règles, le moteur les prouve et les exécute. · [démo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://maxgfr.github.io/nuee/)
 - **[codeindex](https://github.com/maxgfr/codeindex)** — Indexeur de dépôt zéro-dépendance : symboles, imports et graphe de liens, en CLI et serveur MCP. · [démo](https://maxgfr.github.io/codeindex/)
@@ -144,6 +145,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 📦 Bibliothèques npm & utilitaires
 
+- **[webslm](https://github.com/maxgfr/webslm)** — Fait tourner de petits modèles de langage Hugging Face dans le navigateur, Node ou un serveur (Rust/WASM). · [démo](https://maxgfr.github.io/webslm)
 - **[regressio](https://github.com/maxgfr/regressio)** — Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur Rust/WASM. · [démo](https://maxgfr.github.io/regressio/)
 - **[similarities](https://github.com/maxgfr/similarities)** — Trouve les similarités entre tableaux. · [npm](https://www.npmjs.com/package/similarities)
 - **[condorcet-winner](https://github.com/maxgfr/condorcet-winner)** — Algorithme de vote de Condorcet en TypeScript. · [npm](https://www.npmjs.com/package/condorcet-winner)
@@ -182,13 +184,6 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — Mes stars GitHub, triées et mises à jour chaque jour par starsmith. · [démo](https://maxgfr.github.io/awesome-stars/)
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Tap Homebrew pour mes outils CLI.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Code source du site d'un écrivain. · [site](https://www.michelgolfier.fr)
-
----
-
-## 🆕 Non classés
-
-- **[neoteny](https://github.com/maxgfr/neoteny)** — Poucet: a small language model that keeps learning as it lives — episodic pebbles by day, a nightly fold into its weights, a parent it outgrows. Runs in the browser (GGUF + WASM).
-- **[webslm](https://github.com/maxgfr/webslm)** — Run small LLMs and VLMs in the browser from original Hugging Face checkpoints, on WebGPU or the CPU (Rust + WebAssembly)
 
 ---
 
