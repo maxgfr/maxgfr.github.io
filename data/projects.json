@@ -177,7 +177,7 @@
         "grounded-generation"
       ],
       "created": "2026-06",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "rock",
@@ -281,7 +281,7 @@
         "code-navigation"
       ],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "rock",
@@ -333,7 +333,7 @@
         "research"
       ],
       "created": "2026-06",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "psychic",
@@ -385,7 +385,7 @@
         "log-analysis"
       ],
       "created": "2026-06",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -437,7 +437,7 @@
         "supply-chain"
       ],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -645,7 +645,7 @@
         "fundamental-analysis"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -697,7 +697,7 @@
         "greenfield"
       ],
       "created": "2026-06",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "rock",
@@ -801,7 +801,7 @@
         "subagents"
       ],
       "created": "2026-07",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "psychic",
@@ -1057,7 +1057,7 @@
         "typescript"
       ],
       "created": "2026-08",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fairy",
@@ -1268,7 +1268,7 @@
         "llm"
       ],
       "created": "2026-08",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -1372,7 +1372,7 @@
         "iterm2"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -1635,7 +1635,7 @@
         "zod"
       ],
       "created": "2026-04",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -1690,7 +1690,7 @@
         "machine-learning"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "Apache-2.0",
       "poke": {
         "type1": "dragon",
@@ -2267,7 +2267,7 @@
         "wasm"
       ],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "Apache-2.0",
       "poke": {
         "type1": "fighting",
@@ -3343,7 +3343,7 @@
         "sync"
       ],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "grass",
@@ -5155,7 +5155,7 @@
         "stock-screener"
       ],
       "created": "2026-07",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ground",
@@ -5361,21 +5361,34 @@
       "stars": 0,
       "forks": 0,
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "ai-sdk",
+        "cli",
+        "huggingface",
+        "inference",
+        "llm",
+        "local-llm",
+        "lora",
+        "on-device-ai"
+      ],
       "created": "2026-11",
       "pushed": "2026-12",
       "license": "MIT",
       "poke": {
-        "type1": "fire",
-        "type2": null,
-        "hp": 40,
-        "level": 8,
+        "type1": "fighting",
+        "type2": "fire",
+        "hp": 140,
+        "level": 28,
         "rarity": "common",
-        "weakness": "water",
+        "weakness": "psychic",
         "moves": [
           {
-            "name": "Rust",
-            "dmg": 40
+            "name": "lora",
+            "dmg": 60
+          },
+          {
+            "name": "on device ai",
+            "dmg": 30
           }
         ],
         "sprite": [
