@@ -2,13 +2,13 @@
 title = "Projets open source"
 +++
 
-Mes 123 dépôts publics, totalisant 375 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 123 dépôts publics, totalisant 377 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
 - **[reconstruct](https://github.com/maxgfr/reconstruct)** — Analyse un dépôt et rédige les PRD pour le reconstruire de zéro.
-- **[construct](https://github.com/maxgfr/construct)** — Transforme une idée produit en cahier des charges réalisable (SRD/PRD).
 - **[ultrasearch](https://github.com/maxgfr/ultrasearch)** — Recherche web sans clé d'API, livrée en rapport aux sources vérifiées.
+- **[construct](https://github.com/maxgfr/construct)** — Transforme une idée produit en cahier des charges réalisable (SRD/PRD).
 - **[ultrasec](https://github.com/maxgfr/ultrasec)** — Agent d'audit de sécurité qui suit les failles entre fichiers et vérifie…
 - **[ultrastock](https://github.com/maxgfr/ultrastock)** — Copilote d'investissement pour agents : actions, ETF, crypto, chiffres…
 - **[skills](https://github.com/maxgfr/skills)** — Mes skills d'agent, qui changent sa façon de travailler. Installation : `npx…

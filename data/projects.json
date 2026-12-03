@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 123,
-    "stars": 375
+    "stars": 377
   },
   "languages": [
     {
@@ -125,7 +125,7 @@
         "skills"
       ],
       "created": "2026-08",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "psychic",
@@ -229,7 +229,7 @@
         "codebase"
       ],
       "created": "2026-06",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "rock",
@@ -319,7 +319,7 @@
       "cat": 0,
       "dex": 5,
       "dexLabel": "005",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "JavaScript",
       "topics": [
@@ -338,18 +338,18 @@
       "poke": {
         "type1": "psychic",
         "type2": "electric",
-        "hp": 110,
-        "level": 24,
-        "rarity": "common",
+        "hp": 120,
+        "level": 26,
+        "rarity": "uncommon",
         "weakness": "dark",
         "moves": [
           {
             "name": "deep research",
-            "dmg": 50
+            "dmg": 60
           },
           {
             "name": "literature review",
-            "dmg": 50
+            "dmg": 60
           }
         ],
         "sprite": [
@@ -489,7 +489,7 @@
         "internationalization"
       ],
       "created": "2026-07",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fairy",
@@ -541,7 +541,7 @@
         "lead-generation"
       ],
       "created": "2026-08",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "psychic",
@@ -593,7 +593,7 @@
         "skills-sh"
       ],
       "created": "2026-09",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "psychic",
@@ -749,7 +749,7 @@
         "developer-tools"
       ],
       "created": "2026-06",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "rock",
@@ -842,21 +842,34 @@
       "stars": 0,
       "forks": 0,
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "catastrophic-forgetting",
+        "continual-learning",
+        "episodic-memory",
+        "gguf",
+        "huggingface",
+        "in-browser",
+        "lifelong-learning",
+        "llama"
+      ],
       "created": "2026-11",
       "pushed": "2026-12",
       "license": "Apache-2.0",
       "poke": {
-        "type1": "grass",
-        "type2": null,
-        "hp": 30,
-        "level": 7,
+        "type1": "bug",
+        "type2": "grass",
+        "hp": 130,
+        "level": 27,
         "rarity": "common",
-        "weakness": "fire",
+        "weakness": "flying",
         "moves": [
           {
-            "name": "Python",
-            "dmg": 60
+            "name": "catastrophic forgetting",
+            "dmg": 10
+          },
+          {
+            "name": "continual learning",
+            "dmg": 40
           }
         ],
         "sprite": [
@@ -950,7 +963,7 @@
         "webgpu"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "Apache-2.0",
       "poke": {
         "type1": "fairy",
@@ -1109,7 +1122,7 @@
         "copilot"
       ],
       "created": "2026-04",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ghost",
@@ -1161,7 +1174,7 @@
         "dlp"
       ],
       "created": "2026-07",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -1216,7 +1229,7 @@
         "codex"
       ],
       "created": "2026-09",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -1780,7 +1793,7 @@
       "cat": 2,
       "dex": 33,
       "dexLabel": "033",
-      "stars": 53,
+      "stars": 54,
       "forks": 4,
       "language": "Rust",
       "topics": [
@@ -2002,7 +2015,7 @@
         "ecommerce-monitoring"
       ],
       "created": "2026-02",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "steel",
@@ -2423,7 +2436,7 @@
         "scraping"
       ],
       "created": "2022-03",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ghost",
@@ -2863,7 +2876,7 @@
         "league"
       ],
       "created": "2026-07",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -3028,7 +3041,7 @@
         "i18n"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4783,7 +4796,7 @@
         "project-management"
       ],
       "created": "2026-08",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "electric",
@@ -4994,7 +5007,7 @@
       "language": "TypeScript",
       "topics": [],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": null,
       "poke": {
         "type1": "water",

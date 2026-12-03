@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 123 dépôts publics · ⭐ 375 étoiles**
+**📦 123 dépôts publics · ⭐ 377 étoiles**
 
 ---
 
