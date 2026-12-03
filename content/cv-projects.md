@@ -2,7 +2,7 @@
 title = "Projets open source"
 +++
 
-Mes 123 dépôts publics, totalisant 377 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 124 dépôts publics, totalisant 376 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -137,6 +137,7 @@ Mes 123 dépôts publics, totalisant 377 étoiles — [github.com/maxgfr](https:
 - **[node-simple-context](https://github.com/maxgfr/node-simple-context)** — Contexte minimaliste pour Node, inspiré de React Context.
 - **[react-essentials-functions](https://github.com/maxgfr/react-essentials-functions)** — Hooks et composants React utiles.
 - **[ts-essentials-functions](https://github.com/maxgfr/ts-essentials-functions)** — Fonctions TypeScript essentielles, zéro-dépendance.
+- **[pqbox](https://github.com/maxgfr/pqbox)** — Chiffrement et signatures post-quantiques pour Rust, Python et JS.
 - **[regressio](https://github.com/maxgfr/regressio)** — Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur…
 - **[rn-simple-modal](https://github.com/maxgfr/rn-simple-modal)** — Modale React Native légère.
 - **[webslm](https://github.com/maxgfr/webslm)** — Fait tourner de petits modèles de langage Hugging Face dans le navigateur…

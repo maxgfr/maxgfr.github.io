@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 123 public repositories, totalling 377 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 124 public repositories, totalling 376 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -137,6 +137,7 @@ My 123 public repositories, totalling 377 stars — [github.com/maxgfr](https://
 - **[node-simple-context](https://github.com/maxgfr/node-simple-context)** — Minimal context for Node, inspired by React Context.
 - **[react-essentials-functions](https://github.com/maxgfr/react-essentials-functions)** — Useful React hooks and components.
 - **[ts-essentials-functions](https://github.com/maxgfr/ts-essentials-functions)** — Essential zero-dependency TypeScript helpers.
+- **[pqbox](https://github.com/maxgfr/pqbox)** — Post-quantum encryption and signatures for Rust, Python and JS.
 - **[regressio](https://github.com/maxgfr/regressio)** — Zero-dependency TypeScript regression and stats library, with a Rust/WASM…
 - **[rn-simple-modal](https://github.com/maxgfr/rn-simple-modal)** — Lightweight React Native modal.
 - **[webslm](https://github.com/maxgfr/webslm)** — Runs small Hugging Face language models in the browser, Node or a server…

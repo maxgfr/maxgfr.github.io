@@ -1,8 +1,8 @@
 {
   "generated": "2026-12",
   "totals": {
-    "repos": 123,
-    "stars": 377
+    "repos": 124,
+    "stars": 376
   },
   "languages": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "name": "Rust",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Shell",
@@ -1593,7 +1593,7 @@
         "gemini"
       ],
       "created": "2026-03",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "rock",
@@ -5154,7 +5154,7 @@
       "cat": 6,
       "dex": 96,
       "dexLabel": "096",
-      "stars": 12,
+      "stars": 11,
       "forks": 0,
       "language": "Python",
       "topics": [
@@ -5173,8 +5173,8 @@
       "poke": {
         "type1": "ground",
         "type2": "grass",
-        "hp": 200,
-        "level": 37,
+        "hp": 190,
+        "level": 35,
         "rarity": "rare",
         "weakness": "water",
         "moves": [
@@ -5412,6 +5412,58 @@
       }
     },
     {
+      "name": "pqbox",
+      "url": "https://github.com/maxgfr/pqbox",
+      "home": null,
+      "homeLabel": null,
+      "desc": {
+        "fr": "Chiffrement et signatures post-quantiques pour Rust, Python et JS.",
+        "en": "Post-quantum encryption and signatures for Rust, Python and JS."
+      },
+      "cat": 7,
+      "dex": 101,
+      "dexLabel": "101",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "classic-mceliece",
+        "crates-io",
+        "cryptography",
+        "dilithium",
+        "fips-203",
+        "hybrid-encryption",
+        "javascript",
+        "kyber"
+      ],
+      "created": "2026-12",
+      "pushed": "2026-12",
+      "license": "MIT",
+      "poke": {
+        "type1": "dark",
+        "type2": "fire",
+        "hp": 130,
+        "level": 25,
+        "rarity": "common",
+        "weakness": "fighting",
+        "moves": [
+          {
+            "name": "classic mceliece",
+            "dmg": 40
+          },
+          {
+            "name": "crates io",
+            "dmg": 10
+          }
+        ],
+        "sprite": [
+          "M2 0h1v1h-1zM4 0h1v1h-1zM7 0h1v1h-1zM9 0h1v1h-1zM3 1h2v1h-2zM7 1h2v1h-2zM2 2h8v1h-8zM2 3h8v1h-8zM4 6h1v1h-1zM7 6h1v1h-1zM4 7h4v1h-4zM4 8h4v1h-4z",
+          "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h2v1h-2zM4 5h4v1h-4zM9 5h2v1h-2zM2 6h2v1h-2zM8 6h2v1h-2zM2 7h2v1h-2zM8 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2zM4 9h4v1h-4z",
+          "M1 9h3v1h-3zM8 9h3v1h-3zM2 10h8v1h-8zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h1v1h-1zM9 11h2v1h-2z"
+        ]
+      }
+    },
+    {
       "name": "regressio",
       "url": "https://github.com/maxgfr/regressio",
       "home": "https://maxgfr.github.io/regressio/",
@@ -5424,8 +5476,8 @@
         "en": "Zero-dependency TypeScript regression and stats library, with a Rust/WASM engine."
       },
       "cat": 7,
-      "dex": 101,
-      "dexLabel": "101",
+      "dex": 102,
+      "dexLabel": "102",
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
@@ -5479,8 +5531,8 @@
         "en": "Find similarities between arrays."
       },
       "cat": 7,
-      "dex": 102,
-      "dexLabel": "102",
+      "dex": 103,
+      "dexLabel": "103",
       "stars": 2,
       "forks": 1,
       "language": "TypeScript",
@@ -5534,8 +5586,8 @@
         "en": "Condorcet voting algorithm in TypeScript."
       },
       "cat": 7,
-      "dex": 103,
-      "dexLabel": "103",
+      "dex": 104,
+      "dexLabel": "104",
       "stars": 2,
       "forks": 0,
       "language": "TypeScript",
@@ -5589,8 +5641,8 @@
         "en": "Check whether a dataset follows Benford's law."
       },
       "cat": 7,
-      "dex": 104,
-      "dexLabel": "104",
+      "dex": 105,
+      "dexLabel": "105",
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
@@ -5643,8 +5695,8 @@
         "en": "Helpers for Gaussian calculations."
       },
       "cat": 7,
-      "dex": 105,
-      "dexLabel": "105",
+      "dex": 106,
+      "dexLabel": "106",
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
@@ -5698,8 +5750,8 @@
         "en": "Minimal context for Node, inspired by React Context."
       },
       "cat": 7,
-      "dex": 106,
-      "dexLabel": "106",
+      "dex": 107,
+      "dexLabel": "107",
       "stars": 1,
       "forks": 1,
       "language": "TypeScript",
@@ -5753,8 +5805,8 @@
         "en": "Useful React hooks and components."
       },
       "cat": 7,
-      "dex": 107,
-      "dexLabel": "107",
+      "dex": 108,
+      "dexLabel": "108",
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
@@ -5804,8 +5856,8 @@
         "en": "Essential zero-dependency TypeScript helpers."
       },
       "cat": 7,
-      "dex": 108,
-      "dexLabel": "108",
+      "dex": 109,
+      "dexLabel": "109",
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
@@ -5857,8 +5909,8 @@
         "en": "Fixes date parsing in React Native on Android."
       },
       "cat": 7,
-      "dex": 109,
-      "dexLabel": "109",
+      "dex": 110,
+      "dexLabel": "110",
       "stars": 2,
       "forks": 0,
       "language": "TypeScript",
@@ -5912,8 +5964,8 @@
         "en": "Lightweight React Native modal."
       },
       "cat": 7,
-      "dex": 110,
-      "dexLabel": "110",
+      "dex": 111,
+      "dexLabel": "111",
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
@@ -5965,8 +6017,8 @@
         "en": "Store large data in React Native async-storage."
       },
       "cat": 7,
-      "dex": 111,
-      "dexLabel": "111",
+      "dex": 112,
+      "dexLabel": "112",
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
@@ -6020,8 +6072,8 @@
         "en": "See who unfollowed you on Instagram."
       },
       "cat": 7,
-      "dex": 112,
-      "dexLabel": "112",
+      "dex": 113,
+      "dexLabel": "113",
       "stars": 10,
       "forks": 1,
       "language": "TypeScript",
@@ -6075,8 +6127,8 @@
         "en": "Unofficial Node SDK for api-money.com."
       },
       "cat": 7,
-      "dex": 113,
-      "dexLabel": "113",
+      "dex": 114,
+      "dexLabel": "114",
       "stars": 3,
       "forks": 0,
       "language": "TypeScript",
@@ -6127,8 +6179,8 @@
         "en": "Runs a coding agent (OpenCode, Codex, Pi, OpenClaw) in GitHub Actions, with any model and any skill."
       },
       "cat": 8,
-      "dex": 114,
-      "dexLabel": "114",
+      "dex": 115,
+      "dexLabel": "115",
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
@@ -6182,8 +6234,8 @@
         "en": "Turns your GitHub stars into an awesome list sorted by AI, with a searchable site."
       },
       "cat": 8,
-      "dex": 115,
-      "dexLabel": "115",
+      "dex": 116,
+      "dexLabel": "116",
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
@@ -6235,8 +6287,8 @@
         "en": "GitHub Action to change a value in a JSON file."
       },
       "cat": 8,
-      "dex": 116,
-      "dexLabel": "116",
+      "dex": 117,
+      "dexLabel": "117",
       "stars": 7,
       "forks": 1,
       "language": "TypeScript",
@@ -6290,8 +6342,8 @@
         "en": "GitHub Action to commit and push a file."
       },
       "cat": 8,
-      "dex": 117,
-      "dexLabel": "117",
+      "dex": 118,
+      "dexLabel": "118",
       "stars": 3,
       "forks": 0,
       "language": "TypeScript",
@@ -6344,8 +6396,8 @@
         "en": "GitHub Action to manage deployments across environments."
       },
       "cat": 8,
-      "dex": 118,
-      "dexLabel": "118",
+      "dex": 119,
+      "dexLabel": "119",
       "stars": 2,
       "forks": 0,
       "language": "TypeScript",
@@ -6396,8 +6448,8 @@
         "en": "Minimal TypeScript + SWC starter for CJS and ESM packages."
       },
       "cat": 9,
-      "dex": 119,
-      "dexLabel": "119",
+      "dex": 120,
+      "dexLabel": "120",
       "stars": 32,
       "forks": 4,
       "language": "TypeScript",
@@ -6451,8 +6503,8 @@
         "en": "Minimal TypeScript + SWC starter for React component libraries."
       },
       "cat": 9,
-      "dex": 120,
-      "dexLabel": "120",
+      "dex": 121,
+      "dexLabel": "121",
       "stars": 3,
       "forks": 0,
       "language": "JavaScript",
@@ -6506,8 +6558,8 @@
         "en": "My GitHub stars, sorted and rebuilt daily by starsmith."
       },
       "cat": 10,
-      "dex": 121,
-      "dexLabel": "121",
+      "dex": 122,
+      "dexLabel": "122",
       "stars": 23,
       "forks": 3,
       "language": null,
@@ -6554,8 +6606,8 @@
         "en": "Homebrew tap for my CLI tools."
       },
       "cat": 10,
-      "dex": 122,
-      "dexLabel": "122",
+      "dex": 123,
+      "dexLabel": "123",
       "stars": 1,
       "forks": 0,
       "language": "Ruby",
@@ -6607,8 +6659,8 @@
         "en": "Source of a writer's website."
       },
       "cat": 10,
-      "dex": 123,
-      "dexLabel": "123",
+      "dex": 124,
+      "dexLabel": "124",
       "stars": 2,
       "forks": 0,
       "language": "JavaScript",
