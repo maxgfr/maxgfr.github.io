@@ -736,7 +736,7 @@
       "dex": 13,
       "dexLabel": "013",
       "stars": 7,
-      "forks": 0,
+      "forks": 1,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -754,8 +754,8 @@
       "poke": {
         "type1": "rock",
         "type2": "electric",
-        "hp": 180,
-        "level": 36,
+        "hp": 190,
+        "level": 38,
         "rarity": "uncommon",
         "weakness": "water",
         "moves": [
@@ -1859,7 +1859,7 @@
         "shc"
       ],
       "created": "2026-03",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "GPL-3.0",
       "poke": {
         "type1": "dark",
@@ -2546,7 +2546,7 @@
         "no-tracking"
       ],
       "created": "2026-08",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -2986,7 +2986,7 @@
         "nostr"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3149,7 +3149,7 @@
         "webrtc"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fairy",
@@ -3195,7 +3195,7 @@
       "language": "Rust",
       "topics": [],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fire",
@@ -3246,7 +3246,7 @@
         "p2p"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3301,7 +3301,7 @@
         "webcodecs"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3457,7 +3457,7 @@
       "language": "TypeScript",
       "topics": [],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "water",
@@ -3715,7 +3715,7 @@
         "maplibre"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3825,7 +3825,7 @@
         "preact"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3880,7 +3880,7 @@
         "indexeddb"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": null,
       "poke": {
         "type1": "electric",
@@ -3926,7 +3926,7 @@
       "language": "TypeScript",
       "topics": [],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "water",
@@ -3977,7 +3977,7 @@
         "mcp"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4087,7 +4087,7 @@
         "wasm"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4242,33 +4242,33 @@
       "forks": 0,
       "language": "TypeScript",
       "topics": [
-        "age",
         "docx",
         "encryption",
+        "ml-kem",
         "office",
+        "post-quantum",
         "pptx",
-        "privacy",
-        "rust",
-        "wasm"
+        "pqbox",
+        "privacy"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "AGPL-3.0",
       "poke": {
         "type1": "dark",
         "type2": "water",
-        "hp": 80,
-        "level": 16,
+        "hp": 90,
+        "level": 18,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
           {
-            "name": "age",
-            "dmg": 20
-          },
-          {
             "name": "docx",
             "dmg": 10
+          },
+          {
+            "name": "office",
+            "dmg": 50
           }
         ],
         "sprite": [
@@ -4307,7 +4307,7 @@
         "data-visualization"
       ],
       "created": "2025-12",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4362,7 +4362,7 @@
         "sql"
       ],
       "created": "2026-03",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "poison",
@@ -4472,7 +4472,7 @@
         "privacy"
       ],
       "created": "2026-07",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4527,7 +4527,7 @@
         "pwa"
       ],
       "created": "2026-01",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "grass",
@@ -5414,8 +5414,11 @@
     {
       "name": "pqbox",
       "url": "https://github.com/maxgfr/pqbox",
-      "home": null,
-      "homeLabel": null,
+      "home": "https://maxgfr.github.io/pqbox/",
+      "homeLabel": {
+        "fr": "démo",
+        "en": "demo"
+      },
       "desc": {
         "fr": "Chiffrement et signatures post-quantiques pour Rust, Python et JS.",
         "en": "Post-quantum encryption and signatures for Rust, Python and JS."

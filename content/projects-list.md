@@ -146,7 +146,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 ## 📦 Bibliothèques npm & utilitaires
 
 - **[webslm](https://github.com/maxgfr/webslm)** — Fait tourner de petits modèles de langage Hugging Face dans le navigateur, Node ou un serveur (Rust/WASM). · [démo](https://maxgfr.github.io/webslm)
-- **[pqbox](https://github.com/maxgfr/pqbox)** — Chiffrement et signatures post-quantiques pour Rust, Python et JS.
+- **[pqbox](https://github.com/maxgfr/pqbox)** — Chiffrement et signatures post-quantiques pour Rust, Python et JS. · [démo](https://maxgfr.github.io/pqbox/)
 - **[regressio](https://github.com/maxgfr/regressio)** — Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur Rust/WASM. · [démo](https://maxgfr.github.io/regressio/)
 - **[similarities](https://github.com/maxgfr/similarities)** — Trouve les similarités entre tableaux. · [npm](https://www.npmjs.com/package/similarities)
 - **[condorcet-winner](https://github.com/maxgfr/condorcet-winner)** — Algorithme de vote de Condorcet en TypeScript. · [npm](https://www.npmjs.com/package/condorcet-winner)
