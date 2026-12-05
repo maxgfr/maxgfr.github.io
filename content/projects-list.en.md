@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).
 
-**📦 124 public repos · ⭐ 376 stars**
+**📦 124 public repos · ⭐ 377 stars**
 
 ---
 
@@ -30,7 +30,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 
 ## 🤖 AI & dev tooling
 
-- **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser.
+- **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser. · [demo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)** — Business rules engine in Go: an LLM writes the rules, the engine proves and runs them. · [demo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)** — Turns a group's laptops and phones into a private, short-lived cloud from one link. · [demo](https://maxgfr.github.io/nuee/)
 - **[codeindex](https://github.com/maxgfr/codeindex)** — Zero-dependency repo indexer: symbols, imports and link graph, as a CLI and MCP server. · [demo](https://maxgfr.github.io/codeindex/)

@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 124,
-    "stars": 376
+    "stars": 377
   },
   "languages": [
     {
@@ -830,8 +830,11 @@
     {
       "name": "neoteny",
       "url": "https://github.com/maxgfr/neoteny",
-      "home": null,
-      "homeLabel": null,
+      "home": "https://maxgfr.github.io/neoteny/",
+      "homeLabel": {
+        "fr": "démo",
+        "en": "demo"
+      },
       "desc": {
         "fr": "Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur.",
         "en": "A small language model that keeps learning as it lives, in the browser."
@@ -2656,7 +2659,7 @@
         "no-backend"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "electric",
@@ -4238,7 +4241,7 @@
       "cat": 3,
       "dex": 79,
       "dexLabel": "079",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "TypeScript",
       "topics": [
@@ -4257,18 +4260,18 @@
       "poke": {
         "type1": "dark",
         "type2": "water",
-        "hp": 90,
-        "level": 18,
+        "hp": 100,
+        "level": 20,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
           {
             "name": "docx",
-            "dmg": 10
+            "dmg": 20
           },
           {
             "name": "office",
-            "dmg": 50
+            "dmg": 60
           }
         ],
         "sprite": [
