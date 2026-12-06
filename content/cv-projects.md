@@ -2,7 +2,7 @@
 title = "Projets open source"
 +++
 
-Mes 124 dépôts publics, totalisant 377 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 124 dépôts publics, totalisant 379 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -50,10 +50,10 @@ Mes 124 dépôts publics, totalisant 377 étoiles — [github.com/maxgfr](https:
 - **[leboncoin-cdp](https://github.com/maxgfr/leboncoin-cdp)** — Publie et gère tes annonces Leboncoin depuis du markdown, sans détection de…
 - **[subtool](https://github.com/maxgfr/subtool)** — CLI tout-en-un pour les sous-titres : télécharger, traduire, convertir…
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Script Bash qui surveille API et sites web et prévient en cas de changement.
+- **[otpx](https://github.com/maxgfr/otpx)** — Tes codes 2FA dans le terminal et le navigateur, chiffrés et synchronisés…
 - **[snatch](https://github.com/maxgfr/snatch)** — Téléchargeur de vidéos : yt-dlp d'abord, extraction navigateur pour les sites…
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des…
-- **[otpx](https://github.com/maxgfr/otpx)** — Tes codes 2FA dans le terminal et le navigateur, chiffrés et synchronisés…
 - **[ratio-master](https://github.com/maxgfr/ratio-master)** — Outil de ratio torrent qui dialogue avec les trackers BitTorrent.
 - **[rshc](https://github.com/maxgfr/rshc)** — Réécriture en Rust de SHC : compile des scripts shell en binaires chiffrés.
 - **[unsleep](https://github.com/maxgfr/unsleep)** — Petit exécutable qui empêche la mise en veille.
@@ -65,6 +65,7 @@ Mes 124 dépôts publics, totalisant 377 étoiles — [github.com/maxgfr](https:
 - **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Trouve les versions d'un paquet npm avec leurs notes de version.
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Moteur de tournois pour tout sport : brackets, ligues, poules, Elo. Dans le…
 - **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)** — Appli hors ligne et chiffrée pour tes cartes de fidélité.
+- **[hush](https://github.com/maxgfr/hush)** — Messagerie et partage de fichiers chiffrés post-quantiques, sans compte.
 - **[kanbo](https://github.com/maxgfr/kanbo)** — Kanban, sprints et roadmap local-first, avec un dépôt git comme backend.
 - **[medoc-ai](https://github.com/maxgfr/medoc-ai)** — Scanne une boîte de médicament et lis sa notice officielle, même hors ligne…
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Calculateur de rentabilité locative.
@@ -82,7 +83,6 @@ Mes 124 dépôts publics, totalisant 377 étoiles — [github.com/maxgfr](https:
 - **[feedreel](https://github.com/maxgfr/feedreel)** — Génère des vidéos courtes quotidiennes et les publie sur Shorts, TikTok et…
 - **[genpass](https://github.com/maxgfr/genpass)** — Générateur de mots de passe et coffre-fort chiffré, hors ligne.
 - **[goodscan](https://github.com/maxgfr/goodscan)** — Scanner ouvert et sourcé d'aliments et cosmétiques, à la Yuka : un…
-- **[hush](https://github.com/maxgfr/hush)** — Messagerie et partage de fichiers chiffrés post-quantiques, sans compte.
 - **[lastdone](https://github.com/maxgfr/lastdone)** — Rappels récurrents qu'on pilote en parlant, grâce à un LLM qui tourne dans le…
 - **[murmur](https://github.com/maxgfr/murmur)** — Bulle de chat IA qui répond à partir des pages de ton site. Une balise script.
 - **[nook](https://github.com/maxgfr/nook)** — Notion chiffré et local-first dans le navigateur, sans aucune requête réseau.

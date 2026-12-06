@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 124,
-    "stars": 377
+    "stars": 379
   },
   "languages": [
     {
@@ -911,7 +911,7 @@
         "deterministic"
       ],
       "created": "2026-06",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "Apache-2.0",
       "poke": {
         "type1": "dragon",
@@ -1492,7 +1492,7 @@
         "model-switching"
       ],
       "created": "2026-08",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -2229,7 +2229,7 @@
         "kokoro"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "grass",
@@ -2270,7 +2270,7 @@
       "cat": 2,
       "dex": 42,
       "dexLabel": "042",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "Rust",
       "topics": [
@@ -2288,18 +2288,18 @@
       "poke": {
         "type1": "fighting",
         "type2": "fire",
-        "hp": 70,
-        "level": 14,
+        "hp": 80,
+        "level": 16,
         "rarity": "common",
         "weakness": "psychic",
         "moves": [
           {
             "name": "2fa",
-            "dmg": 60
+            "dmg": 70
           },
           {
             "name": "authenticator",
-            "dmg": 60
+            "dmg": 70
           }
         ],
         "sprite": [
@@ -3099,7 +3099,7 @@
         "llm"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3193,7 +3193,7 @@
       "cat": 3,
       "dex": 59,
       "dexLabel": "059",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "Rust",
       "topics": [],
@@ -3203,14 +3203,14 @@
       "poke": {
         "type1": "fire",
         "type2": null,
-        "hp": 30,
-        "level": 7,
+        "hp": 40,
+        "level": 8,
         "rarity": "common",
         "weakness": "water",
         "moves": [
           {
             "name": "Rust",
-            "dmg": 20
+            "dmg": 30
           }
         ],
         "sprite": [
@@ -3414,7 +3414,7 @@
         "typescript"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "electric",
@@ -3511,7 +3511,7 @@
         "it-tools-alternative"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3566,7 +3566,7 @@
         "llm-connect"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -3621,7 +3621,7 @@
         "llm"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4145,7 +4145,7 @@
         "image-converter"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4200,7 +4200,7 @@
         "privacy"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4582,7 +4582,7 @@
         "sqlite"
       ],
       "created": "2026-03",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "poison",
@@ -4689,7 +4689,7 @@
         "nextjs"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "poison",
@@ -4744,7 +4744,7 @@
         "release-notes"
       ],
       "created": "2022-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "rock",
@@ -4909,7 +4909,7 @@
         "webassembly"
       ],
       "created": "2026-09",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4964,7 +4964,7 @@
         "self-hosted"
       ],
       "created": "2026-09",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "flying",
@@ -5772,7 +5772,7 @@
         "typescript"
       ],
       "created": "2022-04",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "flying",
@@ -6254,7 +6254,7 @@
         "stars"
       ],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "steel",

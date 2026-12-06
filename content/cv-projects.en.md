@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 124 public repositories, totalling 377 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 124 public repositories, totalling 379 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -50,10 +50,10 @@ My 124 public repositories, totalling 377 stars — [github.com/maxgfr](https://
 - **[leboncoin-cdp](https://github.com/maxgfr/leboncoin-cdp)** — Publish and manage your Leboncoin listings from markdown, without bot…
 - **[subtool](https://github.com/maxgfr/subtool)** — All-in-one subtitle CLI: download, translate, convert, sync and more.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Bash script that watches APIs and websites and notifies you on changes.
+- **[otpx](https://github.com/maxgfr/otpx)** — Your 2FA codes in the terminal and the browser, encrypted and synced (Rust).
 - **[snatch](https://github.com/maxgfr/snatch)** — Video downloader: yt-dlp first, browser extraction for stubborn sites.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Makes scanned PDFs and photos searchable and copyable with local OCR.
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — GitHub maintenance scripts: bulk unstar, org clone, fork cleanup and more.
-- **[otpx](https://github.com/maxgfr/otpx)** — Your 2FA codes in the terminal and the browser, encrypted and synced (Rust).
 - **[ratio-master](https://github.com/maxgfr/ratio-master)** — Torrent ratio tool that talks to BitTorrent trackers.
 - **[rshc](https://github.com/maxgfr/rshc)** — Rust rewrite of SHC: compiles shell scripts into encrypted binaries.
 - **[unsleep](https://github.com/maxgfr/unsleep)** — Tiny executable that keeps the machine awake.
@@ -65,6 +65,7 @@ My 124 public repositories, totalling 377 stars — [github.com/maxgfr](https://
 - **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Find npm package versions with their release notes.
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Tournament engine for any sport: brackets, leagues, groups, Elo. In the…
 - **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)** — Offline app for your loyalty cards, encrypted.
+- **[hush](https://github.com/maxgfr/hush)** — Post-quantum encrypted messaging and file sharing, no account.
 - **[kanbo](https://github.com/maxgfr/kanbo)** — Local-first kanban, sprints and roadmap, with a git repo as backend.
 - **[medoc-ai](https://github.com/maxgfr/medoc-ai)** — Scan a medicine box and read its official leaflet, even offline, with…
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Rental property ROI calculator.
@@ -82,7 +83,6 @@ My 124 public repositories, totalling 377 stars — [github.com/maxgfr](https://
 - **[feedreel](https://github.com/maxgfr/feedreel)** — Generates daily short videos and publishes them to Shorts, TikTok and Reels.
 - **[genpass](https://github.com/maxgfr/genpass)** — Password generator and encrypted vault that works offline.
 - **[goodscan](https://github.com/maxgfr/goodscan)** — Open, sourced food and cosmetics scanner, Yuka-style: scan a barcode, get a…
-- **[hush](https://github.com/maxgfr/hush)** — Post-quantum encrypted messaging and file sharing, no account.
 - **[lastdone](https://github.com/maxgfr/lastdone)** — Recurring reminders you talk to, powered by an LLM running in the browser.
 - **[murmur](https://github.com/maxgfr/murmur)** — AI chat bubble that answers from your site's own pages. One script tag.
 - **[nook](https://github.com/maxgfr/nook)** — Encrypted, local-first Notion in the browser, with zero network requests.
