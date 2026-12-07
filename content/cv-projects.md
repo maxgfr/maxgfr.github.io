@@ -2,7 +2,7 @@
 title = "Projets open source"
 +++
 
-Mes 124 dépôts publics, totalisant 379 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 124 dépôts publics, totalisant 380 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -71,6 +71,7 @@ Mes 124 dépôts publics, totalisant 379 étoiles — [github.com/maxgfr](https:
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Calculateur de rentabilité locative.
 - **[regie](https://github.com/maxgfr/regie)** — Regarde plusieurs streams à la fois (Twitch, YouTube, Kick…), sans compte.
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Éditeur Word, Excel et PowerPoint chiffré dans le navigateur.
+- **[siphon](https://github.com/maxgfr/siphon)** — Téléchargeur de vidéos dans le navigateur : colle un lien, récupère le…
 - **[today](https://github.com/maxgfr/today)** — Todolist du jour où les tâches non finies attendent ta décision. Privée, hors…
 - **[agora](https://github.com/maxgfr/agora)** — Sondages anonymes et chiffrés : une personne, une voix. Sans serveur.
 - **[amphi](https://github.com/maxgfr/amphi)** — Transforme tes cours en résumés, quiz et flashcards avec l'IA.
@@ -93,7 +94,6 @@ Mes 124 dépôts publics, totalisant 379 étoiles — [github.com/maxgfr](https:
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — Boîte à outils PDF qui n'envoie jamais tes fichiers : compresser, fusionner…
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Boîte à outils photo qui n'envoie jamais tes photos, avec IA sur l'appareil.
 - **[sealbin](https://github.com/maxgfr/sealbin)** — Pastebin chiffré dans le navigateur, sans compte.
-- **[siphon](https://github.com/maxgfr/siphon)** — Téléchargeur de vidéos dans le navigateur : colle un lien, récupère le…
 - **[slotmatch](https://github.com/maxgfr/slotmatch)** — Trouve un créneau commun entre plusieurs personnes et fuseaux.
 - **[spots](https://github.com/maxgfr/spots)** — Carnet de lieux sur carte, à la Mapstr, entièrement dans le navigateur.
 - **[stepcast](https://github.com/maxgfr/stepcast)** — Enregistre ton écran et l'IA en fait une démo interactive.

@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 124 public repositories, totalling 379 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 124 public repositories, totalling 380 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -71,6 +71,7 @@ My 124 public repositories, totalling 379 stars — [github.com/maxgfr](https://
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Rental property ROI calculator.
 - **[regie](https://github.com/maxgfr/regie)** — Watch several streams at once (Twitch, YouTube, Kick…), no account.
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Encrypted Word, Excel and PowerPoint editor in the browser.
+- **[siphon](https://github.com/maxgfr/siphon)** — Video downloader in the browser: paste a link, get the file.
 - **[today](https://github.com/maxgfr/today)** — Daily to-do list where unfinished tasks wait for your decision. Private…
 - **[agora](https://github.com/maxgfr/agora)** — Anonymous, encrypted polls: one person, one vote. No server.
 - **[amphi](https://github.com/maxgfr/amphi)** — Turn your lectures into summaries, quizzes and flashcards with AI.
@@ -93,7 +94,6 @@ My 124 public repositories, totalling 379 stars — [github.com/maxgfr](https://
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — PDF toolbox that never uploads your files: compress, merge, sign, OCR…
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Photo toolbox that never uploads your photos, with on-device AI.
 - **[sealbin](https://github.com/maxgfr/sealbin)** — Encrypted pastebin in the browser, no account.
-- **[siphon](https://github.com/maxgfr/siphon)** — Video downloader in the browser: paste a link, get the file.
 - **[slotmatch](https://github.com/maxgfr/slotmatch)** — Find a meeting slot across people and time zones.
 - **[spots](https://github.com/maxgfr/spots)** — Map notebook for your favorite places, Mapstr-style, entirely in the browser.
 - **[stepcast](https://github.com/maxgfr/stepcast)** — Record your screen and AI turns it into an interactive demo.

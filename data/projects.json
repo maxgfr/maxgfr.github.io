@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 124,
-    "stars": 379
+    "stars": 380
   },
   "languages": [
     {
@@ -960,10 +960,10 @@
         "distributed-computing",
         "iroh",
         "p2p",
+        "pqbox",
         "rust",
         "volunteer-computing",
-        "webassembly",
-        "webgpu"
+        "webassembly"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -972,7 +972,7 @@
         "type1": "fairy",
         "type2": "fire",
         "hp": 90,
-        "level": 18,
+        "level": 19,
         "rarity": "common",
         "weakness": "steel",
         "moves": [
@@ -1183,7 +1183,7 @@
         "type1": "dark",
         "type2": "electric",
         "hp": 170,
-        "level": 35,
+        "level": 36,
         "rarity": "uncommon",
         "weakness": "fighting",
         "moves": [
@@ -1647,8 +1647,8 @@
         "llm",
         "models",
         "openrouter",
-        "typescript",
-        "zod"
+        "pqbox",
+        "typescript"
       ],
       "created": "2026-04",
       "pushed": "2026-12",
@@ -1656,8 +1656,8 @@
       "poke": {
         "type1": "fighting",
         "type2": "water",
-        "hp": 90,
-        "level": 22,
+        "hp": 100,
+        "level": 23,
         "rarity": "common",
         "weakness": "psychic",
         "moves": [
@@ -1855,11 +1855,11 @@
         "compiler",
         "encryption",
         "obfuscation",
+        "pqbox",
         "rc4",
         "rust",
         "script-compiler",
-        "security",
-        "shc"
+        "security"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -1868,7 +1868,7 @@
         "type1": "dark",
         "type2": "fire",
         "hp": 80,
-        "level": 21,
+        "level": 22,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -2133,12 +2133,12 @@
         "weakness": "dark",
         "moves": [
           {
-            "name": "github api",
-            "dmg": 50
-          },
-          {
             "name": "github helpers",
             "dmg": 40
+          },
+          {
+            "name": "graphql",
+            "dmg": 60
           }
         ],
         "sprite": [
@@ -2278,6 +2278,7 @@
         "authenticator",
         "cli",
         "otp",
+        "pqbox",
         "rust",
         "totp",
         "wasm"
@@ -2288,8 +2289,8 @@
       "poke": {
         "type1": "fighting",
         "type2": "fire",
-        "hp": 80,
-        "level": 16,
+        "hp": 90,
+        "level": 17,
         "rarity": "common",
         "weakness": "psychic",
         "moves": [
@@ -2380,30 +2381,33 @@
       "forks": 0,
       "language": "TypeScript",
       "topics": [
+        "cli",
+        "command-line",
         "executable",
+        "macos",
         "node",
+        "power-management",
         "preventing-sleep",
-        "typescript",
-        "unsleep"
+        "typescript"
       ],
       "created": "2022-12",
       "pushed": "2026-10",
       "license": "MIT",
       "poke": {
-        "type1": "water",
-        "type2": null,
-        "hp": 50,
-        "level": 42,
+        "type1": "fighting",
+        "type2": "water",
+        "hp": 70,
+        "level": 46,
         "rarity": "common",
-        "weakness": "grass",
+        "weakness": "psychic",
         "moves": [
           {
-            "name": "executable",
+            "name": "command line",
             "dmg": 20
           },
           {
-            "name": "preventing sleep",
-            "dmg": 40
+            "name": "executable",
+            "dmg": 20
           }
         ],
         "sprite": [
@@ -2555,7 +2559,7 @@
         "type1": "dark",
         "type2": "water",
         "hp": 130,
-        "level": 28,
+        "level": 29,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -2615,12 +2619,12 @@
         "weakness": "water",
         "moves": [
           {
-            "name": "chrome extension",
+            "name": "focus timer",
             "dmg": 20
           },
           {
-            "name": "focus timer",
-            "dmg": 20
+            "name": "pomodoro timer",
+            "dmg": 10
           }
         ],
         "sprite": [
@@ -2665,7 +2669,7 @@
         "type1": "electric",
         "type2": "water",
         "hp": 120,
-        "level": 24,
+        "level": 25,
         "rarity": "common",
         "weakness": "ground",
         "moves": [
@@ -2934,7 +2938,7 @@
         "youtube"
       ],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "electric",
@@ -3148,6 +3152,7 @@
         "file-transfer",
         "nostr",
         "p2p",
+        "pqbox",
         "pwa",
         "webrtc"
       ],
@@ -3157,8 +3162,8 @@
       "poke": {
         "type1": "fairy",
         "type2": "water",
-        "hp": 60,
-        "level": 13,
+        "hp": 70,
+        "level": 14,
         "rarity": "common",
         "weakness": "steel",
         "moves": [
@@ -3167,7 +3172,7 @@
             "dmg": 20
           },
           {
-            "name": "nostr",
+            "name": "p2p",
             "dmg": 20
           }
         ],
@@ -3196,21 +3201,34 @@
       "stars": 1,
       "forks": 0,
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "android",
+        "encrypted-messaging",
+        "end-to-end-encryption",
+        "file-sharing",
+        "ios",
+        "nostr",
+        "peer-to-peer",
+        "post-quantum-cryptography"
+      ],
       "created": "2026-10",
       "pushed": "2026-12",
       "license": "MIT",
       "poke": {
-        "type1": "fire",
-        "type2": null,
-        "hp": 40,
-        "level": 8,
+        "type1": "dark",
+        "type2": "fire",
+        "hp": 110,
+        "level": 22,
         "rarity": "common",
-        "weakness": "water",
+        "weakness": "fighting",
         "moves": [
           {
-            "name": "Rust",
-            "dmg": 30
+            "name": "encrypted messaging",
+            "dmg": 40
+          },
+          {
+            "name": "file sharing",
+            "dmg": 20
           }
         ],
         "sprite": [
@@ -3255,7 +3273,7 @@
         "type1": "dark",
         "type2": "water",
         "hp": 120,
-        "level": 23,
+        "level": 24,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -3297,11 +3315,11 @@
         "bun",
         "encryption",
         "obs",
+        "pqbox",
         "privacy",
         "pwa",
         "rust",
-        "screen-recorder",
-        "webcodecs"
+        "screen-recorder"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3310,7 +3328,7 @@
         "type1": "dark",
         "type2": "water",
         "hp": 80,
-        "level": 16,
+        "level": 17,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -3319,7 +3337,7 @@
             "dmg": 50
           },
           {
-            "name": "screen recorder",
+            "name": "webcodecs",
             "dmg": 60
           }
         ],
@@ -3354,9 +3372,9 @@
         "file-sync",
         "github",
         "local-first",
+        "pqbox",
         "pwa",
-        "rust",
-        "sync"
+        "rust"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -3365,7 +3383,7 @@
         "type1": "grass",
         "type2": "water",
         "hp": 80,
-        "level": 15,
+        "level": 16,
         "rarity": "common",
         "weakness": "fire",
         "moves": [
@@ -3458,21 +3476,34 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "topics": [],
+      "topics": [
+        "browser",
+        "peer-to-peer",
+        "pqbox",
+        "privacy",
+        "pwa",
+        "screen-recorder",
+        "screen-recording",
+        "typescript"
+      ],
       "created": "2026-10",
       "pushed": "2026-12",
       "license": "MIT",
       "poke": {
-        "type1": "water",
-        "type2": null,
-        "hp": 30,
-        "level": 7,
+        "type1": "dark",
+        "type2": "water",
+        "hp": 90,
+        "level": 18,
         "rarity": "common",
-        "weakness": "grass",
+        "weakness": "fighting",
         "moves": [
           {
-            "name": "TypeScript",
-            "dmg": 20
+            "name": "video processing",
+            "dmg": 40
+          },
+          {
+            "name": "browser",
+            "dmg": 10
           }
         ],
         "sprite": [
@@ -3581,8 +3612,8 @@
             "dmg": 50
           },
           {
-            "name": "health",
-            "dmg": 10
+            "name": "llm models",
+            "dmg": 50
           }
         ],
         "sprite": [
@@ -3665,21 +3696,34 @@
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
-      "topics": [],
+      "topics": [
+        "ai",
+        "barcode-scanner",
+        "byok",
+        "datamatrix",
+        "drug-information",
+        "github-pages",
+        "health",
+        "llm"
+      ],
       "created": "2026-10",
       "pushed": "2026-12",
       "license": "MIT",
       "poke": {
-        "type1": "water",
-        "type2": null,
-        "hp": 50,
-        "level": 10,
+        "type1": "dark",
+        "type2": "water",
+        "hp": 140,
+        "level": 29,
         "rarity": "common",
-        "weakness": "grass",
+        "weakness": "fighting",
         "moves": [
           {
-            "name": "TypeScript",
-            "dmg": 50
+            "name": "datamatrix",
+            "dmg": 30
+          },
+          {
+            "name": "drug information",
+            "dmg": 30
           }
         ],
         "sprite": [
@@ -3724,7 +3768,7 @@
         "type1": "dark",
         "type2": "water",
         "hp": 140,
-        "level": 28,
+        "level": 29,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -3825,7 +3869,7 @@
         "local-first",
         "nostr",
         "pastebin",
-        "preact"
+        "pqbox"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3833,8 +3877,8 @@
       "poke": {
         "type1": "dark",
         "type2": "water",
-        "hp": 100,
-        "level": 20,
+        "hp": 110,
+        "level": 21,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -3927,21 +3971,34 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "topics": [],
+      "topics": [
+        "ai",
+        "education",
+        "flashcards",
+        "lecture-recording",
+        "local-first",
+        "pqbox",
+        "privacy",
+        "pwa"
+      ],
       "created": "2026-10",
       "pushed": "2026-12",
       "license": "MIT",
       "poke": {
-        "type1": "water",
-        "type2": null,
-        "hp": 30,
-        "level": 7,
+        "type1": "dark",
+        "type2": "water",
+        "hp": 80,
+        "level": 17,
         "rarity": "common",
-        "weakness": "grass",
+        "weakness": "fighting",
         "moves": [
           {
-            "name": "TypeScript",
-            "dmg": 60
+            "name": "education",
+            "dmg": 50
+          },
+          {
+            "name": "lecture recording",
+            "dmg": 50
           }
         ],
         "sprite": [
@@ -4084,10 +4141,10 @@
         "compression",
         "ocr",
         "pdf",
+        "pqbox",
         "privacy",
         "pwa",
-        "rust",
-        "wasm"
+        "rust"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4095,8 +4152,8 @@
       "poke": {
         "type1": "dark",
         "type2": "fire",
-        "hp": 70,
-        "level": 15,
+        "hp": 80,
+        "level": 16,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -4321,12 +4378,12 @@
         "weakness": "fighting",
         "moves": [
           {
-            "name": "browser",
-            "dmg": 50
-          },
-          {
             "name": "chatgpt",
             "dmg": 80
+          },
+          {
+            "name": "csv",
+            "dmg": 90
           }
         ],
         "sprite": [
@@ -4360,9 +4417,9 @@
         "github-pages",
         "nextjs",
         "open-source",
+        "pqbox",
         "react",
-        "schema",
-        "sql"
+        "schema"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -4370,8 +4427,8 @@
       "poke": {
         "type1": "poison",
         "type2": "water",
-        "hp": 180,
-        "level": 38,
+        "hp": 190,
+        "level": 39,
         "rarity": "uncommon",
         "weakness": "psychic",
         "moves": [
@@ -4472,7 +4529,7 @@
         "passphrase",
         "password-generator",
         "password-manager",
-        "privacy"
+        "pqbox"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -4480,8 +4537,8 @@
       "poke": {
         "type1": "dark",
         "type2": "water",
-        "hp": 100,
-        "level": 23,
+        "hp": 110,
+        "level": 24,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -4527,7 +4584,7 @@
         "loyalty-program",
         "no-cloud",
         "offline-first",
-        "pwa"
+        "pqbox"
       ],
       "created": "2026-01",
       "pushed": "2026-12",
@@ -4536,7 +4593,7 @@
         "type1": "grass",
         "type2": "water",
         "hp": 110,
-        "level": 27,
+        "level": 28,
         "rarity": "uncommon",
         "weakness": "fire",
         "moves": [
@@ -4578,8 +4635,8 @@
         "duolingo-alternative",
         "language-learning",
         "multilingual",
-        "rust",
-        "sqlite"
+        "pqbox",
+        "rust"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -4587,8 +4644,8 @@
       "poke": {
         "type1": "poison",
         "type2": "water",
-        "hp": 70,
-        "level": 19,
+        "hp": 80,
+        "level": 20,
         "rarity": "common",
         "weakness": "psychic",
         "moves": [
@@ -4694,8 +4751,8 @@
       "poke": {
         "type1": "poison",
         "type2": "water",
-        "hp": 110,
-        "level": 23,
+        "hp": 120,
+        "level": 24,
         "rarity": "common",
         "weakness": "psychic",
         "moves": [
@@ -4796,7 +4853,7 @@
         "local-first",
         "no-backend",
         "offline-first",
-        "project-management"
+        "pqbox"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -4804,8 +4861,8 @@
       "poke": {
         "type1": "electric",
         "type2": "water",
-        "hp": 110,
-        "level": 24,
+        "hp": 120,
+        "level": 25,
         "rarity": "common",
         "weakness": "ground",
         "moves": [
@@ -4895,7 +4952,7 @@
       "cat": 3,
       "dex": 91,
       "dexLabel": "091",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "JavaScript",
       "topics": [
@@ -4914,18 +4971,18 @@
       "poke": {
         "type1": "dark",
         "type2": "electric",
-        "hp": 80,
-        "level": 17,
+        "hp": 90,
+        "level": 19,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
           {
             "name": "opfs",
-            "dmg": 30
+            "dmg": 40
           },
           {
             "name": "video downloader",
-            "dmg": 40
+            "dmg": 50
           }
         ],
         "sprite": [
@@ -5008,21 +5065,34 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "topics": [],
+      "topics": [
+        "ai",
+        "browser-extension",
+        "chrome-extension",
+        "debugging",
+        "developer-tools",
+        "typescript",
+        "web-development",
+        "web-vitals"
+      ],
       "created": "2026-11",
       "pushed": "2026-12",
       "license": null,
       "poke": {
-        "type1": "water",
-        "type2": null,
-        "hp": 60,
-        "level": 14,
+        "type1": "bug",
+        "type2": "water",
+        "hp": 100,
+        "level": 22,
         "rarity": "common",
-        "weakness": "grass",
+        "weakness": "flying",
         "moves": [
           {
-            "name": "TypeScript",
-            "dmg": 60
+            "name": "browser extension",
+            "dmg": 30
+          },
+          {
+            "name": "debugging",
+            "dmg": 10
           }
         ],
         "sprite": [
@@ -5818,9 +5888,13 @@
       "language": "TypeScript",
       "topics": [
         "components",
+        "frontend",
         "hooks",
+        "library",
         "react",
-        "useful-functions"
+        "react-components",
+        "react-hooks",
+        "typescript"
       ],
       "created": "2022-12",
       "pushed": "2026-10",
@@ -5828,8 +5902,8 @@
       "poke": {
         "type1": "fairy",
         "type2": "water",
-        "hp": 50,
-        "level": 42,
+        "hp": 80,
+        "level": 47,
         "rarity": "common",
         "weakness": "steel",
         "moves": [
@@ -5838,7 +5912,7 @@
             "dmg": 60
           },
           {
-            "name": "useful functions",
+            "name": "frontend",
             "dmg": 60
           }
         ],
@@ -6105,12 +6179,12 @@
         "weakness": "dark",
         "moves": [
           {
-            "name": "api",
-            "dmg": 80
-          },
-          {
             "name": "insta",
             "dmg": 90
+          },
+          {
+            "name": "insta api",
+            "dmg": 60
           }
         ],
         "sprite": [
@@ -6139,11 +6213,14 @@
       "forks": 0,
       "language": "TypeScript",
       "topics": [
+        "api",
         "api-money",
         "api-money-node-sdk",
+        "fintech",
         "js",
         "library",
-        "nodejs"
+        "nodejs",
+        "sdk"
       ],
       "created": "2020-07",
       "pushed": "2026-10",
@@ -6151,8 +6228,8 @@
       "poke": {
         "type1": "water",
         "type2": null,
-        "hp": 80,
-        "level": 67,
+        "hp": 100,
+        "level": 71,
         "rarity": "uncommon",
         "weakness": "grass",
         "moves": [
@@ -6201,7 +6278,7 @@
         "code-review"
       ],
       "created": "2026-11",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "steel",
@@ -6408,11 +6485,14 @@
       "forks": 0,
       "language": "TypeScript",
       "topics": [
+        "ci-cd",
+        "continuous-deployment",
+        "deployment",
         "deployments",
         "github",
         "github-actions",
-        "multi-deployments",
-        "typescript"
+        "github-api",
+        "multi-deployments"
       ],
       "created": "2022-03",
       "pushed": "2026-11",
@@ -6420,18 +6500,18 @@
       "poke": {
         "type1": "electric",
         "type2": "water",
-        "hp": 70,
-        "level": 53,
+        "hp": 90,
+        "level": 57,
         "rarity": "uncommon",
         "weakness": "ground",
         "moves": [
           {
-            "name": "deployments",
-            "dmg": 80
+            "name": "ci cd",
+            "dmg": 40
           },
           {
-            "name": "multi deployments",
-            "dmg": 40
+            "name": "continuous deployment",
+            "dmg": 30
           }
         ],
         "sprite": [
@@ -6570,21 +6650,25 @@
       "forks": 3,
       "language": null,
       "topics": [
+        "ai",
         "awesome",
+        "awesome-list",
         "awesome-stars",
+        "curated-list",
         "github",
-        "stars"
+        "github-stars",
+        "search"
       ],
       "created": "2021-10",
       "pushed": "2026-12",
       "license": null,
       "poke": {
-        "type1": "dragon",
+        "type1": "psychic",
         "type2": "normal",
         "hp": 250,
-        "level": 92,
+        "level": 97,
         "rarity": "rare",
-        "weakness": "ice",
+        "weakness": "dark",
         "moves": [
           {
             "name": "awesome",
