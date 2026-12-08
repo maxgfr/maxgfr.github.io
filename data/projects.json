@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 124,
-    "stars": 380
+    "stars": 382
   },
   "languages": [
     {
@@ -3583,7 +3583,7 @@
       "cat": 3,
       "dex": 66,
       "dexLabel": "066",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "language": "TypeScript",
       "topics": [
@@ -3602,18 +3602,18 @@
       "poke": {
         "type1": "dark",
         "type2": "water",
-        "hp": 110,
-        "level": 24,
+        "hp": 120,
+        "level": 25,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
           {
             "name": "calorie tracker",
-            "dmg": 50
+            "dmg": 60
           },
           {
             "name": "llm models",
-            "dmg": 50
+            "dmg": 60
           }
         ],
         "sprite": [
@@ -5172,7 +5172,7 @@
       "cat": 5,
       "dex": 95,
       "dexLabel": "095",
-      "stars": 1,
+      "stars": 2,
       "forks": 1,
       "language": "TypeScript",
       "topics": [
@@ -5191,18 +5191,18 @@
       "poke": {
         "type1": "dragon",
         "type2": "water",
-        "hp": 100,
-        "level": 20,
-        "rarity": "common",
+        "hp": 110,
+        "level": 22,
+        "rarity": "uncommon",
         "weakness": "ice",
         "moves": [
           {
             "name": "mini games",
-            "dmg": 60
+            "dmg": 70
           },
           {
             "name": "multiplayer",
-            "dmg": 50
+            "dmg": 60
           }
         ],
         "sprite": [
