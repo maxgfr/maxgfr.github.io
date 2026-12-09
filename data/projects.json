@@ -1,21 +1,21 @@
 {
   "generated": "2026-12",
   "totals": {
-    "repos": 124,
-    "stars": 382
+    "repos": 127,
+    "stars": 384
   },
   "languages": [
     {
       "name": "TypeScript",
-      "count": 68
+      "count": 69
     },
     {
       "name": "JavaScript",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Rust",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Shell",
@@ -93,6 +93,11 @@
       "fr": "🧩 Autres",
       "en": "🧩 Other",
       "slug": "other"
+    },
+    {
+      "fr": "🆕 Non classés",
+      "en": "🆕 Uncategorized",
+      "slug": "uncategorized"
     }
   ],
   "repos": [
@@ -371,7 +376,7 @@
       "cat": 0,
       "dex": 6,
       "dexLabel": "006",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "JavaScript",
       "topics": [
@@ -390,18 +395,18 @@
       "poke": {
         "type1": "dark",
         "type2": "electric",
-        "hp": 130,
-        "level": 29,
-        "rarity": "common",
+        "hp": 140,
+        "level": 31,
+        "rarity": "uncommon",
         "weakness": "fighting",
         "moves": [
           {
             "name": "appsec",
-            "dmg": 20
+            "dmg": 30
           },
           {
             "name": "code audit",
-            "dmg": 70
+            "dmg": 80
           }
         ],
         "sprite": [
@@ -1021,7 +1026,7 @@
         "monorepo"
       ],
       "created": "2026-07",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dragon",
@@ -2056,7 +2061,7 @@
       "cat": 2,
       "dex": 38,
       "dexLabel": "038",
-      "stars": 4,
+      "stars": 5,
       "forks": 0,
       "language": "Shell",
       "topics": [
@@ -2075,8 +2080,8 @@
       "poke": {
         "type1": "dark",
         "type2": "steel",
-        "hp": 170,
-        "level": 39,
+        "hp": 180,
+        "level": 40,
         "rarity": "uncommon",
         "weakness": "fighting",
         "moves": [
@@ -2485,7 +2490,7 @@
       "dex": 46,
       "dexLabel": "046",
       "stars": 1,
-      "forks": 0,
+      "forks": 1,
       "language": "TypeScript",
       "topics": [
         "github-pages",
@@ -2503,8 +2508,8 @@
       "poke": {
         "type1": "dark",
         "type2": "water",
-        "hp": 140,
-        "level": 29,
+        "hp": 150,
+        "level": 31,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -4378,11 +4383,11 @@
         "weakness": "fighting",
         "moves": [
           {
-            "name": "chatgpt",
-            "dmg": 80
+            "name": "csv",
+            "dmg": 90
           },
           {
-            "name": "csv",
+            "name": "csv files",
             "dmg": 90
           }
         ],
@@ -6289,12 +6294,12 @@
         "weakness": "fire",
         "moves": [
           {
-            "name": "coding agent",
-            "dmg": 30
-          },
-          {
             "name": "github action",
             "dmg": 10
+          },
+          {
+            "name": "harness",
+            "dmg": 30
           }
         ],
         "sprite": [
@@ -6788,6 +6793,164 @@
           "M2 0h1v1h-1zM9 0h1v1h-1zM2 1h3v1h-3zM7 1h3v1h-3zM2 2h8v1h-8zM1 3h10v1h-10zM5 5h2v1h-2z",
           "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h4v1h-4zM7 5h4v1h-4zM2 6h3v1h-3zM7 6h3v1h-3zM1 7h10v1h-10zM1 8h10v1h-10z",
           "M2 9h8v1h-8zM2 10h8v1h-8zM2 11h2v1h-2zM8 11h2v1h-2z"
+        ]
+      }
+    },
+    {
+      "name": "dsfr-mcp",
+      "url": "https://github.com/maxgfr/dsfr-mcp",
+      "home": "https://dsfr-mcp.onrender.com/mcp",
+      "homeLabel": {
+        "fr": "site",
+        "en": "site"
+      },
+      "desc": {
+        "fr": "MCP server to expose DSFR docs and examples",
+        "en": "MCP server to expose DSFR docs and examples"
+      },
+      "cat": 11,
+      "dex": 125,
+      "dexLabel": "125",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [
+        "accessibility",
+        "design-system",
+        "dsfr",
+        "france",
+        "mcp",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "created": "2026-06",
+      "pushed": "2026-10",
+      "license": "MIT",
+      "poke": {
+        "type1": "bug",
+        "type2": "water",
+        "hp": 60,
+        "level": 15,
+        "rarity": "common",
+        "weakness": "flying",
+        "moves": [
+          {
+            "name": "design system",
+            "dmg": 40
+          },
+          {
+            "name": "dsfr",
+            "dmg": 30
+          }
+        ],
+        "sprite": [
+          "M3 0h2v1h-2zM7 0h2v1h-2zM3 1h2v1h-2zM7 1h2v1h-2zM3 2h2v1h-2zM7 2h2v1h-2zM2 3h8v1h-8zM4 6h1v1h-1zM7 6h1v1h-1zM4 7h4v1h-4zM4 8h4v1h-4z",
+          "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h2v1h-2zM4 5h4v1h-4zM9 5h2v1h-2zM2 6h2v1h-2zM8 6h2v1h-2zM2 7h2v1h-2zM8 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2zM4 9h4v1h-4z",
+          "M2 9h2v1h-2zM8 9h2v1h-2zM2 10h3v1h-3zM7 10h3v1h-3zM2 11h1v1h-1zM9 11h1v1h-1z"
+        ]
+      }
+    },
+    {
+      "name": "harn",
+      "url": "https://github.com/maxgfr/harn",
+      "home": null,
+      "homeLabel": null,
+      "desc": {
+        "fr": "Ultra-light coding agent in one small Rust binary: four tools, a 200-word prompt, any model by API key, your ChatGPT plan or the official Claude Code CLI",
+        "en": "Ultra-light coding agent in one small Rust binary: four tools, a 200-word prompt, any model by API key, your ChatGPT plan or the official Claude Code CLI"
+      },
+      "cat": 11,
+      "dex": 126,
+      "dexLabel": "126",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "agent-harness",
+        "ai-agent",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli",
+        "codex"
+      ],
+      "created": "2026-12",
+      "pushed": "2026-12",
+      "license": "MIT",
+      "poke": {
+        "type1": "fighting",
+        "type2": "fire",
+        "hp": 150,
+        "level": 30,
+        "rarity": "common",
+        "weakness": "psychic",
+        "moves": [
+          {
+            "name": "agent harness",
+            "dmg": 10
+          },
+          {
+            "name": "chatgpt",
+            "dmg": 20
+          }
+        ],
+        "sprite": [
+          "M4 0h1v1h-1zM7 0h1v1h-1zM2 1h1v1h-1zM4 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h3v1h-3zM7 2h3v1h-3zM2 3h8v1h-8zM4 6h1v1h-1zM7 6h1v1h-1zM4 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM7 8h1v1h-1z",
+          "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h10v1h-10zM2 6h2v1h-2zM8 6h2v1h-2zM2 7h2v1h-2zM8 7h2v1h-2zM1 8h3v1h-3zM8 8h3v1h-3zM4 9h4v1h-4z",
+          "M5 7h2v1h-2zM5 8h2v1h-2zM2 9h2v1h-2zM8 9h2v1h-2zM2 10h8v1h-8zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h1v1h-1zM9 11h2v1h-2z"
+        ]
+      }
+    },
+    {
+      "name": "ultra11y",
+      "url": "https://github.com/maxgfr/ultra11y",
+      "home": null,
+      "homeLabel": null,
+      "desc": {
+        "fr": "Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report, or author/review accessible markup. Zero-dependency static engine + agent judgment, with anti-hallucination check/verify gates.",
+        "en": "Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report, or author/review accessible markup. Zero-dependency static engine + agent judgment, with anti-hallucination check/verify gates."
+      },
+      "cat": 11,
+      "dex": 127,
+      "dexLabel": "127",
+      "stars": 0,
+      "forks": 2,
+      "language": "JavaScript",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "audit",
+        "html",
+        "javascript",
+        "static-analysis",
+        "wcag",
+        "wcag22"
+      ],
+      "created": "2026-09",
+      "pushed": "2026-12",
+      "license": "MIT",
+      "poke": {
+        "type1": "bug",
+        "type2": "electric",
+        "hp": 140,
+        "level": 31,
+        "rarity": "common",
+        "weakness": "flying",
+        "moves": [
+          {
+            "name": "a11y",
+            "dmg": 50
+          },
+          {
+            "name": "audit",
+            "dmg": 40
+          }
+        ],
+        "sprite": [
+          "M4 0h4v1h-4zM2 1h1v1h-1zM4 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h3v1h-3zM7 2h3v1h-3zM2 3h8v1h-8zM4 6h1v1h-1zM7 6h1v1h-1zM4 7h4v1h-4zM4 8h4v1h-4z",
+          "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h10v1h-10zM2 6h2v1h-2zM8 6h2v1h-2zM2 7h2v1h-2zM8 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2zM4 9h4v1h-4z",
+          "M2 9h2v1h-2zM8 9h2v1h-2zM2 10h8v1h-8zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h1v1h-1zM9 11h2v1h-2z"
         ]
       }
     }

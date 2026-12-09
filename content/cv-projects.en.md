@@ -2,14 +2,14 @@
 title = "Open-source projects"
 +++
 
-My 124 public repositories, totalling 382 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 127 public repositories, totalling 384 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
 - **[reconstruct](https://github.com/maxgfr/reconstruct)** — Analyzes a repo and writes the PRDs to rebuild it from scratch.
 - **[ultrasearch](https://github.com/maxgfr/ultrasearch)** — Web research without API keys, delivered as a report with checked citations.
-- **[construct](https://github.com/maxgfr/construct)** — Turns a product idea into buildable specs (SRD/PRD).
 - **[ultrasec](https://github.com/maxgfr/ultrasec)** — Security audit agent that traces vulnerabilities across files and verifies…
+- **[construct](https://github.com/maxgfr/construct)** — Turns a product idea into buildable specs (SRD/PRD).
 - **[ultrastock](https://github.com/maxgfr/ultrastock)** — Investing copilot for agents: stocks, ETFs, crypto, with sourced figures.
 - **[skills](https://github.com/maxgfr/skills)** — My agent skills, which change how an agent works. Install with `npx skills…
 - **[ultradoc](https://github.com/maxgfr/ultradoc)** — Sourced Q&A and reference docs for any open source project, from its code…
@@ -160,4 +160,10 @@ My 124 public repositories, totalling 382 stars — [github.com/maxgfr](https://
 - **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — My GitHub stars, sorted and rebuilt daily by starsmith.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Source of a writer's website.
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Homebrew tap for my CLI tools.
+
+### 🆕 Uncategorized
+
+- **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples
+- **[harn](https://github.com/maxgfr/harn)** — Ultra-light coding agent in one small Rust binary: four tools, a 200-word…
+- **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report…
 

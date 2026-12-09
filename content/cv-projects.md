@@ -2,14 +2,14 @@
 title = "Projets open source"
 +++
 
-Mes 124 dépôts publics, totalisant 382 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 127 dépôts publics, totalisant 384 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
 - **[reconstruct](https://github.com/maxgfr/reconstruct)** — Analyse un dépôt et rédige les PRD pour le reconstruire de zéro.
 - **[ultrasearch](https://github.com/maxgfr/ultrasearch)** — Recherche web sans clé d'API, livrée en rapport aux sources vérifiées.
-- **[construct](https://github.com/maxgfr/construct)** — Transforme une idée produit en cahier des charges réalisable (SRD/PRD).
 - **[ultrasec](https://github.com/maxgfr/ultrasec)** — Agent d'audit de sécurité qui suit les failles entre fichiers et vérifie…
+- **[construct](https://github.com/maxgfr/construct)** — Transforme une idée produit en cahier des charges réalisable (SRD/PRD).
 - **[ultrastock](https://github.com/maxgfr/ultrastock)** — Copilote d'investissement pour agents : actions, ETF, crypto, chiffres…
 - **[skills](https://github.com/maxgfr/skills)** — Mes skills d'agent, qui changent sa façon de travailler. Installation : `npx…
 - **[ultradoc](https://github.com/maxgfr/ultradoc)** — Questions-réponses sourcées et docs de référence pour tout projet open…
@@ -160,4 +160,10 @@ Mes 124 dépôts publics, totalisant 382 étoiles — [github.com/maxgfr](https:
 - **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — Mes stars GitHub, triées et mises à jour chaque jour par starsmith.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Code source du site d'un écrivain.
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Tap Homebrew pour mes outils CLI.
+
+### 🆕 Non classés
+
+- **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples
+- **[harn](https://github.com/maxgfr/harn)** — Ultra-light coding agent in one small Rust binary: four tools, a 200-word…
+- **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report…
 
