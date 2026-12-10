@@ -30,7 +30,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 🤖 IA & outils de dev
 
-- **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire, avec n'importe quel modèle ou ton abonnement ChatGPT (Rust). · [démo](https://maxgfr.github.io/harn/)
+- **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire : un shell, un contexte éditable et un compteur pour le modèle, avec tes modèles, ton abonnement ChatGPT ou le CLI Claude (Rust). · [démo](https://maxgfr.github.io/harn/)
 - **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur. · [démo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)** — Moteur de règles métier en Go : un LLM écrit les règles, le moteur les prouve et les exécute. · [démo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://maxgfr.github.io/nuee/)
