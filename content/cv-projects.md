@@ -2,7 +2,7 @@
 title = "Projets open source"
 +++
 
-Mes 127 dépôts publics, totalisant 384 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 127 dépôts publics, totalisant 385 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -36,6 +36,7 @@ Mes 127 dépôts publics, totalisant 384 étoiles — [github.com/maxgfr](https:
 - **[codexify](https://github.com/maxgfr/codexify)** — Boîte à outils pour Codex : profils de modèles, notifications, sauvegardes…
 - **[git-pilot](https://github.com/maxgfr/git-pilot)** — Automatisation git par IA : commits, conflits et rebase. 100% Bash.
 - **[git-recap](https://github.com/maxgfr/git-recap)** — Récap mensuel des commits avec résumés par IA.
+- **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire, avec n'importe quel modèle ou…
 - **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le…
 - **[scopelet](https://github.com/maxgfr/scopelet)** — Skill avec CLI Rust qui filtre les données en local avant de les envoyer au…
 - **[termrevive](https://github.com/maxgfr/termrevive)** — Restaure tes sessions de terminal et agents de code après un redémarrage, sur…
@@ -164,6 +165,5 @@ Mes 127 dépôts publics, totalisant 384 étoiles — [github.com/maxgfr](https:
 ### 🆕 Non classés
 
 - **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples
-- **[harn](https://github.com/maxgfr/harn)** — Ultra-light coding agent in one small Rust binary: four tools, a 200-word…
 - **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report…
 

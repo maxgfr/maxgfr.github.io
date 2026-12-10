@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 127 public repositories, totalling 384 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 127 public repositories, totalling 385 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -36,6 +36,7 @@ My 127 public repositories, totalling 384 stars — [github.com/maxgfr](https://
 - **[codexify](https://github.com/maxgfr/codexify)** — Companion toolbox for Codex: model profiles, notifications, backups (Rust).
 - **[git-pilot](https://github.com/maxgfr/git-pilot)** — AI git automation: commits, conflict resolution and rebase. Pure Bash.
 - **[git-recap](https://github.com/maxgfr/git-recap)** — Monthly commit recap with AI summaries.
+- **[harn](https://github.com/maxgfr/harn)** — Minimal coding agent in one small binary, with any model or your ChatGPT plan…
 - **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser.
 - **[scopelet](https://github.com/maxgfr/scopelet)** — Rust CLI skill that filters evidence locally before it reaches the model…
 - **[termrevive](https://github.com/maxgfr/termrevive)** — Restores your terminal sessions and coding agents after a reboot, on macOS…
@@ -164,6 +165,5 @@ My 127 public repositories, totalling 384 stars — [github.com/maxgfr](https://
 ### 🆕 Uncategorized
 
 - **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples
-- **[harn](https://github.com/maxgfr/harn)** — Ultra-light coding agent in one small Rust binary: four tools, a 200-word…
 - **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report…
 

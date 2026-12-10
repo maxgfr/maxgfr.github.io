@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 127 dépôts publics · ⭐ 384 étoiles**
+**📦 127 dépôts publics · ⭐ 385 étoiles**
 
 ---
 
@@ -30,6 +30,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 🤖 IA & outils de dev
 
+- **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire, avec n'importe quel modèle ou ton abonnement ChatGPT (Rust). · [démo](https://maxgfr.github.io/harn/)
 - **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur. · [démo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)** — Moteur de règles métier en Go : un LLM écrit les règles, le moteur les prouve et les exécute. · [démo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://maxgfr.github.io/nuee/)
@@ -191,7 +192,6 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 ## 🆕 Non classés
 
 - **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples · [site](https://dsfr-mcp.onrender.com/mcp)
-- **[harn](https://github.com/maxgfr/harn)** — Ultra-light coding agent in one small Rust binary: four tools, a 200-word prompt, any model by API key, your ChatGPT plan or the official Claude Code CLI
 - **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report, or author/review accessible markup. Zero-dependency static engine + agent judgment, with anti-hallucination check/verify gates.
 
 ---
