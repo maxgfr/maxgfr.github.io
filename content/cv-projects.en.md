@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 127 public repositories, totalling 386 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 126 public repositories, totalling 387 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -164,6 +164,5 @@ My 127 public repositories, totalling 386 stars — [github.com/maxgfr](https://
 
 ### 🆕 Uncategorized
 
-- **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples
 - **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report…
 

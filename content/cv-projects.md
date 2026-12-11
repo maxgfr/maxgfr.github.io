@@ -2,7 +2,7 @@
 title = "Projets open source"
 +++
 
-Mes 127 dépôts publics, totalisant 386 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 126 dépôts publics, totalisant 387 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -164,6 +164,5 @@ Mes 127 dépôts publics, totalisant 386 étoiles — [github.com/maxgfr](https:
 
 ### 🆕 Non classés
 
-- **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples
 - **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report…
 

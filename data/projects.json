@@ -1,13 +1,13 @@
 {
   "generated": "2026-12",
   "totals": {
-    "repos": 127,
-    "stars": 386
+    "repos": 126,
+    "stars": 387
   },
   "languages": [
     {
       "name": "TypeScript",
-      "count": 69
+      "count": 68
     },
     {
       "name": "JavaScript",
@@ -5287,7 +5287,7 @@
       "cat": 6,
       "dex": 97,
       "dexLabel": "097",
-      "stars": 11,
+      "stars": 12,
       "forks": 0,
       "language": "Python",
       "topics": [
@@ -5306,8 +5306,8 @@
       "poke": {
         "type1": "ground",
         "type2": "grass",
-        "hp": 190,
-        "level": 35,
+        "hp": 200,
+        "level": 37,
         "rarity": "rare",
         "weakness": "water",
         "moves": [
@@ -6852,60 +6852,6 @@
       }
     },
     {
-      "name": "dsfr-mcp",
-      "url": "https://github.com/maxgfr/dsfr-mcp",
-      "home": "https://dsfr-mcp.onrender.com/mcp",
-      "homeLabel": {
-        "fr": "site",
-        "en": "site"
-      },
-      "desc": {
-        "fr": "MCP server to expose DSFR docs and examples",
-        "en": "MCP server to expose DSFR docs and examples"
-      },
-      "cat": 11,
-      "dex": 126,
-      "dexLabel": "126",
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "topics": [
-        "accessibility",
-        "design-system",
-        "dsfr",
-        "france",
-        "mcp",
-        "model-context-protocol",
-        "typescript"
-      ],
-      "created": "2026-06",
-      "pushed": "2026-10",
-      "license": "MIT",
-      "poke": {
-        "type1": "bug",
-        "type2": "water",
-        "hp": 60,
-        "level": 15,
-        "rarity": "common",
-        "weakness": "flying",
-        "moves": [
-          {
-            "name": "design system",
-            "dmg": 40
-          },
-          {
-            "name": "dsfr",
-            "dmg": 30
-          }
-        ],
-        "sprite": [
-          "M3 0h2v1h-2zM7 0h2v1h-2zM3 1h2v1h-2zM7 1h2v1h-2zM3 2h2v1h-2zM7 2h2v1h-2zM2 3h8v1h-8zM4 6h1v1h-1zM7 6h1v1h-1zM4 7h4v1h-4zM4 8h4v1h-4z",
-          "M1 4h2v1h-2zM4 4h4v1h-4zM9 4h2v1h-2zM1 5h2v1h-2zM4 5h4v1h-4zM9 5h2v1h-2zM2 6h2v1h-2zM8 6h2v1h-2zM2 7h2v1h-2zM8 7h2v1h-2zM2 8h2v1h-2zM8 8h2v1h-2zM4 9h4v1h-4z",
-          "M2 9h2v1h-2zM8 9h2v1h-2zM2 10h3v1h-3zM7 10h3v1h-3zM2 11h1v1h-1zM9 11h1v1h-1z"
-        ]
-      }
-    },
-    {
       "name": "ultra11y",
       "url": "https://github.com/maxgfr/ultra11y",
       "home": null,
@@ -6915,8 +6861,8 @@
         "en": "Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report, or author/review accessible markup. Zero-dependency static engine + agent judgment, with anti-hallucination check/verify gates."
       },
       "cat": 11,
-      "dex": 127,
-      "dexLabel": "127",
+      "dex": 126,
+      "dexLabel": "126",
       "stars": 0,
       "forks": 2,
       "language": "JavaScript",
@@ -6946,8 +6892,8 @@
             "dmg": 50
           },
           {
-            "name": "audit",
-            "dmg": 40
+            "name": "accessibility",
+            "dmg": 10
           }
         ],
         "sprite": [

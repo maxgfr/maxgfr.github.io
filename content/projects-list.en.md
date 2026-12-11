@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).
 
-**📦 127 public repos · ⭐ 386 stars**
+**📦 126 public repos · ⭐ 387 stars**
 
 ---
 
@@ -191,7 +191,6 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 
 ## 🆕 Uncategorized
 
-- **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)** — MCP server to expose DSFR docs and examples · [site](https://dsfr-mcp.onrender.com/mcp)
 - **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report, or author/review accessible markup. Zero-dependency static engine + agent judgment, with anti-hallucination check/verify gates.
 
 ---
