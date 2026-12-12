@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 126,
-    "stars": 387
+    "stars": 388
   },
   "languages": [
     {
@@ -6324,8 +6324,8 @@
       "cat": 8,
       "dex": 116,
       "dexLabel": "116",
-      "stars": 0,
-      "forks": 0,
+      "stars": 1,
+      "forks": 1,
       "language": "JavaScript",
       "topics": [
         "actions",
@@ -6343,18 +6343,18 @@
       "poke": {
         "type1": "steel",
         "type2": "electric",
-        "hp": 140,
-        "level": 29,
+        "hp": 160,
+        "level": 33,
         "rarity": "common",
         "weakness": "fire",
         "moves": [
           {
             "name": "github action",
-            "dmg": 10
+            "dmg": 20
           },
           {
             "name": "harness",
-            "dmg": 30
+            "dmg": 40
           }
         ],
         "sprite": [
