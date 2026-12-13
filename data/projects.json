@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 126,
-    "stars": 388
+    "stars": 389
   },
   "languages": [
     {
@@ -866,8 +866,8 @@
       "poke": {
         "type1": "fighting",
         "type2": "fire",
-        "hp": 150,
-        "level": 30,
+        "hp": 160,
+        "level": 32,
         "rarity": "common",
         "weakness": "psychic",
         "moves": [
@@ -876,7 +876,7 @@
             "dmg": 10
           },
           {
-            "name": "chatgpt",
+            "name": "freehand",
             "dmg": 20
           }
         ],
@@ -1171,7 +1171,7 @@
       "cat": 1,
       "dex": 21,
       "dexLabel": "021",
-      "stars": 5,
+      "stars": 6,
       "forks": 0,
       "language": "Rust",
       "topics": [
@@ -1190,8 +1190,8 @@
       "poke": {
         "type1": "ghost",
         "type2": "fire",
-        "hp": 170,
-        "level": 37,
+        "hp": 180,
+        "level": 39,
         "rarity": "uncommon",
         "weakness": "dark",
         "moves": [
@@ -1500,7 +1500,7 @@
         "homebrew"
       ],
       "created": "2026-04",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -2026,7 +2026,7 @@
         "streaming"
       ],
       "created": "2026-03",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ghost",

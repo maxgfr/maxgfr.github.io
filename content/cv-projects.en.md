@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 126 public repositories, totalling 388 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 126 public repositories, totalling 389 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
