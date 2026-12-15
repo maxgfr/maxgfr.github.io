@@ -2,14 +2,14 @@
 title = "Open-source projects"
 +++
 
-My 126 public repositories, totalling 389 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 126 public repositories, totalling 387 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
 - **[reconstruct](https://github.com/maxgfr/reconstruct)** — Analyzes a repo and writes the PRDs to rebuild it from scratch.
 - **[ultrasearch](https://github.com/maxgfr/ultrasearch)** — Web research without API keys, delivered as a report with checked citations.
-- **[ultrasec](https://github.com/maxgfr/ultrasec)** — Security audit agent that traces vulnerabilities across files and verifies…
 - **[construct](https://github.com/maxgfr/construct)** — Turns a product idea into buildable specs (SRD/PRD).
+- **[ultrasec](https://github.com/maxgfr/ultrasec)** — Security audit agent that traces vulnerabilities across files and verifies…
 - **[ultrastock](https://github.com/maxgfr/ultrastock)** — Investing copilot for agents: stocks, ETFs, crypto, with sourced figures.
 - **[skills](https://github.com/maxgfr/skills)** — My agent skills, which change how an agent works. Install with `npx skills…
 - **[ultradoc](https://github.com/maxgfr/ultradoc)** — Sourced Q&A and reference docs for any open source project, from its code…
