@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 126 public repositories, totalling 387 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 125 public repositories, totalling 387 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -161,8 +161,4 @@ My 126 public repositories, totalling 387 stars — [github.com/maxgfr](https://
 - **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — My GitHub stars, sorted and rebuilt daily by starsmith.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Source of a writer's website.
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Homebrew tap for my CLI tools.
-
-### 🆕 Uncategorized
-
-- **[ultra11y](https://github.com/maxgfr/ultra11y)** — Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report…
 
