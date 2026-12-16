@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).
 
-**📦 125 public repos · ⭐ 387 stars**
+**📦 126 public repos · ⭐ 389 stars**
 
 ---
 
@@ -61,6 +61,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Bash script that watches APIs and websites and notifies you on changes.
 - **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scans JS projects for vulnerable npm packages.
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — GitHub maintenance scripts: bulk unstar, org clone, fork cleanup and more.
+- **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost from the terminal: mark all as read, clean up, send and export.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Makes scanned PDFs and photos searchable and copyable with local OCR.
 - **[manga-anim](https://github.com/maxgfr/manga-anim)** — Turns manga pages into narrated videos, locally on Apple Silicon (Rust). · [demo](https://maxgfr.github.io/manga-anim/)
 - **[otpx](https://github.com/maxgfr/otpx)** — Your 2FA codes in the terminal and the browser, encrypted and synced (Rust). · [demo](https://maxgfr.github.io/otpx/)

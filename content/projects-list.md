@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 125 dépôts publics · ⭐ 387 étoiles**
+**📦 126 dépôts publics · ⭐ 389 étoiles**
 
 ---
 
@@ -61,6 +61,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Script Bash qui surveille API et sites web et prévient en cas de changement.
 - **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scanne les projets JS à la recherche de paquets npm vulnérables.
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des forks, etc.
+- **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost dans le terminal : tout marquer comme lu, nettoyer, envoyer et exporter.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.
 - **[manga-anim](https://github.com/maxgfr/manga-anim)** — Transforme des planches de manga en vidéos narrées, en local sur Apple Silicon (Rust). · [démo](https://maxgfr.github.io/manga-anim/)
 - **[otpx](https://github.com/maxgfr/otpx)** — Tes codes 2FA dans le terminal et le navigateur, chiffrés et synchronisés (Rust). · [démo](https://maxgfr.github.io/otpx/)

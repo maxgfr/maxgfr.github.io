@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 125 public repositories, totalling 387 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 126 public repositories, totalling 389 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -55,6 +55,7 @@ My 125 public repositories, totalling 387 stars — [github.com/maxgfr](https://
 - **[snatch](https://github.com/maxgfr/snatch)** — Video downloader: yt-dlp first, browser extraction for stubborn sites.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Makes scanned PDFs and photos searchable and copyable with local OCR.
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — GitHub maintenance scripts: bulk unstar, org clone, fork cleanup and more.
+- **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost from the terminal: mark all as read, clean up, send and export.
 - **[ratio-master](https://github.com/maxgfr/ratio-master)** — Torrent ratio tool that talks to BitTorrent trackers.
 - **[rshc](https://github.com/maxgfr/rshc)** — Rust rewrite of SHC: compiles shell scripts into encrypted binaries.
 - **[unsleep](https://github.com/maxgfr/unsleep)** — Tiny executable that keeps the machine awake.

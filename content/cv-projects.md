@@ -2,7 +2,7 @@
 title = "Projets open source"
 +++
 
-Mes 125 dépôts publics, totalisant 387 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 126 dépôts publics, totalisant 389 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -55,6 +55,7 @@ Mes 125 dépôts publics, totalisant 387 étoiles — [github.com/maxgfr](https:
 - **[snatch](https://github.com/maxgfr/snatch)** — Téléchargeur de vidéos : yt-dlp d'abord, extraction navigateur pour les sites…
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des…
+- **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost dans le terminal : tout marquer comme lu, nettoyer, envoyer et…
 - **[ratio-master](https://github.com/maxgfr/ratio-master)** — Outil de ratio torrent qui dialogue avec les trackers BitTorrent.
 - **[rshc](https://github.com/maxgfr/rshc)** — Réécriture en Rust de SHC : compile des scripts shell en binaires chiffrés.
 - **[unsleep](https://github.com/maxgfr/unsleep)** — Petit exécutable qui empêche la mise en veille.
