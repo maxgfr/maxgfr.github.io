@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 126,
-    "stars": 389
+    "stars": 390
   },
   "languages": [
     {
@@ -2880,7 +2880,7 @@
         "no-backend"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -4460,7 +4460,7 @@
       "cat": 3,
       "dex": 82,
       "dexLabel": "082",
-      "stars": 86,
+      "stars": 87,
       "forks": 10,
       "language": "TypeScript",
       "topics": [
@@ -5018,7 +5018,7 @@
         "privacy"
       ],
       "created": "2026-08",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
