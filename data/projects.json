@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 126,
-    "stars": 390
+    "stars": 391
   },
   "languages": [
     {
@@ -2322,7 +2322,7 @@
       "cat": 2,
       "dex": 43,
       "dexLabel": "043",
-      "stars": 5,
+      "stars": 6,
       "forks": 0,
       "language": "Rust",
       "topics": [
@@ -2341,8 +2341,8 @@
       "poke": {
         "type1": "grass",
         "type2": "fire",
-        "hp": 180,
-        "level": 35,
+        "hp": 190,
+        "level": 36,
         "rarity": "uncommon",
         "weakness": "fire",
         "moves": [
