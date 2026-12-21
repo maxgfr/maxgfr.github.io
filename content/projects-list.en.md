@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).
 
-**📦 126 public repos · ⭐ 392 stars**
+**📦 124 public repos · ⭐ 357 stars**
 
 ---
 
@@ -31,7 +31,6 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 ## 🤖 AI & dev tooling
 
 - **[harn](https://github.com/maxgfr/harn)** — Minimal coding agent in one small binary: a shell, editable context and a meter for the model, with your models, ChatGPT plan or the Claude CLI (Rust). · [demo](https://maxgfr.github.io/harn/)
-- **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser. · [demo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)** — Business rules engine in Go: an LLM writes the rules, the engine proves and runs them. · [demo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)** — Turns a group's laptops and phones into a private, short-lived cloud from one link. · [demo](https://maxgfr.github.io/nuee/)
 - **[codeindex](https://github.com/maxgfr/codeindex)** — Zero-dependency repo indexer: symbols, imports and link graph, as a CLI and MCP server. · [demo](https://maxgfr.github.io/codeindex/)
@@ -47,6 +46,12 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[git-pilot](https://github.com/maxgfr/git-pilot)** — AI git automation: commits, conflict resolution and rebase. Pure Bash.
 - **[git-recap](https://github.com/maxgfr/git-recap)** — Monthly commit recap with AI summaries.
 - **[llm-models](https://github.com/maxgfr/llm-models)** — Fetches the latest LLM models from OpenRouter and models.dev. · [npm](https://www.npmjs.com/package/llm-models)
+
+---
+
+## 🔬 Research
+
+- **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser. · [demo](https://maxgfr.github.io/neoteny/)
 - **[skycmd](https://github.com/maxgfr/skycmd)** — Tiny decision models trained from scratch in Rust, that play games live in the browser. · [demo](https://maxgfr.github.io/skycmd/)
 
 ---
@@ -172,13 +177,6 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[github-change-json](https://github.com/maxgfr/github-change-json)** — GitHub Action to change a value in a JSON file. · [marketplace](https://github.com/marketplace/actions/github-change-json)
 - **[github-commit-push-file](https://github.com/maxgfr/github-commit-push-file)** — GitHub Action to commit and push a file. · [marketplace](https://github.com/marketplace/actions/github-commit-push-file)
 - **[github-multi-deployments](https://github.com/maxgfr/github-multi-deployments)** — GitHub Action to manage deployments across environments. · [marketplace](https://github.com/marketplace/actions/github-multi-deployments)
-
----
-
-## 🚀 Starters & templates
-
-- **[typescript-swc-starter](https://github.com/maxgfr/typescript-swc-starter)** — Minimal TypeScript + SWC starter for CJS and ESM packages. · [npm](https://www.npmjs.com/package/typescript-swc-starter)
-- **[typescript-react-lib-swc](https://github.com/maxgfr/typescript-react-lib-swc)** — Minimal TypeScript + SWC starter for React component libraries. · [demo](https://maxgfr.github.io/typescript-react-lib-swc)
 
 ---
 

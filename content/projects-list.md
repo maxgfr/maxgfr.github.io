@@ -5,7 +5,7 @@ template = "projects-list.html"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 126 dépôts publics · ⭐ 392 étoiles**
+**📦 124 dépôts publics · ⭐ 357 étoiles**
 
 ---
 
@@ -31,7 +31,6 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 ## 🤖 IA & outils de dev
 
 - **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire : un shell, un contexte éditable et un compteur pour le modèle, avec tes modèles, ton abonnement ChatGPT ou le CLI Claude (Rust). · [démo](https://maxgfr.github.io/harn/)
-- **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur. · [démo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)** — Moteur de règles métier en Go : un LLM écrit les règles, le moteur les prouve et les exécute. · [démo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://maxgfr.github.io/nuee/)
 - **[codeindex](https://github.com/maxgfr/codeindex)** — Indexeur de dépôt zéro-dépendance : symboles, imports et graphe de liens, en CLI et serveur MCP. · [démo](https://maxgfr.github.io/codeindex/)
@@ -47,6 +46,12 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[git-pilot](https://github.com/maxgfr/git-pilot)** — Automatisation git par IA : commits, conflits et rebase. 100% Bash.
 - **[git-recap](https://github.com/maxgfr/git-recap)** — Récap mensuel des commits avec résumés par IA.
 - **[llm-models](https://github.com/maxgfr/llm-models)** — Récupère les derniers modèles LLM depuis OpenRouter et models.dev. · [npm](https://www.npmjs.com/package/llm-models)
+
+---
+
+## 🔬 Recherche
+
+- **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur. · [démo](https://maxgfr.github.io/neoteny/)
 - **[skycmd](https://github.com/maxgfr/skycmd)** — Modèles de décision minuscules entraînés de zéro en Rust, qui jouent en direct dans le navigateur. · [démo](https://maxgfr.github.io/skycmd/)
 
 ---
@@ -172,13 +177,6 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[github-change-json](https://github.com/maxgfr/github-change-json)** — GitHub Action pour modifier une valeur dans un fichier JSON. · [marketplace](https://github.com/marketplace/actions/github-change-json)
 - **[github-commit-push-file](https://github.com/maxgfr/github-commit-push-file)** — GitHub Action pour committer et pousser un fichier. · [marketplace](https://github.com/marketplace/actions/github-commit-push-file)
 - **[github-multi-deployments](https://github.com/maxgfr/github-multi-deployments)** — GitHub Action pour gérer les déploiements sur plusieurs environnements. · [marketplace](https://github.com/marketplace/actions/github-multi-deployments)
-
----
-
-## 🚀 Starters & templates
-
-- **[typescript-swc-starter](https://github.com/maxgfr/typescript-swc-starter)** — Starter TypeScript + SWC minimaliste pour paquets CJS et ESM. · [npm](https://www.npmjs.com/package/typescript-swc-starter)
-- **[typescript-react-lib-swc](https://github.com/maxgfr/typescript-react-lib-swc)** — Starter TypeScript + SWC minimaliste pour bibliothèques de composants React. · [démo](https://maxgfr.github.io/typescript-react-lib-swc)
 
 ---
 

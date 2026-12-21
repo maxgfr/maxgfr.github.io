@@ -2,7 +2,7 @@
 title = "Open-source projects"
 +++
 
-My 126 public repositories, totalling 392 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 124 public repositories, totalling 357 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -31,16 +31,19 @@ My 126 public repositories, totalling 392 stars — [github.com/maxgfr](https://
 - **[llm-models](https://github.com/maxgfr/llm-models)** — Fetches the latest LLM models from OpenRouter and models.dev.
 - **[nuee](https://github.com/maxgfr/nuee)** — Turns a group's laptops and phones into a private, short-lived cloud from one…
 - **[sift](https://github.com/maxgfr/sift)** — Tells you which LLM quantization fits your machine and how fast it runs…
-- **[skycmd](https://github.com/maxgfr/skycmd)** — Tiny decision models trained from scratch in Rust, that play games live in…
 - **[claudfeine](https://github.com/maxgfr/claudfeine)** — Keeps your machine awake while Claude Code or Codex runs.
 - **[codexify](https://github.com/maxgfr/codexify)** — Companion toolbox for Codex: model profiles, notifications, backups (Rust).
 - **[git-pilot](https://github.com/maxgfr/git-pilot)** — AI git automation: commits, conflict resolution and rebase. Pure Bash.
 - **[git-recap](https://github.com/maxgfr/git-recap)** — Monthly commit recap with AI summaries.
 - **[harn](https://github.com/maxgfr/harn)** — Minimal coding agent in one small binary: a shell, editable context and a…
-- **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser.
 - **[scopelet](https://github.com/maxgfr/scopelet)** — Rust CLI skill that filters evidence locally before it reaches the model…
 - **[termrevive](https://github.com/maxgfr/termrevive)** — Restores your terminal sessions and coding agents after a reboot, on macOS…
 - **[webindex](https://github.com/maxgfr/webindex)** — Turns any URL, document or video into clean, citable text, as a CLI and MCP…
+
+### 🔬 Research
+
+- **[skycmd](https://github.com/maxgfr/skycmd)** — Tiny decision models trained from scratch in Rust, that play games live in…
+- **[neoteny](https://github.com/maxgfr/neoteny)** — A small language model that keeps learning as it lives, in the browser.
 
 ### 🛠️ CLIs & system tools
 
@@ -151,11 +154,6 @@ My 126 public repositories, totalling 392 stars — [github.com/maxgfr](https://
 - **[github-multi-deployments](https://github.com/maxgfr/github-multi-deployments)** — GitHub Action to manage deployments across environments.
 - **[harness-action](https://github.com/maxgfr/harness-action)** — Runs a coding agent (OpenCode, Codex, Pi, OpenClaw) in GitHub Actions, with…
 - **[starsmith](https://github.com/maxgfr/starsmith)** — Turns your GitHub stars into an awesome list sorted by AI, with a searchable…
-
-### 🚀 Starters & templates
-
-- **[typescript-swc-starter](https://github.com/maxgfr/typescript-swc-starter)** — Minimal TypeScript + SWC starter for CJS and ESM packages.
-- **[typescript-react-lib-swc](https://github.com/maxgfr/typescript-react-lib-swc)** — Minimal TypeScript + SWC starter for React component libraries.
 
 ### 🧩 Other
 
