@@ -7,11 +7,11 @@
   "languages": [
     {
       "name": "TypeScript",
-      "count": 67
+      "count": 66
     },
     {
       "name": "JavaScript",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Rust",
@@ -19,7 +19,7 @@
     },
     {
       "name": "Shell",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Python",
@@ -1336,7 +1336,7 @@
         "homebrew"
       ],
       "created": "2026-06",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -1544,7 +1544,7 @@
         "codex"
       ],
       "created": "2026-03",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -1813,7 +1813,7 @@
         "apple-silicon"
       ],
       "created": "2026-06",
-      "pushed": "2026-09",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ghost",
@@ -1969,7 +1969,7 @@
         "subtitles"
       ],
       "created": "2026-03",
-      "pushed": "2026-09",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fairy",
@@ -2009,7 +2009,7 @@
       "dexLabel": "037",
       "stars": 1,
       "forks": 0,
-      "language": "JavaScript",
+      "language": "Shell",
       "topics": [
         "bash",
         "cdp",
@@ -2025,7 +2025,7 @@
       "license": "MIT",
       "poke": {
         "type1": "ghost",
-        "type2": "electric",
+        "type2": "steel",
         "hp": 90,
         "level": 24,
         "rarity": "common",
@@ -2177,7 +2177,7 @@
         "github-helpers"
       ],
       "created": "2026-04",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ghost",
@@ -2281,7 +2281,7 @@
         "paddleocr"
       ],
       "created": "2026-01",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "psychic",
@@ -2443,7 +2443,7 @@
         "simulation"
       ],
       "created": "2026-02",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -2498,7 +2498,7 @@
         "typescript"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -5293,7 +5293,7 @@
         "two-player"
       ],
       "created": "2026-10",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dragon",
@@ -5403,7 +5403,7 @@
         "historical-data"
       ],
       "created": "2022-03",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "dark",
@@ -5455,7 +5455,7 @@
         "macd"
       ],
       "created": "2026-03",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": null,
       "poke": {
         "type1": "dark",
@@ -5510,7 +5510,7 @@
         "typescript"
       ],
       "created": "2022-12",
-      "pushed": "2026-04",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ground",
@@ -5675,7 +5675,7 @@
         "ols"
       ],
       "created": "2026-04",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ice",
@@ -5730,7 +5730,7 @@
         "similarities"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ice",
@@ -5785,7 +5785,7 @@
         "vote"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fighting",
@@ -5839,7 +5839,7 @@
         "typescript"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ice",
@@ -5894,7 +5894,7 @@
         "standard-deviation"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ice",
@@ -6004,7 +6004,7 @@
         "typescript"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "fairy",
@@ -6057,7 +6057,7 @@
         "zero-dependency"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "steel",
@@ -6112,7 +6112,7 @@
         "typescript"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "flying",
@@ -6165,7 +6165,7 @@
         "zero-dependencies"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": null,
       "poke": {
         "type1": "flying",
@@ -6220,7 +6220,7 @@
         "typescript"
       ],
       "created": "2022-12",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": null,
       "poke": {
         "type1": "flying",
@@ -6275,7 +6275,7 @@
         "js"
       ],
       "created": "2022-11",
-      "pushed": "2026-09",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "ghost",
@@ -6318,7 +6318,7 @@
       "dexLabel": "116",
       "stars": 3,
       "forks": 0,
-      "language": "TypeScript",
+      "language": "JavaScript",
       "topics": [
         "api",
         "api-money",
@@ -6330,11 +6330,11 @@
         "sdk"
       ],
       "created": "2020-07",
-      "pushed": "2026-10",
+      "pushed": "2026-12",
       "license": null,
       "poke": {
         "type1": "water",
-        "type2": null,
+        "type2": "electric",
         "hp": 100,
         "level": 71,
         "rarity": "uncommon",
@@ -6493,7 +6493,7 @@
         "update-json"
       ],
       "created": "2022-03",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "poison",
@@ -6547,7 +6547,7 @@
         "push"
       ],
       "created": "2022-05",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "steel",
@@ -6602,7 +6602,7 @@
         "multi-deployments"
       ],
       "created": "2022-03",
-      "pushed": "2026-11",
+      "pushed": "2026-12",
       "license": "MIT",
       "poke": {
         "type1": "electric",
@@ -6645,7 +6645,7 @@
       "dexLabel": "122",
       "stars": 23,
       "forks": 3,
-      "language": null,
+      "language": "JavaScript",
       "topics": [
         "ai",
         "awesome",
@@ -6661,7 +6661,7 @@
       "license": null,
       "poke": {
         "type1": "psychic",
-        "type2": "normal",
+        "type2": "electric",
         "hp": 250,
         "level": 97,
         "rarity": "rare",
