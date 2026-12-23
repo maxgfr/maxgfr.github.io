@@ -17,6 +17,7 @@ button { font: inherit; min-height: 2.75rem; padding: .5rem 1rem; cursor: pointe
 <h1>Send your data to its new address</h1>
 <p id="what">Open this page from the new address of the app: <code>https://&lt;app&gt;.maxgfr.fr/move.html</code>.</p>
 <p><button id="go" type="button" hidden></button></p>
+<p><button id="erase" type="button" hidden></button></p>
 <p id="status" role="status"></p>
 </main>
 <noscript>This page needs JavaScript.</noscript>
@@ -30,8 +31,9 @@ const say = (text) => { $("status").textContent = text; };
 const app = location.hash.slice(1);
 const names = Object.hasOwn(APPS, app) ? APPS[app] : null;
 const target = `https://${app}.maxgfr.fr`;
-/** "tick-*" is a prefix, anything else a whole name. */
-const mine = (list, name) => (list ?? []).some((n) => (n.endsWith("*") ? name.startsWith(n.slice(0, -1)) : name === n));
+/** "tick-*" is a prefix, anything else a whole name. Cursus still lives here: its data is never anyone else's. */
+const mine = (list, name) => !/cursus/i.test(name)
+  && (list ?? []).some((n) => (n.endsWith("*") ? name.startsWith(n.slice(0, -1)) : name === n));
 
 const settled = (request) => new Promise((resolve, reject) => {
   request.onsuccess = () => resolve(request.result);
@@ -133,6 +135,26 @@ async function sendAll() {
   await retire();
 }
 
+/** Deletes what this app keeps here, and nothing else: clearing the whole site would empty the other apps too. */
+async function eraseOld() {
+  for (const { name } of await indexedDB.databases()) {
+    if (!mine(names.databases, name)) continue;
+    await new Promise((resolve, reject) => {
+      const request = indexedDB.deleteDatabase(name);
+      request.onsuccess = () => resolve();
+      request.onerror = () => reject(request.error);
+      request.onblocked = () => say(`Close the other tabs of ${app}: it goes on by itself.`);
+    });
+  }
+  if (names.files) {
+    const root = await navigator.storage.getDirectory();
+    const own = [];
+    for await (const name of root.keys()) if (mine(names.files, name)) own.push(name);
+    for (const name of own) await root.removeEntry(name, { recursive: true });
+  }
+  for (const key of Object.keys({ ...localStorage })) if (mine(names.settings, key)) localStorage.removeItem(key);
+}
+
 let greeted = false;
 addEventListener("message", (event) => {
   if (!names || event.origin !== target || event.source !== opener || event.data?.app !== app) return;
@@ -156,10 +178,31 @@ $("go").addEventListener("click", async () => {
   say("Copying…");
   try {
     await sendAll();
-    say("Done. You can close this window.");
+    say("Done. You can close this window. Once you have checked the app at its new address, the copy left here can go.");
+    $("erase").textContent = `Delete the old ${app} data from this address`;
+    $("erase").hidden = false;
   } catch (error) {
     say(`Stopped: ${error?.message ?? error} Nothing was removed here.`);
     $("go").disabled = false;
+  }
+});
+
+let sure = false;
+$("erase").addEventListener("click", async () => {
+  if (!sure) {
+    sure = true;
+    $("erase").textContent = `Yes, delete it: ${app} opens at its new address`;
+    say("This cannot be undone. Open the app at its new address first, and check that everything is there.");
+    return;
+  }
+  $("erase").disabled = true;
+  try {
+    await eraseOld();
+    $("erase").hidden = true;
+    say(`The old ${app} data is deleted. Nothing else at this address was touched.`);
+  } catch (error) {
+    say(`Not everything was deleted: ${error?.message ?? error}`);
+    $("erase").disabled = false;
   }
 });
 
