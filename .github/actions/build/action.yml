@@ -26,6 +26,10 @@ runs:
         BASE_URL: ${{ inputs.base-url }}
       run: zola build --base-url "$BASE_URL"
 
+    - name: List the sitemaps of the apps
+      shell: bash
+      run: node .github/scripts/app-sitemaps.mjs ./public
+
     # Renders /cv, /cv-1page and their EN twins to PDF with the Chrome that
     # ships on the runner, and drops the twelve files into ./public so they are
     # published with the site. The PDFs are never committed: they are rebuilt
