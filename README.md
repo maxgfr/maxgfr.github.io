@@ -139,6 +139,12 @@ Hats, references and apps are lists in the front matter of `content/_index.md` a
 needs a picture, `static/apps/<repository>.webp`, 1120 × 700; its address comes from
 `data/projects.json`.
 
+### Apps page
+
+`/apps` shows every app listed in the front matter of `content/apps.md` and its twin, with the same
+pictures. An app without one still shows, by its name and description. A picture is the app in
+use, with made-up data: never a real person's.
+
 ### Site Information
 
 Update site metadata in `config.toml`:

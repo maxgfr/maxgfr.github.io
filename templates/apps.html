@@ -3,7 +3,8 @@
 {#
   /apps: the web apps one can open right away, grouped by use, each linked at its own
   address. The groups are in the front matter of content/apps{,.en}.md; everything
-  else comes from data/projects.json, like the /projects views.
+  else comes from data/projects.json, like the /projects views, and the picture from
+  static/apps/<name>.webp: an app without one shows its name and description only.
 #}
 
 {% block content %}
@@ -14,19 +15,28 @@
     </header>
     <div class="post-content">
         {% set en = page.lang == "en" %}{% set prose = page.content %}{% include "partials/prose.html" %}
-
-        {% for group in page.extra.groups %}
-        <h2>{{ group.title }}</h2>
-        <ul>
-            {% for name in group.apps %}
-            {% for repo in data.repos %}
-            {% if repo.name == name and repo.home %}
-            <li><a href="{{ repo.home }}">{{ repo.name }}</a>{% if page.lang == "en" %}: {% else %}&nbsp;: {% endif %}{{ repo.desc[page.lang] }}</li>
-            {% endif %}
-            {% endfor %}
-            {% endfor %}
-        </ul>
-        {% endfor %}
     </div>
+
+    {% for group in page.extra.groups %}
+    <h2>{{ group.title }}</h2>
+    <ul class="shots shots-all">
+        {% for name in group.apps %}
+        {% for repo in data.repos %}
+        {% if repo.name == name and repo.home %}
+        {% set shot = "apps/" ~ name ~ ".webp" %}
+        <li>
+            <a href="{{ repo.home }}">
+                {% if get_image_metadata(path=shot, allow_missing=true) %}
+                <img src="{{ get_url(path=shot) }}" width="1120" height="700" alt="{% if en %}{{ name }}, screenshot{% else %}Capture d’écran de {{ name }}{% endif %}" loading="lazy" decoding="async">
+                {% endif %}
+                <h3>{{ name }}</h3>
+                <p>{{ repo.desc[page.lang] }}</p>
+            </a>
+        </li>
+        {% endif %}
+        {% endfor %}
+        {% endfor %}
+    </ul>
+    {% endfor %}
 </article>
 {% endblock content %}

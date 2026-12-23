@@ -51,66 +51,7 @@
   white-space: nowrap;
 }
 
-/* The apps, shown rather than described: one large, then pairs. */
-.shots {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2.5rem 2rem;
-  margin: 1.5rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.shots > li {
-  margin: 0;
-}
-
-.shots > li::marker {
-  content: none;
-}
-
-.shots a {
-  display: block;
-  color: var(--text);
-  text-decoration: none;
-}
-
-.shots a:hover {
-  background: none;
-}
-
-.shots img {
-  width: 100%;
-  aspect-ratio: 8 / 5;
-  border: 2px dashed var(--accent);
-  border-radius: 10px;
-  transition: border-color 0.2s ease;
-}
-
-.shots a:hover img,
-.shots a:focus-visible img {
-  border-style: solid;
-  border-color: var(--link);
-}
-
-.shots h3 {
-  margin: 0.75rem 0 0.25rem;
-  color: var(--link);
-}
-
-.shots a:hover h3 {
-  text-decoration: underline;
-  text-underline-offset: 0.22em;
-}
-
-.shots h3::before {
-  content: "» ";
-}
-
-.shots p {
-  margin: 0;
-}
-
+/* The first app of the home takes the whole width. */
 .shots > .shot-lead {
   grid-column: 1 / -1;
 }
@@ -135,7 +76,6 @@
     grid-column: 1 / -1;
   }
 
-  .shots,
   .shot-lead a {
     grid-template-columns: minmax(0, 1fr);
   }
