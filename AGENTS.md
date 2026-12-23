@@ -9,7 +9,8 @@ The site is served at https://maxgfr.fr/ by the Pages site of `maxgfr/maxgfr`, w
 `gh workflow run site.yml -R maxgfr/maxgfr`). **Never give this repository a custom domain**: GitHub
 would move every `maxgfr.github.io/<project>/` page to it, and Cursus keeps its users' data under
 `https://maxgfr.github.io/cursus/`. `static/move/` must stay served here for the same reason: it reads
-what the apps stored at their old address.
+what the apps stored at their old address. The other pages only lead to maxgfr.fr
+(`.github/scripts/old-address.mjs`).
 
 ## Skills
 

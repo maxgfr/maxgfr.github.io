@@ -21,15 +21,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Until https://maxgfr.fr/ answers, this address keeps the whole site.
       - uses: ./.github/actions/build
-        with:
-          base-url: https://maxgfr.github.io
+
+      # The site itself is published at https://maxgfr.fr/ by maxgfr/maxgfr (see
+      # AGENTS.md). This address keeps what must stay on it and leads the rest there.
+      - name: Turn the pages into redirects
+        run: node .github/scripts/old-address.mjs ./public ./old-address
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ./old-address
 
   deploy:
     environment:
