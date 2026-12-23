@@ -54,6 +54,7 @@ enable_search = true
 ## Navigation
 header_nav = [
   { url = "/", name_en = "/home", name_fr = "/accueil", short_en = "/~", short_fr = "/~" },
+  { url = "/freelance", name_en = "/freelance", name_fr = "/freelance", short_en = "/hire", short_fr = "/dev" },
   { url = "/experience", name_en = "/experience", name_fr = "/expérience", short_en = "/xp", short_fr = "/xp" },
   { url = "/education", name_en = "/education", name_fr = "/formation", short_en = "/lvl", short_fr = "/lvl" },
   { url = "/skills", name_en = "/skills", name_fr = "/compétences", short_en = "/++", short_fr = "/++" },
