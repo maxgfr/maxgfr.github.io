@@ -374,7 +374,9 @@
     });
 
     input.addEventListener('keydown', (event) => {
-        if (event.key === 'Tab') {
+        // Only Tab on a word completes it: an empty prompt and Shift+Tab leave the field,
+        // or a keyboard visitor could never get past it.
+        if (event.key === 'Tab' && !event.shiftKey && input.value) {
             event.preventDefault();
             complete();
         } else if (event.key === 'ArrowUp') {
