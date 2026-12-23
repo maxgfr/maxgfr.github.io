@@ -88,7 +88,8 @@
                 {% if en %}{% set other_lang = 'fr' %}{% set other_name = 'Français' %}{% else %}{% set other_lang = 'en' %}{% set other_name = 'English' %}{% endif %}
                 {% set other_url = '/' %}
                 {% if other_lang == 'en' %}{% set other_url = '/en/' %}{% endif %}
-                {% for t in translations %}{% if t.lang == other_lang %}{% set_global other_url = t.permalink %}{% endif %}{% endfor %}
+                {% set_global has_other = false %}
+                {% for t in translations %}{% if t.lang == other_lang %}{% set_global other_url = t.permalink %}{% set_global has_other = true %}{% endif %}{% endfor %}
                 <a id="lang-link" href="{{ other_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}" aria-label="{{ other_name }}" title="{{ other_name }}" data-lang="{{ other_lang }}">{{ other_lang }}</a>
 
                 {% if en %}
@@ -113,8 +114,11 @@
 
         {# The other language, offered in its own words. Hidden until static/js/language.js
            sees a browser that prefers it: the page itself never sends anyone elsewhere, so
-           both addresses can be shared, and found in a search, as they are. #}
+           both addresses can be shared, and found in a search, as they are. Left out when
+           there is no such page, as on the 404. #}
+        {% if has_other %}
         <p id="lang-offer" class="lang-offer" lang="{{ other_lang }}" hidden><a href="{{ other_url }}" hreflang="{{ other_lang }}">{% if en %}Cette page existe en français{% else %}This page is also in English{% endif %}</a></p>
+        {% endif %}
 
         <main id="main">
             {% block content %}{% endblock %}
