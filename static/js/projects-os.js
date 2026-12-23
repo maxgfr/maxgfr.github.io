@@ -4,11 +4,11 @@
 // the desktop can never disagree about what exists (the same contract as
 // projects-shell.js). Absent the markup, this file does nothing anywhere else.
 //
-// The apps hosted under https://maxgfr.github.io/<app>/ open in windows. The
-// iframe is sandboxed WITHOUT allow-top-navigation: not to contain the apps (they
-// are this site's own, same origin), but so that one which busts out of frames
-// cannot navigate the whole desktop away. Everything else is a shortcut to a new
-// tab: GitHub, npm and skills.sh all refuse to be framed.
+// The apps hosted under https://<app>.maxgfr.fr/ (or still under
+// https://maxgfr.github.io/<app>/) open in windows. The iframe is sandboxed
+// WITHOUT allow-top-navigation, so that an app which busts out of frames cannot
+// navigate the whole desktop away. Everything else is a shortcut to a new tab:
+// GitHub, npm and skills.sh all refuse to be framed.
 //
 // A few of the apps encrypt what you put in them and refuse to be framed on
 // purpose, as anti-clickjacking. Their window says so and offers a tab instead;
@@ -43,13 +43,14 @@
     const boot = document.getElementById('os-boot');
     const readmeTpl = document.getElementById('os-readme');
 
-    const FRAMABLE_HOST = 'maxgfr.github.io';
-    // Known to refuse framing, each on purpose: pdfvault, hush and veil wipe
-    // themselves when window.top !== window.self (hush and veil also try to
-    // navigate the top), obscura does the same from a lazy chunk, and aparte's
-    // service worker answers with frame-ancestors 'none'. Anything else that
-    // refuses is caught at runtime — see refused().
-    const LOCKED = new Set(['pdfvault', 'hush', 'veil', 'obscura', 'aparte']);
+    // Known to refuse framing, each on purpose: most wipe themselves when
+    // window.top !== window.self, and aparte's service worker answers with
+    // frame-ancestors 'none'. The list must be complete for the apps that have a
+    // domain of their own: only a refusal under this very origin can be seen at
+    // runtime — see refused().
+    const LOCKED = new Set([
+        'agora', 'amphi', 'aparte', 'hush', 'nubes', 'obscura', 'pdfvault', 'pixvault', 'veil', 'verbatim',
+    ]);
     const ALLOW = 'clipboard-read; clipboard-write; fullscreen; camera; microphone; display-capture';
     const SANDBOX = [
         'allow-scripts', 'allow-same-origin', 'allow-forms', 'allow-modals', 'allow-popups',
@@ -70,7 +71,8 @@
         if (!home) return false;
         try {
             const url = new URL(home);
-            return url.hostname === FRAMABLE_HOST && url.pathname.length > 1;
+            return /^[a-z0-9-]+\.maxgfr\.fr$/.test(url.hostname)
+                || (url.hostname === 'maxgfr.github.io' && url.pathname.length > 1);
         } catch {
             return false;
         }
@@ -479,8 +481,8 @@
         });
     }
 
-    // Did the app refuse to be framed? Only answerable same-origin, i.e. on the
-    // live site; under `zola serve` the apps are cross-origin and this says no.
+    // Did the app refuse to be framed? Only answerable same-origin, i.e. for an app
+    // still under this site's own address; for the others this says no.
     // A refusal looks like one of: an error page (frame-ancestors, which is a
     // different origin, so no document), or a document the app emptied itself.
     function refused(frame, app) {

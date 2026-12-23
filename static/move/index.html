@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Send your data to its new address</title>
+<style>
+:root { color-scheme: light dark; font: 1rem/1.5 system-ui, sans-serif; }
+body { max-width: 36rem; margin: 0 auto; padding: 2rem 1rem; }
+button { font: inherit; min-height: 2.75rem; padding: .5rem 1rem; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+<h1>Send your data to its new address</h1>
+<p id="what">Open this page from the new address of the app: <code>https://&lt;app&gt;.maxgfr.fr/move.html</code>.</p>
+<p><button id="go" type="button" hidden></button></p>
+<p id="status" role="status"></p>
+</main>
+<noscript>This page needs JavaScript.</noscript>
+<script src="apps.js"></script>
+<script>
+"use strict";
+// The old half of https://<app>.maxgfr.fr/move.html. Every app used to share this origin: APPS (apps.js)
+// says which names are whose, and an app's data only ever goes to that app's own address.
+const $ = (id) => document.getElementById(id);
+const say = (text) => { $("status").textContent = text; };
+const app = location.hash.slice(1);
+const names = Object.hasOwn(APPS, app) ? APPS[app] : null;
+const target = `https://${app}.maxgfr.fr`;
+/** "tick-*" is a prefix, anything else a whole name. */
+const mine = (list, name) => (list ?? []).some((n) => (n.endsWith("*") ? name.startsWith(n.slice(0, -1)) : name === n));
+
+const settled = (request) => new Promise((resolve, reject) => {
+  request.onsuccess = () => resolve(request.result);
+  request.onerror = () => reject(request.error);
+});
+
+let next = 0;
+const waiting = new Map();
+/** Sends one step and waits until the other side has stored it: the memory never holds more than that. */
+const send = (step, data) => new Promise((resolve, reject) => {
+  const id = next++;
+  waiting.set(id, { resolve, reject });
+  opener.postMessage({ step, id, data }, target);
+});
+
+/** Whether a record holds a file or folder of this device picked in the app: only this address may use it. */
+function tied(value, seen = new Set()) {
+  if (value === null || typeof value !== "object" || seen.has(value)) return false;
+  if (typeof FileSystemHandle !== "undefined" && value instanceof FileSystemHandle) return true;
+  seen.add(value);
+  if (value instanceof Map) return [...value].some((entry) => tied(entry, seen));
+  if (value instanceof Set) return [...value].some((entry) => tied(entry, seen));
+  if (!Array.isArray(value) && Object.getPrototypeOf(value) !== Object.prototype) return false;
+  return Object.values(value).some((entry) => tied(entry, seen));
+}
+
+let skipped = 0;
+const BATCH = 50;
+async function sendDatabase({ name }) {
+  const db = await settled(indexedDB.open(name));
+  let records = 0;
+  try {
+    const stores = [...db.objectStoreNames].map((storeName) => {
+      const s = db.transaction(storeName).objectStore(storeName);
+      const indexes = [...s.indexNames].map((i) => {
+        const { name, keyPath, unique, multiEntry } = s.index(i);
+        return { name, keyPath: plain(keyPath), unique, multiEntry };
+      });
+      return { name: s.name, keyPath: plain(s.keyPath), autoIncrement: s.autoIncrement, indexes };
+    });
+    await send("database", { name, version: db.version, stores });
+    for (const { name: store } of stores) {
+      let range = null;
+      let count = 0;
+      for (;;) {
+        const s = db.transaction(store).objectStore(store);
+        const [keys, values] = await Promise.all([settled(s.getAllKeys(range, BATCH)), settled(s.getAll(range, BATCH))]);
+        if (keys.length === 0) break;
+        const sent = values.map((value) => !tied(value));
+        const kept = (list) => list.filter((_, i) => sent[i]);
+        await send("records", { store, keys: kept(keys), values: kept(values) });
+        count += kept(keys).length;
+        skipped += keys.length - kept(keys).length;
+        range = IDBKeyRange.lowerBound(keys.at(-1), true);
+      }
+      await send("counted", { store, count });
+      records += count;
+    }
+  } finally { db.close(); }
+  return records;
+}
+/** A key path may be a DOMStringList-like array: a plain one can be sent. */
+const plain = (keyPath) => (keyPath === null || typeof keyPath === "string" ? keyPath : [...keyPath]);
+
+async function sendFiles(dir, path) {
+  let files = 0;
+  for await (const [name, handle] of dir.entries()) {
+    if (path.length === 0 && !mine(names.files, name)) continue;
+    if (handle.kind === "directory") files += await sendFiles(handle, [...path, name]);
+    else {
+      await send("file", { path: [...path, name], file: await handle.getFile() });
+      files++;
+    }
+  }
+  return files;
+}
+
+/**
+ * The app installed from this address opens from its own cache, and its address now redirects, which a
+ * browser refuses as an update: without this it would stay on its last version for good.
+ */
+async function retire() {
+  const own = new URL(`/${app}/`, location.origin).href;
+  for (const r of (await navigator.serviceWorker?.getRegistrations?.()) ?? []) {
+    if (r.scope.startsWith(own)) await r.unregister();
+  }
+}
+
+async function sendAll() {
+  skipped = 0;
+  const databases = (await indexedDB.databases()).filter((d) => mine(names.databases, d.name));
+  let records = 0;
+  for (const d of databases) records += await sendDatabase(d);
+  let files = 0;
+  if (names.files) files = await sendFiles(await navigator.storage.getDirectory(), []);
+  const entries = Object.entries({ ...localStorage }).filter(([key]) => mine(names.settings, key));
+  await send("settings", { entries });
+  await send("end", { databases: databases.length, records, files, settings: entries.length, skipped });
+  await retire();
+}
+
+let greeted = false;
+addEventListener("message", (event) => {
+  if (!names || event.origin !== target || event.source !== opener || event.data?.app !== app) return;
+  const { answer, error } = event.data;
+  if (answer !== undefined) {
+    const w = waiting.get(answer);
+    waiting.delete(answer);
+    if (error) w?.reject(new Error(error));
+    else w?.resolve();
+    return;
+  }
+  if (greeted) return;
+  greeted = true;
+  $("what").textContent = `${target} asks for the data that ${app} keeps in this browser. It is copied inside this browser, and stays here too.`;
+  $("go").textContent = `Copy my ${app} data to ${app}.maxgfr.fr`;
+  $("go").hidden = false;
+});
+
+$("go").addEventListener("click", async () => {
+  $("go").disabled = true;
+  say("Copying…");
+  try {
+    await sendAll();
+    say("Done. You can close this window.");
+  } catch (error) {
+    say(`Stopped: ${error?.message ?? error} Nothing was removed here.`);
+    $("go").disabled = false;
+  }
+});
+
+if (window.top !== window || !opener || !names) $("go").remove();
+if (opener && !names) say(`Nothing to move for "${app}".`);
+</script>
+</body>
+</html>

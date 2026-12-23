@@ -3,10 +3,10 @@
 {#
   /projects — the default view: the catalogue as a desktop you can actually use.
 
-  42 of the repos ship a web app on https://maxgfr.github.io/<app>/, the same origin
-  as this site, and GitHub Pages sends neither X-Frame-Options nor a CSP. So those
-  apps open in real windows (iframes), fully interactive, their data kept in the
-  origin's own storage exactly as if they had been opened in a tab. Everything else
+  Most of the repos ship a web app on https://<app>.maxgfr.fr/, and GitHub Pages
+  sends neither X-Frame-Options nor a CSP. So those apps open in real windows
+  (iframes), fully interactive. A browser keeps what an app stores in such a window
+  apart from what the same app stores in a tab of its own. Everything else
   (npm packages, Actions, CLIs) is a shortcut that opens in a new tab — GitHub, npm
   and skills.sh all refuse to be framed.
 

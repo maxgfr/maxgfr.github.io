@@ -99,7 +99,7 @@ function linkKey(url) {
   try { host = new URL(url).host.toLowerCase(); } catch { return 'site'; }
   if (host.includes('npmjs.com')) return 'npm';
   if (host.includes('github.com') && url.includes('/marketplace/')) return 'marketplace';
-  if (host === `${USER}.github.io`) return 'demo';
+  if (host === `${USER}.github.io` || host.endsWith(`.${USER}.fr`)) return 'demo';
   return 'site';
 }
 
