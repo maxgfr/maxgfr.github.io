@@ -8,7 +8,7 @@ seo_title = "Freelance CTO: product, full-stack, DevOps, AI | Maxime Golfier"
 
 I'm Maxime Golfier, a software engineer with a CTO profile, freelance since 2020. Do you need someone who shapes the product, chooses the architecture, writes the code, takes it to production and knows where AI helps? I cover the whole chain, or only the link you are missing. I work from France, remotely or hybrid.
 
-[Tell me about your project](/en/contact/) · [See my resume](/en/cv/)
+<p class="cta"><a class="button" href="/en/contact/">Tell me about your project</a> <a href="/en/cv/">See my resume</a></p>
 
 ---
 
@@ -81,3 +81,5 @@ Anything that calls for several hats: technical leadership, lead developer, arch
 ### How can I reach you?
 
 Through the [contact form](/en/contact/) or on [LinkedIn](https://www.linkedin.com/in/maxime-golfier/).
+
+<p class="cta"><a class="button" href="/en/contact/">Tell me about your project</a></p>

@@ -8,7 +8,7 @@ seo_title = "CTO freelance : produit, full-stack, DevOps, IA | Maxime Golfier"
 
 Je suis Maxime Golfier, ingénieur logiciel au profil de CTO, freelance depuis 2020. Vous avez besoin de quelqu'un qui cadre le produit, choisit l'architecture, écrit le code, le met en production et sait où l'IA est utile ? Je couvre toute la chaîne, ou seulement le maillon qui vous manque. Je travaille depuis la France, à distance ou en hybride.
 
-[Me parler de votre projet](/contact/) · [Voir mon CV](/cv/)
+<p class="cta"><a class="button" href="/contact/">Me parler de votre projet</a> <a href="/cv/">Voir mon CV</a></p>
 
 ---
 
@@ -81,3 +81,5 @@ Tout ce qui demande plusieurs casquettes : direction technique, lead développeu
 ### Comment vous joindre ?
 
 Par le [formulaire de contact](/contact/) ou sur [LinkedIn](https://www.linkedin.com/in/maxime-golfier/).
+
+<p class="cta"><a class="button" href="/contact/">Me parler de votre projet</a></p>
