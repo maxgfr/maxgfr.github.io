@@ -17,12 +17,12 @@ A minimalist personal website built with [Zola](https://www.getzola.org).
 ├── config.toml          # Addresses, languages, navigation, CV header
 ├── content/             # The words: x.md in French, x.en.md in English
 │   ├── _index.md        # Home page: introduction, hats, references, apps
-│   ├── devops.md        # /devops: the pipeline and a real run of it
+│   ├── devops.md        # /devops: the offer, the references, the pipeline
 │   └── …
 ├── data/projects.json   # Generated: every project, its address and description
 ├── templates/           # base.html and one template per kind of page
 ├── static/css/site.css  # Tokens, elements, header and footer, shared pieces
-├── static/css/*.css     # What a single page needs on top (home, devops, cv…)
+├── static/css/*.css     # What a single page needs on top (home, cv…)
 └── public/              # Generated site (built output)
 ```
 

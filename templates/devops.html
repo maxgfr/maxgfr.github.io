@@ -1,12 +1,7 @@
 {% extends "base.html" %}
 
-{# /devops. The words are in content/devops.md and devops.en.md: the opening,
-   the chain and the run under [extra], the rest in the body. The run is a real one, copied from its page on GitHub Actions: never make one up. #}
-
-{% block extra_head %}
-<link rel="stylesheet" href="{{ get_url(path='css/devops.css') }}?v={{ get_hash(path='static/css/devops.css', sha_type=256) | truncate(length=8, end='') }}">
-<script src="{{ get_url(path='js/published.js') }}" defer></script>
-{% endblock extra_head %}
+{# /devops. The words are in content/devops.md and devops.en.md: the opening and the chain
+   under [extra], the rest in the body. #}
 
 {% block content %}
 {% set en = page.lang == "en" %}
@@ -21,34 +16,22 @@
         <a href="{{ prefix }}/freelance/">{{ t.cta_more }}</a>
     </p>
 
+    <div class="post-content">
+        {% set prose = page.content %}{% include "partials/prose.html" %}
+    </div>
+
     <h2>{{ t.chain_title }}</h2>
-    <ol class="graph graph-live">
+    <ol class="graph">
         {% for step in t.chain %}
-        <li{% if step.branch is defined %} class="graph-branch"{% endif %} style="--i: {{ loop.index0 }}">
+        <li{% if step.branch is defined %} class="graph-branch"{% endif %}>
             <span class="graph-node" aria-hidden="true"></span>
             <h3>{{ step.name }}</h3>
             <div>
                 <p>{{ step.text }}</p>
-                <p class="proof">{{ step.proof | markdown(inline=true) | safe }}</p>
             </div>
         </li>
         {% endfor %}
-        {% include "partials/published.html" %}
     </ol>
-
-    <h2>{{ t.run_title }}</h2>
-    <figure class="run">
-        <ol class="run-jobs">
-            {% for job in t.run.jobs %}
-            <li><span>{{ job.name }}</span> <span class="run-bar" style="--share: {{ job.seconds / t.run.longest }}">{{ job.time }}</span></li>
-            {% endfor %}
-        </ol>
-        <figcaption>{{ t.run.caption | markdown(inline=true) | safe }}</figcaption>
-    </figure>
-
-    <div class="post-content">
-        {% set prose = page.content %}{% include "partials/prose.html" %}
-    </div>
 
     <p class="cta"><a class="button" href="{{ prefix }}/contact/">{{ t.cta }}</a></p>
 </article>
