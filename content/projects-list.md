@@ -9,7 +9,7 @@ canonical = "/projects/"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 124 dépôts publics · ⭐ 357 étoiles**
+**📦 124 dépôts publics · ⭐ 358 étoiles**
 
 ---
 
@@ -34,14 +34,14 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 🤖 IA & outils de dev
 
-- **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire : un shell, un contexte éditable et un compteur pour le modèle, avec tes modèles, ton abonnement ChatGPT ou le CLI Claude (Rust). · [démo](https://maxgfr.github.io/harn/)
-- **[feelc](https://github.com/maxgfr/feelc)** — Moteur de règles métier en Go : un LLM écrit les règles, le moteur les prouve et les exécute. · [démo](https://maxgfr.github.io/feelc/)
+- **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire : un shell, un contexte éditable et un compteur pour le modèle, avec tes modèles, ton abonnement ChatGPT ou le CLI Claude (Rust). · [démo](https://harn.maxgfr.fr/)
+- **[feelc](https://github.com/maxgfr/feelc)** — Moteur de règles métier en Go : un LLM écrit les règles, le moteur les prouve et les exécute. · [démo](https://feelc.maxgfr.fr/)
 - **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://maxgfr.github.io/nuee/)
-- **[codeindex](https://github.com/maxgfr/codeindex)** — Indexeur de dépôt zéro-dépendance : symboles, imports et graphe de liens, en CLI et serveur MCP. · [démo](https://maxgfr.github.io/codeindex/)
+- **[codeindex](https://github.com/maxgfr/codeindex)** — Indexeur de dépôt zéro-dépendance : symboles, imports et graphe de liens, en CLI et serveur MCP. · [démo](https://codeindex.maxgfr.fr/)
 - **[webindex](https://github.com/maxgfr/webindex)** — Transforme une URL, un document ou une vidéo en texte propre et citable, en CLI et serveur MCP.
 - **[conforme](https://github.com/maxgfr/conforme)** — Synchronise ta config d'IA de code entre Claude Code, Cursor et d'autres (Rust).
 - **[secretgate](https://github.com/maxgfr/secretgate)** — Pare-feu local qui masque tes secrets aux agents de code avant qu'ils n'atteignent le LLM.
-- **[scopelet](https://github.com/maxgfr/scopelet)** — Skill avec CLI Rust qui filtre les données en local avant de les envoyer au modèle (Codex, Claude Code). · [démo](https://maxgfr.github.io/scopelet/)
+- **[scopelet](https://github.com/maxgfr/scopelet)** — Skill avec CLI Rust qui filtre les données en local avant de les envoyer au modèle (Codex, Claude Code). · [démo](https://scopelet.maxgfr.fr/)
 - **[sift](https://github.com/maxgfr/sift)** — Dit quelle quantization d'un LLM tient sur ta machine et à quelle vitesse, avant téléchargement (Rust).
 - **[claudfeine](https://github.com/maxgfr/claudfeine)** — Garde la machine éveillée pendant une session Claude Code ou Codex.
 - **[termrevive](https://github.com/maxgfr/termrevive)** — Restaure tes sessions de terminal et agents de code après un redémarrage, sur macOS (Rust).
@@ -55,8 +55,8 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 🔬 Recherche
 
-- **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur. · [démo](https://maxgfr.github.io/neoteny/)
-- **[skycmd](https://github.com/maxgfr/skycmd)** — Modèles de décision minuscules entraînés de zéro en Rust, qui jouent en direct dans le navigateur. · [démo](https://maxgfr.github.io/skycmd/)
+- **[neoteny](https://github.com/maxgfr/neoteny)** — Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur. · [démo](https://neoteny.maxgfr.fr/)
+- **[skycmd](https://github.com/maxgfr/skycmd)** — Modèles de décision minuscules entraînés de zéro en Rust, qui jouent en direct dans le navigateur. · [démo](https://skycmd.maxgfr.fr/)
 
 ---
 
@@ -72,7 +72,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des forks, etc.
 - **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost dans le terminal : tout marquer comme lu, nettoyer, envoyer et exporter.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.
-- **[manga-anim](https://github.com/maxgfr/manga-anim)** — Transforme des planches de manga en vidéos narrées, en local sur Apple Silicon (Rust). · [démo](https://maxgfr.github.io/manga-anim/)
+- **[manga-anim](https://github.com/maxgfr/manga-anim)** — Transforme des planches de manga en vidéos narrées, en local sur Apple Silicon (Rust). · [démo](https://manga-anim.maxgfr.fr/)
 - **[otpx](https://github.com/maxgfr/otpx)** — Tes codes 2FA dans le terminal et le navigateur, chiffrés et synchronisés (Rust). · [démo](https://maxgfr.github.io/otpx/)
 - **[ratio-master](https://github.com/maxgfr/ratio-master)** — Outil de ratio torrent qui dialogue avec les trackers BitTorrent.
 - **[unsleep](https://github.com/maxgfr/unsleep)** — Petit exécutable qui empêche la mise en veille. · [npm](https://www.npmjs.com/package/unsleep)
@@ -82,16 +82,16 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 🌐 Applications web & PWA
 
-- **[today](https://github.com/maxgfr/today)** — Todolist du jour où les tâches non finies attendent ta décision. Privée, hors ligne. · [démo](https://maxgfr.github.io/today)
+- **[today](https://github.com/maxgfr/today)** — Todolist du jour où les tâches non finies attendent ta décision. Privée, hors ligne. · [démo](https://today.maxgfr.fr/)
 - **[nook](https://github.com/maxgfr/nook)** — Notion chiffré et local-first dans le navigateur, sans aucune requête réseau. · [démo](https://maxgfr.github.io/nook/)
-- **[basilico](https://github.com/maxgfr/basilico)** — Minuteur Pomodoro avec tâches et stats, en PWA et extension Chrome. Sans tracking. · [démo](https://maxgfr.github.io/basilico/)
+- **[basilico](https://github.com/maxgfr/basilico)** — Minuteur Pomodoro avec tâches et stats, en PWA et extension Chrome. Sans tracking. · [démo](https://basilico.maxgfr.fr/)
 - **[cadence](https://github.com/maxgfr/cadence)** — Carnet d'entraînement pour tout sport, sur téléphone. · [démo](https://maxgfr.github.io/cadence/)
-- **[tick](https://github.com/maxgfr/tick)** — Minuteurs, chrono, intervalles, métronome et alarmes dans le navigateur. · [démo](https://maxgfr.github.io/tick/)
-- **[tok](https://github.com/maxgfr/tok)** — Compte les échanges et le score avec le micro et la caméra du téléphone (ping-pong, volley…). · [démo](https://maxgfr.github.io/tok/)
-- **[lastdone](https://github.com/maxgfr/lastdone)** — Rappels récurrents qu'on pilote en parlant, grâce à un LLM qui tourne dans le navigateur. · [démo](https://maxgfr.github.io/lastdone/)
-- **[bracketeer](https://github.com/maxgfr/bracketeer)** — Moteur de tournois pour tout sport : brackets, ligues, poules, Elo. Dans le navigateur. · [démo](https://maxgfr.github.io/bracketeer)
+- **[tick](https://github.com/maxgfr/tick)** — Minuteurs, chrono, intervalles, métronome et alarmes dans le navigateur. · [démo](https://tick.maxgfr.fr/)
+- **[tok](https://github.com/maxgfr/tok)** — Compte les échanges et le score avec le micro et la caméra du téléphone (ping-pong, volley…). · [démo](https://tok.maxgfr.fr/)
+- **[lastdone](https://github.com/maxgfr/lastdone)** — Rappels récurrents qu'on pilote en parlant, grâce à un LLM qui tourne dans le navigateur. · [démo](https://lastdone.maxgfr.fr/)
+- **[bracketeer](https://github.com/maxgfr/bracketeer)** — Moteur de tournois pour tout sport : brackets, ligues, poules, Elo. Dans le navigateur. · [démo](https://bracketeer.maxgfr.fr/)
 - **[regie](https://github.com/maxgfr/regie)** — Regarde plusieurs streams à la fois (Twitch, YouTube, Kick…), sans compte. · [démo](https://maxgfr.github.io/regie/)
-- **[ephemeral](https://github.com/maxgfr/ephemeral)** — Réactions, sondages et questions en direct en WebRTC, sans backend. · [démo](https://maxgfr.github.io/ephemeral/)
+- **[ephemeral](https://github.com/maxgfr/ephemeral)** — Réactions, sondages et questions en direct en WebRTC, sans backend. · [démo](https://ephemeral.maxgfr.fr/)
 - **[murmur](https://github.com/maxgfr/murmur)** — Bulle de chat IA qui répond à partir des pages de ton site. Une balise script. · [démo](https://maxgfr.github.io/murmur/)
 - **[notabot](https://github.com/maxgfr/notabot)** — Détection de bots open source et transparente, sans backend. · [démo](https://maxgfr.github.io/notabot/)
 - **[veil](https://github.com/maxgfr/veil)** — Salles privées P2P pour chat, fichiers et appels, chiffrées de bout en bout. · [démo](https://maxgfr.github.io/veil/)
@@ -99,55 +99,55 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[agora](https://github.com/maxgfr/agora)** — Sondages anonymes et chiffrés : une personne, une voix. Sans serveur. · [démo](https://maxgfr.github.io/agora/)
 - **[obscura](https://github.com/maxgfr/obscura)** — Studio d'enregistrement privé dans le navigateur, à la OBS. · [démo](https://maxgfr.github.io/obscura/)
 - **[nubes](https://github.com/maxgfr/nubes)** — Ton cloud perso dans un dépôt GitHub : glisse tes fichiers, synchronise tes dossiers. · [démo](https://maxgfr.github.io/nubes/)
-- **[stepcast](https://github.com/maxgfr/stepcast)** — Enregistre ton écran et l'IA en fait une démo interactive. · [démo](https://maxgfr.github.io/stepcast/)
-- **[takeone](https://github.com/maxgfr/takeone)** — Enregistre et monte tes vidéos en éditant le texte, à la Loom, dans le navigateur. · [démo](https://maxgfr.github.io/takeone/)
+- **[stepcast](https://github.com/maxgfr/stepcast)** — Enregistre ton écran et l'IA en fait une démo interactive. · [démo](https://stepcast.maxgfr.fr/)
+- **[takeone](https://github.com/maxgfr/takeone)** — Enregistre et monte tes vidéos en éditant le texte, à la Loom, dans le navigateur. · [démo](https://takeone.maxgfr.fr/)
 - **[toolbelt](https://github.com/maxgfr/toolbelt)** — Plus de 100 petits outils dans le navigateur, pour les devs et le quotidien. · [démo](https://maxgfr.github.io/toolbelt/)
-- **[calorie-ai-tracker](https://github.com/maxgfr/calorie-ai-tracker)** — Suivi de calories par IA : décris, photographie ou dicte un repas, et obtiens calories et macros. Sans compte. · [démo](https://maxgfr.github.io/calorie-ai-tracker/)
-- **[goodscan](https://github.com/maxgfr/goodscan)** — Scanner ouvert et sourcé d'aliments et cosmétiques, à la Yuka : un code-barres, une note vérifiable. · [démo](https://maxgfr.github.io/goodscan/)
+- **[calorie-ai-tracker](https://github.com/maxgfr/calorie-ai-tracker)** — Suivi de calories par IA : décris, photographie ou dicte un repas, et obtiens calories et macros. Sans compte. · [démo](https://calorie-ai-tracker.maxgfr.fr/)
+- **[goodscan](https://github.com/maxgfr/goodscan)** — Scanner ouvert et sourcé d'aliments et cosmétiques, à la Yuka : un code-barres, une note vérifiable. · [démo](https://goodscan.maxgfr.fr/)
 - **[medoc-ai](https://github.com/maxgfr/medoc-ai)** — Scanne une boîte de médicament et lis sa notice officielle, même hors ligne, avec IA en option. · [démo](https://maxgfr.github.io/medoc-ai/)
-- **[spots](https://github.com/maxgfr/spots)** — Carnet de lieux sur carte, à la Mapstr, entièrement dans le navigateur. · [démo](https://maxgfr.github.io/spots/)
-- **[ways](https://github.com/maxgfr/ways)** — Carte pour se déplacer, à la Google Maps, sur données ouvertes : transports, vélo, à pied, même hors ligne. · [démo](https://maxgfr.github.io/ways/)
-- **[sealbin](https://github.com/maxgfr/sealbin)** — Pastebin chiffré dans le navigateur, sans compte. · [démo](https://maxgfr.github.io/sealbin/)
+- **[spots](https://github.com/maxgfr/spots)** — Carnet de lieux sur carte, à la Mapstr, entièrement dans le navigateur. · [démo](https://spots.maxgfr.fr/)
+- **[ways](https://github.com/maxgfr/ways)** — Carte pour se déplacer, à la Google Maps, sur données ouvertes : transports, vélo, à pied, même hors ligne. · [démo](https://ways.maxgfr.fr/)
+- **[sealbin](https://github.com/maxgfr/sealbin)** — Pastebin chiffré dans le navigateur, sans compte. · [démo](https://sealbin.maxgfr.fr/)
 - **[cursus](https://github.com/maxgfr/cursus)** — Appli de révision : explications IA depuis tes sources, flashcards et quiz. · [démo](https://maxgfr.github.io/cursus/)
 - **[amphi](https://github.com/maxgfr/amphi)** — Transforme tes cours en résumés, quiz et flashcards avec l'IA. · [démo](https://maxgfr.github.io/amphi/)
 - **[aparte](https://github.com/maxgfr/aparte)** — Chat IA privé et chiffré dans le navigateur, avec tes clés ou des modèles locaux. · [démo](https://maxgfr.github.io/aparte/)
-- **[slotmatch](https://github.com/maxgfr/slotmatch)** — Trouve un créneau commun entre plusieurs personnes et fuseaux. · [démo](https://maxgfr.github.io/slotmatch/)
+- **[slotmatch](https://github.com/maxgfr/slotmatch)** — Trouve un créneau commun entre plusieurs personnes et fuseaux. · [démo](https://slotmatch.maxgfr.fr/)
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — Boîte à outils PDF qui n'envoie jamais tes fichiers : compresser, fusionner, signer, OCR… · [démo](https://maxgfr.github.io/pdfvault/)
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Boîte à outils photo qui n'envoie jamais tes photos, avec IA sur l'appareil. · [démo](https://maxgfr.github.io/pixvault/)
-- **[verbatim](https://github.com/maxgfr/verbatim)** — Transcris et monte audio et vidéo dans le navigateur, sans rien envoyer. · [démo](https://maxgfr.github.io/verbatim/)
+- **[verbatim](https://github.com/maxgfr/verbatim)** — Transcris et monte audio et vidéo dans le navigateur, sans rien envoyer. · [démo](https://verbatim.maxgfr.fr/)
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Éditeur Word, Excel et PowerPoint chiffré dans le navigateur. · [démo](https://maxgfr.github.io/sealoffice)
-- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Analyse des fichiers CSV par IA, dans le navigateur. · [démo](https://maxgfr.github.io/csv-ai-analyzer)
-- **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)** — Visualise et analyse un schéma de base de données depuis du SQL, dans le navigateur. · [démo](https://maxgfr.github.io/db-schema-viewer/)
+- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Analyse des fichiers CSV par IA, dans le navigateur. · [démo](https://csv-ai-analyzer.maxgfr.fr/)
+- **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)** — Visualise et analyse un schéma de base de données depuis du SQL, dans le navigateur. · [démo](https://db-schema-viewer.maxgfr.fr/)
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Calculateur de rentabilité locative. · [démo](https://maxgfr.github.io/real-estate-calculator)
-- **[genpass](https://github.com/maxgfr/genpass)** — Générateur de mots de passe et coffre-fort chiffré, hors ligne. · [démo](https://maxgfr.github.io/genpass/)
-- **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)** — Appli hors ligne et chiffrée pour tes cartes de fidélité. · [démo](https://maxgfr.github.io/loyalty-card-vault/)
+- **[genpass](https://github.com/maxgfr/genpass)** — Générateur de mots de passe et coffre-fort chiffré, hors ligne. · [démo](https://genpass.maxgfr.fr/)
+- **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)** — Appli hors ligne et chiffrée pour tes cartes de fidélité. · [démo](https://loyalty-card-vault.maxgfr.fr/)
 - **[omnilingo](https://github.com/maxgfr/omnilingo)** — Appli de bureau pour apprendre les langues avec un tuteur IA.
 - **[feedreel](https://github.com/maxgfr/feedreel)** — Génère des vidéos courtes quotidiennes et les publie sur Shorts, TikTok et Reels.
 - **[troupe](https://github.com/maxgfr/troupe)** — Studio auto-hébergé de courtes vidéos IA. · [démo](https://maxgfr.github.io/troupe/)
-- **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Trouve les versions d'un paquet npm avec leurs notes de version. · [démo](https://maxgfr.github.io/release-notes-finder)
-- **[kanbo](https://github.com/maxgfr/kanbo)** — Kanban, sprints et roadmap local-first, avec un dépôt git comme backend. · [démo](https://maxgfr.github.io/kanbo/)
+- **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Trouve les versions d'un paquet npm avec leurs notes de version. · [démo](https://release-notes-finder.maxgfr.fr/)
+- **[kanbo](https://github.com/maxgfr/kanbo)** — Kanban, sprints et roadmap local-first, avec un dépôt git comme backend. · [démo](https://kanbo.maxgfr.fr/)
 - **[unmark](https://github.com/maxgfr/unmark)** — Retire les watermarks des textes et images, dans le navigateur. · [démo](https://maxgfr.github.io/unmark/)
-- **[siphon](https://github.com/maxgfr/siphon)** — Téléchargeur de vidéos dans le navigateur : colle un lien, récupère le fichier. · [démo](https://maxgfr.github.io/siphon/)
+- **[siphon](https://github.com/maxgfr/siphon)** — Téléchargeur de vidéos dans le navigateur : colle un lien, récupère le fichier. · [démo](https://siphon.maxgfr.fr/)
 - **[swarmdeck](https://github.com/maxgfr/swarmdeck)** — Télécharge et partage des torrents depuis une page web, sur mobile ou ordinateur. · [démo](https://maxgfr.github.io/swarmdeck/)
 
 ---
 
 ## 🔌 Extensions Chrome
 
-- **[devkit](https://github.com/maxgfr/devkit)** — Extension Chrome pour devs web : cache et données de site, inspection de page (JSON-LD, en-têtes, Web Vitals…), règles de requêtes et analyse IA avec ton propre modèle. · [démo](https://maxgfr.github.io/devkit/)
+- **[devkit](https://github.com/maxgfr/devkit)** — Extension Chrome pour devs web : cache et données de site, inspection de page (JSON-LD, en-têtes, Web Vitals…), règles de requêtes et analyse IA avec ton propre modèle. · [démo](https://devkit.maxgfr.fr/)
 
 ---
 
 ## 🎮 Jeux
 
-- **[terravia](https://github.com/maxgfr/terravia)** — RPG de capture de créatures dans un monde procédural, dans le navigateur. · [démo](https://maxgfr.github.io/terravia)
-- **[versus](https://github.com/maxgfr/versus)** — 100+ mini-jeux à deux, face à face sur un seul téléphone. · [démo](https://maxgfr.github.io/versus/)
+- **[terravia](https://github.com/maxgfr/terravia)** — RPG de capture de créatures dans un monde procédural, dans le navigateur. · [démo](https://terravia.maxgfr.fr/)
+- **[versus](https://github.com/maxgfr/versus)** — 100+ mini-jeux à deux, face à face sur un seul téléphone. · [démo](https://versus.maxgfr.fr/)
 
 ---
 
 ## 📈 Trading & finance
 
-- **[crible](https://github.com/maxgfr/crible)** — Screener d'actions auto-hébergé aux scores transparents, sans clé d'API. · [démo](https://maxgfr.github.io/crible/)
+- **[crible](https://github.com/maxgfr/crible)** — Screener d'actions auto-hébergé aux scores transparents, sans clé d'API. · [démo](https://crible.maxgfr.fr/)
 - **[binance-historical](https://github.com/maxgfr/binance-historical)** — Récupère les bougies historiques depuis l'API Binance. · [npm](https://www.npmjs.com/package/binance-historical)
 - **[ai-strategy-backtester](https://github.com/maxgfr/ai-strategy-backtester)** — Décris une stratégie crypto en langage naturel et backteste-la.
 - **[supertrend](https://github.com/maxgfr/supertrend)** — Implémentation de l'indicateur SuperTrend. · [npm](https://www.npmjs.com/package/supertrend)
@@ -156,9 +156,9 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 📦 Bibliothèques npm & utilitaires
 
-- **[webslm](https://github.com/maxgfr/webslm)** — Fait tourner de petits modèles de langage Hugging Face dans le navigateur, Node ou un serveur (Rust/WASM). · [démo](https://maxgfr.github.io/webslm)
-- **[pqbox](https://github.com/maxgfr/pqbox)** — Chiffrement et signatures post-quantiques pour Rust, Python et JS. · [démo](https://maxgfr.github.io/pqbox/)
-- **[regressio](https://github.com/maxgfr/regressio)** — Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur Rust/WASM. · [démo](https://maxgfr.github.io/regressio/)
+- **[webslm](https://github.com/maxgfr/webslm)** — Fait tourner de petits modèles de langage Hugging Face dans le navigateur, Node ou un serveur (Rust/WASM). · [démo](https://webslm.maxgfr.fr/)
+- **[pqbox](https://github.com/maxgfr/pqbox)** — Chiffrement et signatures post-quantiques pour Rust, Python et JS. · [démo](https://pqbox.maxgfr.fr/)
+- **[regressio](https://github.com/maxgfr/regressio)** — Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur Rust/WASM. · [démo](https://regressio.maxgfr.fr/)
 - **[similarities](https://github.com/maxgfr/similarities)** — Trouve les similarités entre tableaux. · [npm](https://www.npmjs.com/package/similarities)
 - **[condorcet-winner](https://github.com/maxgfr/condorcet-winner)** — Algorithme de vote de Condorcet en TypeScript. · [npm](https://www.npmjs.com/package/condorcet-winner)
 - **[benford-law](https://github.com/maxgfr/benford-law)** — Vérifie si des données suivent la loi de Benford. · [npm](https://www.npmjs.com/package/benford-law)

@@ -5,7 +5,7 @@ title = "Open-source projects"
 noindex = true
 +++
 
-My 124 public repositories, totalling 357 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 124 public repositories, totalling 358 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -74,6 +74,7 @@ My 124 public repositories, totalling 357 stars — [github.com/maxgfr](https://
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Tournament engine for any sport: brackets, leagues, groups, Elo. In the…
 - **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)** — Offline app for your loyalty cards, encrypted.
 - **[calorie-ai-tracker](https://github.com/maxgfr/calorie-ai-tracker)** — AI calorie tracker: describe, snap or say a meal and get calories and macros…
+- **[cursus](https://github.com/maxgfr/cursus)** — Study app: AI explanations from your sources, flashcards and quizzes.
 - **[hush](https://github.com/maxgfr/hush)** — Post-quantum encrypted messaging and file sharing, no account.
 - **[kanbo](https://github.com/maxgfr/kanbo)** — Local-first kanban, sprints and roadmap, with a git repo as backend.
 - **[medoc-ai](https://github.com/maxgfr/medoc-ai)** — Scan a medicine box and read its official leaflet, even offline, with…
@@ -87,7 +88,6 @@ My 124 public repositories, totalling 357 stars — [github.com/maxgfr](https://
 - **[aparte](https://github.com/maxgfr/aparte)** — Private, encrypted AI chat in the browser, with your keys or local models.
 - **[basilico](https://github.com/maxgfr/basilico)** — Pomodoro timer with tasks and stats, as a PWA and Chrome extension. No…
 - **[cadence](https://github.com/maxgfr/cadence)** — Training log for any sport, on your phone.
-- **[cursus](https://github.com/maxgfr/cursus)** — Study app: AI explanations from your sources, flashcards and quizzes.
 - **[ephemeral](https://github.com/maxgfr/ephemeral)** — Live reactions, polls and Q&A over WebRTC, with no backend.
 - **[feedreel](https://github.com/maxgfr/feedreel)** — Generates daily short videos and publishes them to Shorts, TikTok and Reels.
 - **[genpass](https://github.com/maxgfr/genpass)** — Password generator and encrypted vault that works offline.
