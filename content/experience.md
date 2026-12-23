@@ -1,6 +1,6 @@
 +++
 title = "Expérience professionnelle"
-description = "Le parcours de Maxime Golfier : architecte IT chez IBM, deux fois CTO et cofondateur, puis freelance, notamment pour le secteur public : produit, code, DevOps, IA."
+description = "Le parcours de Maxime Golfier : architecte IT chez IBM, deux fois CTO et cofondateur, puis freelance, notamment pour le secteur public. Produit, code, DevOps."
 
 [extra]
 log = true

@@ -1,6 +1,6 @@
 +++
 title = "Professional experience"
-description = "The experience of Maxime Golfier: IT architect at IBM, twice a CTO and co-founder, then freelance, including for the French public sector: product, code, DevOps, AI."
+description = "Experience of Maxime Golfier: IT architect at IBM, twice a CTO and co-founder, then freelance, including for the French public sector. Product, code, DevOps."
 
 [extra]
 log = true

@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 {#- Every page meant to be found, in both languages: the theme's own listed the French
     pages only, without the home page, and with the CV's fragments. #}
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {%- for code in ["fr", "en"] %}
 {%- set root = get_section(path="_index.md", lang=code) %}
 <url><loc>{{ root.permalink | safe }}</loc>{% for t in root.translations %}<xhtml:link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.permalink | safe }}"/>{% endfor %}</url>
 {%- for page in root.pages %}
 {%- if page.extra.noindex is not defined and page.extra.canonical is not defined %}
-<url><loc>{{ page.permalink | safe }}</loc>{% for t in page.translations %}<xhtml:link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.permalink | safe }}"/>{% endfor %}</url>
+<url><loc>{{ page.permalink | safe }}</loc>{% for t in page.translations %}<xhtml:link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.permalink | safe }}"/>{% endfor %}
+{%- if page.extra.groups is defined %}{% for group in page.extra.groups %}{% for name in group.apps %}
+{%- if get_image_metadata(path="apps/" ~ name ~ ".webp", allow_missing=true) %}<image:image><image:loc>{{ config.base_url | safe }}/apps/{{ name }}.webp</image:loc></image:image>{% endif %}
+{%- endfor %}{% endfor %}{% endif %}</url>
 {%- endif %}
 {%- endfor %}
 {%- set articles = get_section(path="articles/_index.md", lang=code) %}

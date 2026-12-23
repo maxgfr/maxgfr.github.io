@@ -1,6 +1,6 @@
 +++
 title = "Mes applications web"
-description = "Des applications web gratuites et libres : PDF, notes, vidéo, messagerie chiffrée, révisions, données. La plupart sans compte, dans votre navigateur."
+description = "Des applications web gratuites et libres : PDF, notes, vidéo, messagerie chiffrée, révisions, données. La plupart sans compte. Chacune avec sa capture d’écran."
 template = "apps.html"
 
 [extra]

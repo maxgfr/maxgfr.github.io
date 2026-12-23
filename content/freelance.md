@@ -6,6 +6,8 @@ description = "Profil CTO freelance : cadrage produit, architecture, développem
 aliases = ["/devops"]
 
 [extra]
+# What a search engine reads about the offer (templates/partials/seo.html).
+services = ["Direction technique (CTO)", "Cadrage produit", "Architecture logicielle", "Développement full-stack React et Node.js", "DevOps et CI/CD", "Intégration de l'IA", "Accessibilité (RGAA)"]
 seo_title = "CTO freelance : produit, full-stack, DevOps, IA | Maxime Golfier"
 +++
 
@@ -31,7 +33,7 @@ React et Next.js côté interface, Node.js et NestJS côté serveur, PostgreSQL 
 
 ### Mettre en production, et y rester (DevOps)
 
-Docker, Kubernetes, AWS, GitHub Actions : des livraisons automatiques, testées et répétables. J'ai déployé des prototypes sur le Kubernetes d'IBM Cloud et conçu l'infrastructure de Sinaps. Mes projets open source sont vérifiés et publiés de la même façon.
+Intégration et livraison continues (CI/CD) avec GitHub Actions, conteneurs Docker, Kubernetes quand il se justifie, hébergement sur AWS ou OVH : des livraisons automatiques et testées, avec un retour en arrière possible. J'ai déployé des prototypes sur le Kubernetes d'IBM Cloud et conçu l'infrastructure de Sinaps. Mes projets open source sont vérifiés et publiés de la même façon.
 
 ### Faire travailler l'IA, sans lui faire une confiance aveugle
 
@@ -72,6 +74,10 @@ Mon travail personnel est public : [une soixantaine d'applications web](/apps/) 
 ### Quelles technologies utilisez-vous ?
 
 TypeScript d'abord : React, Next.js, Node.js, NestJS, React Native. Rust et Python quand le sujet le demande. Docker, Kubernetes, GitHub Actions et AWS pour la mise en production.
+
+### Pouvez-vous intervenir seulement sur le DevOps ?
+
+Oui. Mettre en place une CI/CD, passer une application dans Docker ou fiabiliser des livraisons peut être toute la mission.
 
 ### Travaillez-vous à distance ?
 

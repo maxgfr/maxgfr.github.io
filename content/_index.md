@@ -1,6 +1,6 @@
 +++
 title = "👋 Salut, moi c’est Maxime Golfier"
-description = "Profil CTO freelance, deux fois cofondateur : produit, développement, DevOps et IA. Mon parcours, mon CV, et une soixantaine d’applications web libres et gratuites."
+description = "Profil CTO freelance, deux fois cofondateur : produit, développement, DevOps et IA. Mon parcours, mon CV et plus de 60 applications web gratuites."
 
 [extra]
 seo_title = "Maxime Golfier : profil CTO freelance, produit, DevOps et IA"

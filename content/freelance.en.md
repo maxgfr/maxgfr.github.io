@@ -5,6 +5,7 @@ description = "Freelance CTO profile: product scoping, architecture, full-stack 
 aliases = ["/en/devops"]
 
 [extra]
+services = ["Technical leadership (CTO)", "Product scoping", "Software architecture", "Full-stack React and Node.js development", "DevOps and CI/CD", "AI integration", "Accessibility (RGAA)"]
 seo_title = "Freelance CTO: product, full-stack, DevOps, AI | Maxime Golfier"
 +++
 
@@ -30,7 +31,7 @@ React and Next.js for the interface, Node.js and NestJS for the server, PostgreS
 
 ### Get to production, and stay there (DevOps)
 
-Docker, Kubernetes, AWS, GitHub Actions: releases that are automatic, tested and repeatable. I deployed prototypes on IBM Cloud's Kubernetes and designed the infrastructure of Sinaps. My open-source projects are checked and published the same way.
+Continuous integration and delivery (CI/CD) with GitHub Actions, Docker containers, Kubernetes when it earns its place, hosting on AWS or OVH: releases that are automatic and tested, and that can be rolled back. I deployed prototypes on IBM Cloud's Kubernetes and designed the infrastructure of Sinaps. My open-source projects are checked and published the same way.
 
 ### Put AI to work, without trusting it blindly
 
@@ -71,6 +72,10 @@ My personal work is public: [some sixty web apps](/en/apps/) you can try right a
 ### Which technologies do you use?
 
 TypeScript first: React, Next.js, Node.js, NestJS, React Native. Rust and Python when the subject calls for them. Docker, Kubernetes, GitHub Actions and AWS to run it all.
+
+### Can you work on the DevOps side only?
+
+Yes. Setting up CI/CD, moving an application to Docker or making releases reliable can be the whole contract.
 
 ### Do you work remotely?
 

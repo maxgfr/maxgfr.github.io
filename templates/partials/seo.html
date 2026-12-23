@@ -3,12 +3,14 @@
   <head> of templates/base.html.
 
   A page gives its own `description` in its front matter, in each language. Under
-  [extra], three optional keys:
+  [extra], four optional keys:
     seo_title   the whole <title>, when "<title> | Maxime Golfier" is not enough
     canonical   the path of the page this one is another view of (/projects-cards
                 shows what /projects shows)
     noindex     true for the fragments the CV is assembled from: they are pages only
                 because Zola makes every Markdown file one
+    services    what one can hire Maxime for (/freelance)
+  /apps also lists its apps, with their address and picture, from its `groups`.
 
   `page` is undefined on sections and both are undefined on the 404, and Zola 0.23
   raises on reaching through an undefined variable instead of treating it as falsy.
@@ -115,5 +117,62 @@
   ]
 }
 </script>
+{% if doc.extra.services is defined %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": {{ doc.title | json_encode | safe }},
+  "description": {{ seo_description | json_encode | safe }},
+  "url": "{{ seo_url | safe }}",
+  "serviceType": {{ doc.extra.services | json_encode | safe }},
+  "areaServed": { "@type": "Country", "name": "France" },
+  "provider": {
+    "@type": "Person",
+    "@id": "{{ config.base_url | safe }}/#me",
+    "name": "{{ config.title }}",
+    "url": "{{ config.base_url | safe }}/"
+  }
+}
+</script>
+{% endif %}
+{% if doc.extra.groups is defined %}
+{% set projects = load_data(path="data/projects.json") %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ doc.title | json_encode | safe }},
+  "description": {{ seo_description | json_encode | safe }},
+  "url": "{{ seo_url | safe }}",
+  "inLanguage": "{{ doc.lang }}",
+  "isPartOf": { "@id": "{{ config.base_url | safe }}/#site" },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {% set_global position = 0 %}
+      {% for group in doc.extra.groups %}{% for name in group.apps %}{% for repo in projects.repos %}{% if repo.name == name and repo.home %}
+      {% set_global position = position + 1 %}
+      {% if position > 1 %},{% endif %}
+      {
+        "@type": "ListItem",
+        "position": {{ position }},
+        "item": {
+          "@type": "WebApplication",
+          "name": {{ name | json_encode | safe }},
+          "url": {{ repo.home | json_encode | safe }},
+          "description": {{ repo.desc[doc.lang] | json_encode | safe }},
+          {% if get_image_metadata(path="apps/" ~ name ~ ".webp", allow_missing=true) %}
+          "image": "{{ config.base_url | safe }}/apps/{{ name }}.webp",
+          {% endif %}
+          "author": { "@id": "{{ config.base_url | safe }}/#me" }
+        }
+      }
+      {% endif %}{% endfor %}{% endfor %}{% endfor %}
+    ]
+  }
+}
+</script>
+{% endif %}
 {% endif %}
 {% endif %}

@@ -1,6 +1,6 @@
 +++
 title = "My web apps"
-description = "Free and open-source web apps: PDF, notes, video, encrypted messaging, study, data. Most need no account and run in your browser."
+description = "Free and open-source web apps: PDF, notes, video, encrypted messaging, study, data. Most need no account. Each one with its screenshot."
 template = "apps.html"
 
 [extra]
