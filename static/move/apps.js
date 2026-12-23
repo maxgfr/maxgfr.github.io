@@ -4,6 +4,7 @@
 const APPS = {
   "agora": { databases: ["agora"], settings: ["agora.*"] },
   "amphi": { databases: ["amphi", "amphi-vault"], settings: ["amphi-*"] },
+  "aparte": { databases: ["aparte-v1", "aparte-inbox-v1"], settings: ["aparte:*"] },
   "basilico": { databases: ["basilico-store"], settings: ["basilico:*"] },
   "bracketeer": { databases: ["bracketeer"], settings: ["bracketeer.*"] },
   "cadence": { databases: ["cadence", "cadence-sealed"], settings: ["cadence:*", "cadence.*"] },
