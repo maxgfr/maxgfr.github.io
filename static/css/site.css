@@ -447,18 +447,40 @@ button:enabled:hover {
 }
 
 .site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   color: var(--text);
   font-weight: 700;
   text-decoration: none;
 }
 
-.site-brand::before {
+.site-mark {
+  width: 1.6rem;
+  height: 1.6rem;
+  fill: currentColor;
+}
+
+.site-mark circle {
+  fill: var(--accent-strong);
+}
+
+/* On the narrowest phones the name and the tools share the line without it. */
+@media (max-width: 22rem) {
+  .site-mark {
+    display: none;
+  }
+}
+
+.site-path::before {
   content: "~/";
   color: var(--accent);
 }
 
-.site-brand:hover::before {
+.site-brand:hover .site-path::before,
+.site-brand:hover circle {
   color: inherit;
+  fill: currentColor;
 }
 
 .site-nav {
