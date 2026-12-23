@@ -4,6 +4,7 @@ description = "Profil CTO freelance, deux fois cofondateur : produit, développ
 
 [extra]
 seo_title = "Maxime Golfier : profil CTO freelance, produit, DevOps et IA"
+tagline = "Profil CTO freelance : produit, développement, DevOps et IA. Deux fois cofondateur, ancien d’IBM. Plus de 60 applications web open source."
 cta = "Parlons de votre projet"
 cta_cv = "Voir mon CV"
 
@@ -86,4 +87,4 @@ text = "Les outils du développeur web, réunis dans une extension Chrome."
 alt = "devkit : le panneau de l’extension analyse les données d’une page produit"
 +++
 
-J'ai un profil de CTO, en freelance : je prends une idée et je la mène jusqu'en production. Produit, code, DevOps et IA : une seule personne pour toute la chaîne.
+Je prends une idée et je la mène jusqu'en production : une seule personne pour toute la chaîne.

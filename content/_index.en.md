@@ -4,6 +4,7 @@ description = "Freelance CTO profile, twice a co-founder: product, engineering, 
 
 [extra]
 seo_title = "Maxime Golfier: freelance CTO profile, product, DevOps and AI"
+tagline = "Freelance CTO profile: product, engineering, DevOps & AI. Twice co-founder, ex-IBM. 60+ open-source web apps."
 cta = "Tell me about your project"
 cta_cv = "See my resume"
 
@@ -86,4 +87,4 @@ text = "A web developer’s tools, gathered in one Chrome extension."
 alt = "devkit: the extension’s panel checks the data of a product page"
 +++
 
-I have a CTO profile, as a freelancer: I take an idea and lead it all the way to production. Product, code, DevOps and AI: one person for the whole chain.
+I take an idea and lead it all the way to production: one person for the whole chain.
