@@ -1,5 +1,5 @@
 # General
-base_url = "https://maxgfr.github.io"
+base_url = "https://maxgfr.fr"
 theme = "anemone"
 compile_sass = false
 minify_html = true
@@ -17,7 +17,7 @@ default_language = "fr"
 [languages.fr]
 build_search_index = true
 title = "Maxime Golfier"
-description = "Ingénieur IT - Développeur Logiciel Indépendant, CTO, et Architecte de Solutions IT. Création de solutions innovantes et d'architecture de systèmes."
+description = "Le site de Maxime Golfier, ingénieur logiciel full-stack freelance : parcours, CV, articles et applications web libres."
 
 [languages.en]
 build_search_index = true
@@ -25,7 +25,7 @@ build_search_index = true
 # each other language opts in on its own (/en/atom.xml). Feed layout: templates/atom.xml.
 generate_feeds = true
 title = "Maxime Golfier"
-description = "IT Engineer - Independent Software Developer, CTO, and IT Solutions Architect. Building innovative solutions and systems architecture."
+description = "The site of Maxime Golfier, freelance full-stack software engineer: experience, resume, articles and open-source web apps."
 
 [markdown]
 render_emoji = true
@@ -69,7 +69,7 @@ header_nav = [
 ##
 ## Adding a view means: an entry here, templates/projects-<name>.html, and BOTH
 ## content/projects-<name>.md and content/projects-<name>.en.md — static/js/language.js
-## redirects between /x and /en/x, so a missing twin is a 404, not a fallback.
+## leads from /x to /en/x and back, so a missing twin is a 404, not a fallback.
 projects_views = [
   { url = "/projects", name_en = "desktop", name_fr = "bureau" },
   { url = "/projects-list", name_en = "list", name_fr = "liste" },
@@ -115,7 +115,7 @@ huggingface = "https://huggingface.co/maxgfr"
 # render-cv-pdf.mjs builds against a loopback base_url (see the comment in that
 # script), so `config.base_url` would bake http://127.0.0.1:PORT into the link
 # of every published PDF.
-website = "https://maxgfr.github.io"
+website = "https://maxgfr.fr"
 title_fr = "Ingénieur logiciel full-stack freelance — TypeScript / React / Node.js"
 title_en = "Freelance full-stack software engineer — TypeScript / React / Node.js"
 location_fr = "France · remote ou hybride"

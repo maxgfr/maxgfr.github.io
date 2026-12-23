@@ -1,5 +1,6 @@
 +++
 title = "Expérience professionnelle"
+description = "Le parcours de Maxime Golfier : architecte développeur chez IBM, CTO de startups, puis freelance full-stack, notamment pour le secteur public."
 +++
 
 ---

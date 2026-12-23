@@ -27,7 +27,7 @@
     const ctx = canvas.getContext('2d');
     let frame = 0;
 
-    // Prefixed: the origin's localStorage is shared with every maxgfr.github.io/<app>/.
+    // Prefixed, as every key of the site (see templates/base.html).
     const HIGH_SCORE_KEY = 'maxgfr:runner-high-score';
 
     function readHighScore() {

@@ -60,8 +60,9 @@ Your content here...
 ```
 
 French is the default language (`/x`), English lives in the `.en.md` twin (`/en/x`).
-`static/js/language.js` redirects between the two, so every page needs both files: a missing
-twin is a 404, not a fallback.
+`static/js/language.js` offers the other language to a browser that prefers it, so every page
+needs both files: a missing twin is a 404, not a fallback. Give each file its own `description`:
+it is what a search result shows (the other keys are listed in `templates/partials/seo.html`).
 
 ### Write an article
 

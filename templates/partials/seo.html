@@ -1,0 +1,94 @@
+{#
+  What a search engine or a link preview reads about a page. Included once, in the
+  <head> of templates/base.html.
+
+  A page gives its own `description` in its front matter, in each language. Under
+  [extra], three optional keys:
+    seo_title   the whole <title>, when "<title> | Maxime Golfier" is not enough
+    canonical   the path of the page this one is another view of (/projects-cards
+                shows what /projects shows)
+    noindex     true for the fragments the CV is assembled from: they are pages only
+                because Zola makes every Markdown file one
+
+  `page` is undefined on sections and both are undefined on the 404, and Zola 0.23
+  raises on reaching through an undefined variable instead of treating it as falsy.
+#}
+{% set doc = false %}
+{% if page %}{% set doc = page %}{% elif section %}{% set doc = section %}{% endif %}
+{% if not doc %}
+<title>404 | {{ config.title }}</title>
+<meta name="robots" content="noindex">
+{% else %}
+{% set is_home = doc.path == "/" or doc.path == "/en/" %}
+{% if doc.extra.seo_title is defined %}
+{% set seo_title = doc.extra.seo_title %}
+{% else %}
+{% set seo_title = doc.title ~ " | " ~ config.title %}
+{% endif %}
+{% set seo_description = doc.description or config.description %}
+{# A list with nothing in it yet (the articles) is not worth finding. #}
+{% set empty_list = section and not is_home and section.pages | length == 0 %}
+{% set seo_url = doc.permalink %}
+{% if doc.extra.canonical is defined %}
+{% if doc.lang == "en" %}
+{% set seo_url = config.base_url ~ "/en" ~ doc.extra.canonical %}
+{% else %}
+{% set seo_url = config.base_url ~ doc.extra.canonical %}
+{% endif %}
+{% endif %}
+{% set seo_image = config.base_url ~ "/og-" ~ doc.lang ~ ".png" %}
+<title>{{ seo_title }}</title>
+<meta name="description" content="{{ seo_description }}">
+{% if doc.extra.noindex is defined or empty_list %}
+<meta name="robots" content="noindex">
+{% else %}
+<link rel="canonical" href="{{ seo_url | safe }}">
+{% if doc.extra.canonical is not defined %}
+{% for t in doc.translations %}
+<link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.permalink | safe }}">
+{% if t.lang == config.default_language %}
+<link rel="alternate" hreflang="x-default" href="{{ t.permalink | safe }}">
+{% endif %}
+{% endfor %}
+{% endif %}
+{% endif %}
+<meta property="og:type" content="{% if page and page.date %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ config.title }}">
+<meta property="og:title" content="{{ seo_title }}">
+<meta property="og:description" content="{{ seo_description }}">
+<meta property="og:url" content="{{ seo_url | safe }}">
+<meta property="og:locale" content="{% if doc.lang == "en" %}en_US{% else %}fr_FR{% endif %}">
+<meta property="og:image" content="{{ seo_image | safe }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{% if is_home %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ config.base_url | safe }}/#site",
+      "name": "{{ config.title }}",
+      "alternateName": "maxgfr",
+      "url": "{{ config.base_url | safe }}/",
+      "inLanguage": ["fr", "en"],
+      "publisher": { "@id": "{{ config.base_url | safe }}/#me" }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ config.base_url | safe }}/#me",
+      "name": "{{ config.title }}",
+      "alternateName": "maxgfr",
+      "url": "{{ config.base_url | safe }}/",
+      "jobTitle": "{% if doc.lang == "en" %}Freelance full-stack software engineer{% else %}Ingénieur logiciel full-stack freelance{% endif %}",
+      "description": {{ seo_description | json_encode | safe }},
+      "knowsAbout": ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "Docker", "Kubernetes"],
+      "sameAs": ["{{ config.extra.cv.github | safe }}", "{{ config.extra.cv.linkedin | safe }}", "{{ config.extra.cv.huggingface | safe }}"]
+    }
+  ]
+}
+</script>
+{% endif %}
+{% endif %}

@@ -1,5 +1,8 @@
 +++
 title = "Open-source projects"
+
+[extra]
+noindex = true
 +++
 
 My 124 public repositories, totalling 357 stars — [github.com/maxgfr](https://github.com/maxgfr).

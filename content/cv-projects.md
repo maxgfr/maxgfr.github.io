@@ -1,5 +1,8 @@
 +++
 title = "Projets open source"
+
+[extra]
+noindex = true
 +++
 
 Mes 124 dépôts publics, totalisant 357 étoiles — [github.com/maxgfr](https://github.com/maxgfr).

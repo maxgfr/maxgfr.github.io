@@ -1,5 +1,8 @@
 +++
 title = "Technical skills"
+
+[extra]
+noindex = true
 +++
 
 **Programming languages:** TypeScript, JavaScript (ES6+), Rust, Python, Java, PHP, C, HTML5, CSS3, SQL, Bash / Shell

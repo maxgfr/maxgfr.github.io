@@ -1,7 +1,7 @@
 // Three preferences, cycled in this order. 'auto' is the default: no stored
 // preference means the OS decides, which is also what a first-time visitor gets.
 const THEME_MODES = ['auto', 'light', 'dark'];
-// Prefixed: the origin's localStorage is shared with every maxgfr.github.io/<app>/.
+// Prefixed, as every key of the site (see templates/base.html).
 const THEME_STORAGE_KEY = 'maxgfr:theme';
 
 class ThemeManager {

@@ -7,16 +7,13 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="robots" content="index, follow">
+        {% include "partials/seo.html" %}
         {# The feed of the page's language: Zola writes atom.xml (feed_filenames'
            default), /atom.xml for French and /en/atom.xml for English; the old
            link pointed at an rss.xml that no build ever produced. #}
         {% block rss %}
         <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{% if lang == config.default_language %}{{ get_url(path='atom.xml', trailing_slash=false) }}{% else %}{{ get_url(path='atom.xml', lang=lang, trailing_slash=false) }}{% endif %}">
         {% endblock %}
-        {# `page` is undefined on sections and on the 404, and Zola 0.23 raises on
-           reaching through an undefined variable instead of treating it as falsy. #}
-        <title>{{ config.title }}{% if page and page.title %} | {{ page.title }}{% endif %}</title>
 
         <link rel="preload" href="{{ get_url(path='css/style.css') }}" as="style">
         <link rel="stylesheet" href="{{ get_url(path='css/reset-min.css') }}">
@@ -32,13 +29,12 @@
              'light'/'dark' preference — including no preference at all — means
              auto, so the OS decides. data-theme always holds a resolved theme.
 
-             Every maxgfr.github.io/<app>/ project page shares this origin, and so
-             this localStorage: the site's keys carry a `maxgfr:` prefix. Visits
-             from before the prefix stored them bare; copy those over once (it
-             runs first on every page). The generic old names may belong to
-             another app, so they are only read, never removed; the maxos-* ones
-             are this site's own and go once copied. Storage may be full or
-             blocked: nothing here is allowed to throw. -->
+             The site's own keys carry a `maxgfr:` prefix. Visits from before the
+             prefix stored them bare; copy those over once (it runs first on every
+             page). The generic old names may belong to something else, so they are
+             only read, never removed; the maxos-* ones are this site's own and go
+             once copied. Storage may be full or blocked: nothing here is allowed
+             to throw. -->
         <script>
         (function() {
             let saved = null;
@@ -92,7 +88,7 @@
 
             {% for nav_item in config.extra.header_nav %}
             {% if nav_item.url != '/articles' or articles_section.pages | length > 0 %}
-            <a href="{{ lang_prefix }}{{ nav_item.url }}" class="nav-link {% if current_url is defined and lang_prefix ~ nav_item.url == current_url %}active{% endif %}">
+            <a href="{{ lang_prefix }}{{ nav_item.url }}{% if nav_item.url != '/' %}/{% endif %}" class="nav-link {% if current_url is defined and lang_prefix ~ nav_item.url == current_url %}active{% endif %}">
                 {% set language_key = 'name_' ~ current_lang %}
                 {% set short_key = 'short_' ~ current_lang %}
                 {% set full_name = nav_item[language_key] %}
@@ -136,6 +132,19 @@
                 </svg>
             </div>
         </nav>
+
+        {# The other language, offered in its own words. Hidden until
+           static/js/language.js sees a browser that prefers it: the page itself
+           never sends anyone elsewhere, so both addresses can be shared, and
+           found in a search, as they are. #}
+        {% if current_lang == 'en' %}
+        {% set other_lang = 'fr' %}
+        {% set other_label = 'Cette page existe en français' %}
+        {% else %}
+        {% set other_lang = 'en' %}
+        {% set other_label = 'This page is also in English' %}
+        {% endif %}
+        <p id="lang-offer" class="lang-offer" lang="{{ other_lang }}" hidden><a href="#" hreflang="{{ other_lang }}">{{ other_label }}</a></p>
 
         <main>
             {% block content %}{% endblock %}

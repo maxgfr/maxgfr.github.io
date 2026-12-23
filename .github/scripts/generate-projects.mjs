@@ -48,6 +48,7 @@ async function loadConfig() {
 const T = {
   fr: {
     title: 'Mes projets',
+    description: 'Tous les projets open source de Maxime Golfier, rangés par thème, avec leur site et leur code.',
     intro: 'Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).',
     stats: (n, s) => `**📦 ${n} dépôts publics · ⭐ ${s} étoiles**`,
     all: 'Voir tous mes dépôts sur GitHub →',
@@ -58,6 +59,7 @@ const T = {
   },
   en: {
     title: 'Projects',
+    description: 'Every open-source project of Maxime Golfier, by theme, with its site and its code.',
     intro: 'A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).',
     stats: (n, s) => `**📦 ${n} public repos · ⭐ ${s} stars**`,
     all: 'See all my repositories on GitHub →',
@@ -150,7 +152,7 @@ function buildPage(repos, lang) {
   // templates/projects-list.html add the view switcher above this generated body
   // without anyone ever hand-editing content/projects-list*.md. (/projects itself
   // is the hand-written desktop view, content/projects{,.en}.md.)
-  const fm = `+++\ntitle = "${t.title}"\ntemplate = "projects-list.html"\n+++`;
+  const fm = `+++\ntitle = "${t.title}"\ndescription = "${t.description}"\ntemplate = "projects-list.html"\n\n[extra]\ncanonical = "/projects/"\n+++`;
   const body = [
     t.intro,
     t.stats(repos.length, stars),
@@ -218,7 +220,7 @@ function buildCvPage(repos, lang) {
   const sections = cvSelection(repos, lang).map(
     ({ title, picked }) => `### ${title}\n\n${picked.map((r) => cvBullet(r, lang)).join('\n')}`
   );
-  const fm = `+++\ntitle = "${t.cvTitle}"\n+++`;
+  const fm = `+++\ntitle = "${t.cvTitle}"\n\n[extra]\nnoindex = true\n+++`;
   const body = [t.cvIntro(repos.length, stars), sections.join('\n\n'), ''].join('\n\n');
   return `${fm}\n\n${body}`;
 }

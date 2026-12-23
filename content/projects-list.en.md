@@ -1,6 +1,10 @@
 +++
 title = "Projects"
+description = "Every open-source project of Maxime Golfier, by theme, with its site and its code."
 template = "projects-list.html"
+
+[extra]
+canonical = "/projects/"
 +++
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).

@@ -1,5 +1,9 @@
 +++
 title = "👋 Hi, I'm Maxime Golfier"
+description = "Freelance full-stack software engineer in TypeScript, React and Node.js, formerly at IBM. My experience, my resume, and some sixty free and open-source web apps."
+
+[extra]
+seo_title = "Maxime Golfier: freelance full-stack software engineer"
 +++
 
 Software engineer specializing in information systems architecture, I started my career at IBM as a developer architect. This experience allowed me to build solid foundations on complex, demanding, and large-scale environments.
@@ -12,11 +16,12 @@ Passionate about open source, I design and share open solutions, with a strong c
 
 ## Learn more
 
-- [My experience](/en/experience)
-- [My education](/en/education)
-- [My skills](/en/skills)
-- [My resume (PDF)](/en/cv)
-- [Contact me](/en/contact)
+- [My apps and open-source projects](/en/projects/)
+- [My experience](/en/experience/)
+- [My education](/en/education/)
+- [My skills](/en/skills/)
+- [My resume (PDF)](/en/cv/)
+- [Contact me](/en/contact/)
 
 ---
 

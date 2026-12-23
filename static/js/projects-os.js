@@ -56,7 +56,7 @@
         'allow-scripts', 'allow-same-origin', 'allow-forms', 'allow-modals', 'allow-popups',
         'allow-popups-to-escape-sandbox', 'allow-downloads', 'allow-pointer-lock', 'allow-presentation',
     ].join(' ');
-    // Prefixed: the origin's storage is shared with every maxgfr.github.io/<app>/.
+    // Prefixed, as every key of the site.
     // templates/base.html moves the old unprefixed keys over.
     const GEOM_KEY = 'maxgfr:maxos-geom';
     const SEEN_KEY = 'maxgfr:maxos-readme-seen';

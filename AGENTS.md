@@ -1,8 +1,15 @@
 # maxgfr.github.io
 
-Maxime's personal site and CV, built with Zola (Anemone theme) and deployed to GitHub Pages by
-`.github/workflows/deploy.yml`, which also renders the CV PDFs with
-`.github/scripts/render-cv-pdf.mjs`. See `README.md` for the layout and local commands.
+Maxime's personal site and CV, built with Zola (Anemone theme) by `.github/actions/build`, which also
+renders the CV PDFs with `.github/scripts/render-cv-pdf.mjs`. See `README.md` for the layout and local
+commands.
+
+The site is served at https://maxgfr.fr/ by the Pages site of `maxgfr/maxgfr`, whose
+`.github/workflows/site.yml` looks for a new commit here every hour (to publish at once:
+`gh workflow run site.yml -R maxgfr/maxgfr`). **Never give this repository a custom domain**: GitHub
+would move every `maxgfr.github.io/<project>/` page to it, and Cursus keeps its users' data under
+`https://maxgfr.github.io/cursus/`. `static/move/` must stay served here for the same reason: it reads
+what the apps stored at their old address.
 
 ## Skills
 

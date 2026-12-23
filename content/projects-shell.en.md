@@ -1,8 +1,10 @@
 +++
 title = "Projects — shell"
+description = "The open-source projects of Maxime Golfier, in a terminal."
 template = "projects-shell.html"
 
 [extra]
+canonical = "/projects/"
 view = "/projects-shell"
 +++
 

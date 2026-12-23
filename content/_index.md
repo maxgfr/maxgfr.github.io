@@ -1,5 +1,9 @@
 +++
 title = "👋 Salut, moi c'est Maxime Golfier"
+description = "Ingénieur logiciel full-stack freelance en TypeScript, React et Node.js, ancien d'IBM. Mon parcours, mon CV, et une soixantaine d'applications web libres et gratuites."
+
+[extra]
+seo_title = "Maxime Golfier : ingénieur logiciel full-stack freelance"
 +++
 
 Ingénieur logiciel spécialisé en architecture des systèmes d'information, j'ai commencé ma carrière chez IBM en tant qu'architecte développeur. Cette expérience m'a permis de construire des bases solides sur des environnements complexes, exigeants et à grande échelle.
@@ -12,11 +16,12 @@ Passionné par l'open source, je conçois et partage des solutions ouvertes, ave
 
 ## En savoir plus
 
-- [Mon parcours](./experience)
-- [Ma formation](./education)
-- [Mes compétences](./skills)
-- [Mon CV (PDF)](./cv)
-- [Me contacter](./contact)
+- [Mes applications et projets open source](/projects/)
+- [Mon parcours](/experience/)
+- [Ma formation](/education/)
+- [Mes compétences](/skills/)
+- [Mon CV (PDF)](/cv/)
+- [Me contacter](/contact/)
 
 ---
 

@@ -222,3 +222,20 @@ a[data-new-tab-noted] {
     display: none;
   }
 }
+
+/* "This page is also in English", for a browser that prefers it (static/js/language.js). */
+.lang-offer {
+  margin: 1rem 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.lang-offer[hidden] {
+  display: none;
+}
+
+@media print {
+  .lang-offer {
+    display: none;
+  }
+}

@@ -24,13 +24,9 @@ const keep = argv.includes('--keep');
 
 // FR is the default language (served at /cv), EN lives under /en.
 //
-// `locale` is load-bearing, not cosmetic. static/js/language.js redirects a
-// visitor whose navigator.languages disagrees with the path they are on, and a
-// fresh headless profile has an empty localStorage, so it always fires. Left to
-// the runner's default (en-US) it would rewrite /cv -> /en/cv and emit an
-// ENGLISH document under the French filename, with a zero exit code. Telling
-// Chrome which locale it is browsing as makes the site's own logic keep us on
-// the intended page. Verified both ways: en-US on /cv/ does flip to English.
+// `locale` is the reader's: static/js/language.js offers the other language to a
+// browser that prefers it, and dates or quotes may follow it one day. Telling
+// Chrome which locale it is browsing as prints the page its reader would see.
 const VARIANTS = [
   { name: 'fr-1p', path: '/cv-1page/', locale: 'fr-FR,fr', maxPages: 1 },
   { name: 'fr-full', path: '/cv/', locale: 'fr-FR,fr' },
@@ -182,7 +178,7 @@ async function main() {
   try {
     // Build against a loopback base_url. This is not optional: get_url() bakes
     // absolute URLs into every <link>/<script>, so a site built for
-    // https://maxgfr.github.io would pull its CSS from the LIVE site and the
+    // https://maxgfr.fr would pull its CSS from the LIVE site and the
     // stylesheet changes you are trying to preview would silently not apply.
     const port0 = await serve(build); // reserve a port first so --base-url matches
     const origin = port0.origin;

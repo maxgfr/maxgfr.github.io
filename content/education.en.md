@@ -1,5 +1,6 @@
 +++
 title = "Education"
+description = "The education of Maxime Golfier, software engineer: degrees, schools and years."
 +++
 
 ---

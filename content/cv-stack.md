@@ -1,5 +1,8 @@
 +++
 title = "Compétences techniques"
+
+[extra]
+noindex = true
 +++
 
 **Langages de programmation :** TypeScript, JavaScript (ES6+), Rust, Python, Java, PHP, C, HTML5, CSS3, SQL, Bash / Shell

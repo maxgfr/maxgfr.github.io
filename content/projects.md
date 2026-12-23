@@ -1,8 +1,10 @@
 +++
 title = "Mes projets"
+description = "Les applications web et projets open source de Maxime Golfier : outils privés, vidéo, PDF, données, développement. Gratuits, à essayer dans le navigateur."
 template = "projects-os.html"
 
 [extra]
+seo_title = "Applications web et projets open source | Maxime Golfier"
 view = "/projects"
 +++
 

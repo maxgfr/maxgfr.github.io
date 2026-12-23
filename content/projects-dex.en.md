@@ -1,8 +1,10 @@
 +++
 title = "Projects — pokédex"
+description = "The open-source projects of Maxime Golfier, as a pokédex."
 template = "projects-dex.html"
 
 [extra]
+canonical = "/projects/"
 view = "/projects-dex"
 +++
 

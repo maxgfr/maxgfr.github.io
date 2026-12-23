@@ -1,0 +1,40 @@
+name: Build the site
+description: Builds the Zola site and renders the CV PDFs into it
+
+# Used by .github/workflows/deploy.yml here, and by .github/workflows/site.yml in
+# maxgfr/maxgfr, which checks this repository out and publishes it at https://maxgfr.fr/.
+inputs:
+  base-url:
+    description: Address the site is served at
+    default: https://maxgfr.fr
+
+runs:
+  using: composite
+  steps:
+    - name: Setup Zola
+      uses: taiki-e/install-action@v2
+      with:
+        tool: zola
+
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 20
+
+    - name: Build with Zola
+      shell: bash
+      env:
+        BASE_URL: ${{ inputs.base-url }}
+      run: zola build --base-url "$BASE_URL"
+
+    # Renders /cv, /cv-1page and their EN twins to PDF with the Chrome that
+    # ships on the runner, and drops the twelve files into ./public so they are
+    # published with the site. The PDFs are never committed: they are rebuilt
+    # from the live content on every deploy, which is what keeps them in sync.
+    # The script fails the build if the one-page CV stops fitting on one page.
+    - name: Render CV PDFs
+      shell: bash
+      run: node .github/scripts/render-cv-pdf.mjs --out ./public
+
+    - name: Check the PDFs landed
+      shell: bash
+      run: ls -lh public/maxime-golfier-cv-*.pdf

@@ -9,7 +9,7 @@
     // Configuration
     const DEFAULT_LANGUAGE = 'en';
     const SUPPORTED_LANGUAGES = ['en', 'fr'];
-    // Prefixed: the origin's localStorage is shared with every maxgfr.github.io/<app>/.
+    // Prefixed, as every key of the site (see templates/base.html).
     const STORAGE_KEY = 'maxgfr:lang-preference';
     // sessionStorage: "the language just picked could not be stored".
     const NOTICE_KEY = 'maxgfr:lang-not-kept';
@@ -137,30 +137,24 @@
     }
 
     /**
-     * Redirect to appropriate language version
+     * Offer the other language to a first-time visitor whose browser prefers it.
+     *
+     * The page used to send them there by itself. A crawler browses in English, so
+     * it never saw a French page, home page included; and a link shared in one
+     * language opened in another.
      */
-    function redirectToPreferredLanguage() {
+    function offerOtherLanguage() {
+        const offer = document.getElementById('lang-offer');
+        if (!offer || readPreference() !== null) return;
+
         const currentPath = window.location.pathname;
         const preferredLang = detectPreferredLanguage();
-        const isEnglish = isEnglishPath(currentPath);
+        if (preferredLang === (isEnglishPath(currentPath) ? 'en' : 'fr')) return;
 
-        // Store detected preference. If it cannot be stored, do not redirect:
-        // every later page would look like a first visit and keep overriding
-        // the visitor's own choice of language.
-        if (!storePreference(preferredLang)) return false;
-
-        // Redirect if needed
-        if (preferredLang === 'en' && !isEnglish) {
-            window.location.replace(toEnglishPath(currentPath));
-            return true;
-        }
-
-        if (preferredLang === 'fr' && isEnglish) {
-            window.location.replace(toFrenchPath(currentPath));
-            return true;
-        }
-
-        return false;
+        const link = offer.querySelector('a');
+        link.href = preferredLang === 'en' ? toEnglishPath(currentPath) : toFrenchPath(currentPath);
+        link.addEventListener('click', () => storePreference(preferredLang));
+        offer.hidden = false;
     }
 
     /**
@@ -232,21 +226,13 @@
      * Initialize language detection on page load
      */
     function init() {
-        // Only redirect if this is the first visit (no stored preference)
-        const hasStoredPreference = readPreference() !== null;
-        
-        if (!hasStoredPreference) {
-            const redirected = redirectToPreferredLanguage();
-            if (redirected) {
-                return; // Don't continue if redirecting
-            }
-        }
-        
         // Initialize language selector if it exists in the DOM
         if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', offerOtherLanguage);
             document.addEventListener('DOMContentLoaded', initLanguageSelector);
             document.addEventListener('DOMContentLoaded', showPendingNotice);
         } else {
+            offerOtherLanguage();
             initLanguageSelector();
             showPendingNotice();
         }

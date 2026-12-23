@@ -1,5 +1,6 @@
 +++
 title = "Formation"
+description = "Les études de Maxime Golfier, ingénieur logiciel : diplômes, écoles et années."
 +++
 
 ---

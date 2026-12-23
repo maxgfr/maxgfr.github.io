@@ -1,5 +1,6 @@
 +++
 title = "Skills"
+description = "The skills of Maxime Golfier: TypeScript, React, Node.js, software architecture, cloud, plus awards and languages."
 
 [extra]
 # Section heading on the CV only — see the note in templates/cv.html.
