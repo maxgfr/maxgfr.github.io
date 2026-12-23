@@ -17,7 +17,6 @@ A minimalist personal website built with [Zola](https://www.getzola.org).
 ├── config.toml          # Addresses, languages, navigation, CV header
 ├── content/             # The words: x.md in French, x.en.md in English
 │   ├── _index.md        # Home page: introduction, hats, references, apps
-│   ├── devops.md        # /devops: the offer, the references, the pipeline
 │   └── …
 ├── data/projects.json   # Generated: every project, its address and description
 ├── templates/           # base.html and one template per kind of page
@@ -130,7 +129,7 @@ at the top of `static/css/site.css`, once for light and once for dark. `--accent
 lines; text goes in `--accent-strong`, readable on the background (4.5:1). Prose stays within
 `--measure`, everything within `--column`.
 
-`.graph` is the git graph of the home and DevOps pages, `[extra] log = true` sets a page of `##`
+`.graph` is the git graph of the home page, `[extra] log = true` sets a page of `##`
 entries as a log (experience, education).
 
 ### Home page

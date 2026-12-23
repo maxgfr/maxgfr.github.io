@@ -762,7 +762,7 @@ main {
   }
 }
 
-/* The git graph: hats of the home page, steps of the DevOps page. Each item is a commit
+/* The git graph: hats of the home page. Each item is a commit
    on the main line; .graph-branch leaves it and comes back. */
 .graph {
   --lane: 0.5rem;

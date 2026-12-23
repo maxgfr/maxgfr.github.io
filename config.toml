@@ -44,7 +44,6 @@ author = "Maxime Golfier"
 ## Navigation: the header, then the rest in the footer. The home page is the site's name.
 header_nav = [
   { url = "/freelance", name_en = "freelance", name_fr = "freelance" },
-  { url = "/devops", name_en = "devops", name_fr = "devops" },
   { url = "/apps", name_en = "apps", name_fr = "apps" },
   { url = "/projects", name_en = "projects", name_fr = "projets" },
   { url = "/experience", name_en = "experience", name_fr = "expérience" },

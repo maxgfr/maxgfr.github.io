@@ -38,7 +38,7 @@ proof = "[My tools for agents](/en/projects/) are public, like [secretgate](http
 [[extra.hats]]
 name = "DevOps"
 text = "Test, build and ship without thinking about it, then keep it all running."
-proof = "Docker, Kubernetes, AWS, GitHub Actions. [See my pipeline, step by step](/en/devops/)"
+proof = "Docker, Kubernetes, AWS, GitHub Actions."
 
 [[extra.log]]
 when = "2021 →"

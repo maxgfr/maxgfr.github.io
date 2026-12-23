@@ -2,6 +2,9 @@
 title = "Freelance : produit, développement, DevOps et IA"
 description = "Profil CTO freelance : cadrage produit, architecture, développement full-stack React et Node.js, DevOps et intégration de l'IA. En remote ou hybride, en France."
 
+# The DevOps page is gone: its address leads here.
+aliases = ["/devops"]
+
 [extra]
 seo_title = "CTO freelance : produit, full-stack, DevOps, IA | Maxime Golfier"
 +++
@@ -28,7 +31,7 @@ React et Next.js côté interface, Node.js et NestJS côté serveur, PostgreSQL 
 
 ### Mettre en production, et y rester (DevOps)
 
-Docker, Kubernetes, AWS, GitHub Actions : des livraisons automatiques, testées et répétables. J'ai déployé des prototypes sur le Kubernetes d'IBM Cloud et conçu l'infrastructure de Sinaps. Mes projets open source sont vérifiés et publiés de la même façon : [voir ma chaîne DevOps](/devops/).
+Docker, Kubernetes, AWS, GitHub Actions : des livraisons automatiques, testées et répétables. J'ai déployé des prototypes sur le Kubernetes d'IBM Cloud et conçu l'infrastructure de Sinaps. Mes projets open source sont vérifiés et publiés de la même façon.
 
 ### Faire travailler l'IA, sans lui faire une confiance aveugle
 
