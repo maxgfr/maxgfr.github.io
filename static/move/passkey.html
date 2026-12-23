@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Use the passkey of this address</title>
+<style>
+:root { color-scheme: light dark; font: 1rem/1.5 system-ui, sans-serif; }
+body { max-width: 36rem; margin: 0 auto; padding: 2rem 1rem; }
+button { font: inherit; min-height: 2.75rem; padding: .5rem 1rem; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+<h1>Use the passkey of this address</h1>
+<p id="what">This page has nothing to do by itself: an app that moved from here opens it to unlock what a passkey protects.</p>
+<p><button id="go" type="button" hidden></button></p>
+<p id="status" role="status"></p>
+</main>
+<noscript>This page needs JavaScript.</noscript>
+<script>
+"use strict";
+// A passkey only answers the address it was made at. An app that left this address opens this page to
+// ask for the passkey it made here, and gets its PRF output back: the secret that opens the copy of
+// the data at the app's new address. Only the addresses below are answered, and only the window that
+// opened this page. Nothing is stored or logged.
+const APPS = { "https://loyalty-card-vault.maxgfr.fr": "Loyalty Card Vault" };
+const $ = (id) => document.getElementById(id);
+const say = (text) => { $("status").textContent = text; };
+
+/** What the app asked for: the first request counts, it is repeated until this page answers. */
+let request = null;
+addEventListener("message", (event) => {
+  if (request || !opener || window.top !== window || event.source !== opener || !Object.hasOwn(APPS, event.origin)) return;
+  const { credentialId, prfSalt } = event.data ?? {};
+  if (!(credentialId instanceof ArrayBuffer) || !(prfSalt instanceof ArrayBuffer)) return;
+  const name = APPS[event.origin];
+  request = { origin: event.origin, name, credentialId, prfSalt };
+  $("what").textContent = `${event.origin} asks for the passkey that ${name} made at ${location.host}. It opens your data there, in this browser: nothing is uploaded.`;
+  $("go").textContent = `Use my ${name} passkey`;
+  $("go").hidden = false;
+});
+
+$("go").addEventListener("click", async () => {
+  const { origin, name, credentialId, prfSalt } = request;
+  $("go").disabled = true;
+  say("Waiting for your passkey…");
+  try {
+    const credential = await navigator.credentials.get({
+      publicKey: {
+        rpId: location.hostname,
+        // Never checked: only the PRF output is used
+        challenge: crypto.getRandomValues(new Uint8Array(32)),
+        allowCredentials: [{ type: "public-key", id: credentialId }],
+        userVerification: "required",
+        timeout: 60_000,
+        extensions: { prf: { eval: { first: prfSalt } } },
+      },
+    });
+    const first = credential?.getClientExtensionResults().prf?.results?.first;
+    if (!first) {
+      say("This browser cannot unlock with a passkey (it needs the PRF extension: Safari or iOS 18+, Chrome 132+, Firefox 135+). Nothing was sent.");
+      return;
+    }
+    opener.postMessage({ prfOutput: first }, origin);
+    say(`Done. Go back to ${name}: you can close this window.`);
+  } catch (error) {
+    say(error?.name === "NotAllowedError"
+      ? `No passkey was used: the prompt was closed, or this device has no ${name} passkey made at ${location.host}. Try again, or close this window.`
+      : `The passkey could not be used: ${error?.message ?? error}`);
+    $("go").disabled = false;
+  }
+});
+</script>
+</body>
+</html>
