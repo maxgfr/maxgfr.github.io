@@ -71,7 +71,7 @@ Preflight, only if something fails:
   for a stricter one: `escape` became `escape_xml`, a `{% block %}` the parent
   never declared is now a build error rather than a silent no-op, and reaching
   through an undefined variable (`page.title` on a section) raises instead of
-  reading as false. All three are fixed in `templates/` and `themes/anemone/`.
+  reading as false. All three are fixed in `templates/`.
 - Chrome: set `CHROME_BIN` if it is not on `PATH` or in `/Applications`.
 
 ## Iterate live
@@ -137,13 +137,13 @@ from the interior, not from the gap above a section heading.
 Every gap in both files is a `rem`, so it resolves identically in the two
 typefaces — which set at different `font-size`s. Anything left in `em` scales
 with its own element instead and silently splits the rhythm in two; that is what
-suCSS's `h1,…,h6 { margin: .5em 0 }` was doing until `cv.css` declared heading
+site.css's `h1,…,h6 { margin: .5em 0 }` was doing until `cv.css` declared heading
 top margins itself. Keep new values in `rem`.
 
 Three traps, all already handled — do not undo them:
 
 - `cv.css` sets `content: none !important` on every heading `::before` and
-  `::after` (to strip suCSS's `'# '`). Separators and line breaks for a collapsed
+  `::after` (to strip site.css's `'# '`). Separators and line breaks for a collapsed
   pair therefore have to hang off the `<p>`, never the heading.
 - `.cv-entry > :first-child { margin-top: 0 }` is what keeps the separator
   hairlines centred, and it is easy to mistake for dead weight. A heading's top
@@ -152,7 +152,7 @@ Three traps, all already handled — do not undo them:
   without the reset the same rule carried `0.45rem` above it and `0.45rem` plus
   the heading's own margin below, and the first entry of a section sat lower
   under its `h2` than a plain paragraph did.
-- Do **not** set `body { display: block }` to reclaim the width suCSS's grid
+- Do **not** set `body { display: block }` to reclaim the width site.css's grid
   leaves unused: it was measured and it *adds* a page. The compact print block
   instead overrides `grid-template-columns: 0 100% 0`, which keeps the grid and
   widened the text column from ~146mm to 188mm — worth 8 lines.

@@ -28,7 +28,7 @@ React et Next.js côté interface, Node.js et NestJS côté serveur, PostgreSQL 
 
 ### Mettre en production, et y rester (DevOps)
 
-Docker, Kubernetes, AWS, GitHub Actions : des livraisons automatiques, testées et répétables. J'ai déployé des prototypes sur le Kubernetes d'IBM Cloud et conçu l'infrastructure de Sinaps. Mes projets open source sont vérifiés et publiés de la même façon.
+Docker, Kubernetes, AWS, GitHub Actions : des livraisons automatiques, testées et répétables. J'ai déployé des prototypes sur le Kubernetes d'IBM Cloud et conçu l'infrastructure de Sinaps. Mes projets open source sont vérifiés et publiés de la même façon : [voir ma chaîne DevOps](/devops/).
 
 ### Faire travailler l'IA, sans lui faire une confiance aveugle
 

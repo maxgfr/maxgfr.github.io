@@ -1,0 +1,11 @@
+{# The last commit of a .graph: the page itself, once online. static/js/published.js adds
+   which commit it is and when it went live, both read from /version.txt; without it the
+   sentence is still true. Expects `en`. #}
+<li style="--i: 9" id="published">
+    <span class="graph-node" aria-hidden="true"></span>
+    <h3>{% if en %}Live{% else %}En ligne{% endif %}</h3>
+    <div>
+        <p>{% if en %}You are reading the result: this page was built, checked and published by its own pipeline.{% else %}Vous lisez le résultat : cette page a été construite, vérifiée et publiée par sa propre chaîne.{% endif %}</p>
+        <p class="proof" data-published data-on="{% if en %}online since{% else %}en ligne depuis le{% endif %}" hidden></p>
+    </div>
+</li>

@@ -3,6 +3,7 @@ title = "Formation"
 description = "Diplôme d'ingénieur de l'Isep, mention très bien, en architecture des systèmes d'information, après l'UQAC au Canada et un DUT informatique."
 
 [extra]
+log = true
 seo_title = "Formation d'ingénieur à l'Isep, UQAC | Maxime Golfier"
 +++
 

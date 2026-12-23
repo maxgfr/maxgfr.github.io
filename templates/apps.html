@@ -13,7 +13,7 @@
         <h1>{{ page.title }}</h1>
     </header>
     <div class="post-content">
-        {{ page.content | safe }}
+        {% set en = page.lang == "en" %}{% set prose = page.content %}{% include "partials/prose.html" %}
 
         {% for group in page.extra.groups %}
         <h2>{{ group.title }}</h2>
@@ -21,7 +21,7 @@
             {% for name in group.apps %}
             {% for repo in data.repos %}
             {% if repo.name == name and repo.home %}
-            <li><a href="{{ repo.home }}">{{ repo.name }}</a>{% if page.lang == "en" %}: {% else %} : {% endif %}{{ repo.desc[page.lang] }}</li>
+            <li><a href="{{ repo.home }}">{{ repo.name }}</a>{% if page.lang == "en" %}: {% else %}&nbsp;: {% endif %}{{ repo.desc[page.lang] }}</li>
             {% endif %}
             {% endfor %}
             {% endfor %}

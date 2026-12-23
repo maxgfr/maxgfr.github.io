@@ -158,67 +158,24 @@
     }
 
     /**
-     * Create language switcher element
+     * The link to the other language. It works by itself; this only remembers the choice.
      */
-    function createLanguageSwitcher() {
-        const switcher = document.createElement('button');
-        switcher.id = 'lang-switcher';
-        switcher.className = 'lang-switcher';
-        switcher.setAttribute('type', 'button');
-        switcher.setAttribute('aria-label', 'Switch language');
-        
-        const currentPath = window.location.pathname;
-        const isEnglish = isEnglishPath(currentPath);
-        
-        const icon = document.createElement('span');
-        icon.className = 'lang-icon';
-        icon.textContent = isEnglish ? '🇬🇧' : '🇫🇷';
-        
-        const text = document.createElement('span');
-        text.id = 'lang-text';
-        text.className = 'lang-text';
-        text.textContent = isEnglish ? 'FR' : 'EN';
-        
-        switcher.appendChild(icon);
-        switcher.appendChild(text);
-        
-        return switcher;
-    }
+    function initLanguageLink() {
+        const link = document.getElementById('lang-link');
+        if (!link) return;
 
-    /**
-     * Initialize language selector functionality
-     */
-    function initLanguageSelector() {
-        const selector = document.getElementById('lang-select');
-        if (!selector) return;
-
-        selector.addEventListener('change', function(e) {
-            const selectedLang = e.target.value;
-            const currentPath = window.location.pathname;
-            
-            let newPath;
-            
-            if (selectedLang === 'en') {
-                newPath = toEnglishPath(currentPath);
-            } else if (selectedLang === 'fr') {
-                newPath = toFrenchPath(currentPath);
+        link.addEventListener('click', function (e) {
+            if (storePreference(link.dataset.lang)) return;
+            // It cannot be kept: say so on the next page (flagged in sessionStorage),
+            // or here before leaving when even that is refused.
+            try {
+                sessionStorage.setItem(NOTICE_KEY, '1');
+            } catch (err) {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+                e.preventDefault();
+                window.siteNotice('lang');
+                setTimeout(function () { window.location.href = link.href; }, 2500);
             }
-            
-            // Store preference. If it cannot be kept, say so on the next page
-            // (flagged in sessionStorage), or here before leaving when even
-            // that is refused.
-            if (!storePreference(selectedLang)) {
-                try {
-                    sessionStorage.setItem(NOTICE_KEY, '1');
-                } catch (err) {
-                    window.siteNotice('lang');
-                    setTimeout(function () { window.location.href = newPath; }, 2500);
-                    return;
-                }
-            }
-
-            // Navigate to new language version
-            window.location.href = newPath;
         });
     }
 
@@ -226,14 +183,14 @@
      * Initialize language detection on page load
      */
     function init() {
-        // Initialize language selector if it exists in the DOM
+        // Before or after the DOM is ready, whichever comes first
         if (document.readyState === 'loading') {
             document.addEventListener('DOMContentLoaded', offerOtherLanguage);
-            document.addEventListener('DOMContentLoaded', initLanguageSelector);
+            document.addEventListener('DOMContentLoaded', initLanguageLink);
             document.addEventListener('DOMContentLoaded', showPendingNotice);
         } else {
             offerOtherLanguage();
-            initLanguageSelector();
+            initLanguageLink();
             showPendingNotice();
         }
     }
@@ -247,6 +204,6 @@
         isEnglishPath,
         toEnglishPath,
         toFrenchPath,
-        initLanguageSelector
+        initLanguageLink
     };
 })();

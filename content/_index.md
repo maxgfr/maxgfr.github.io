@@ -1,64 +1,89 @@
 +++
-title = "👋 Salut, moi c'est Maxime Golfier"
-description = "Profil CTO freelance, deux fois cofondateur : produit, développement, DevOps et IA. Mon parcours, mon CV, et une soixantaine d'applications web libres et gratuites."
+title = "👋 Salut, moi c’est Maxime Golfier"
+description = "Profil CTO freelance, deux fois cofondateur : produit, développement, DevOps et IA. Mon parcours, mon CV, et une soixantaine d’applications web libres et gratuites."
 
 [extra]
-seo_title = "Maxime Golfier : profil CTO freelance, produit, DevOps et IA"
+seo_title = "Maxime Golfier : profil CTO freelance, produit, DevOps et IA"
+cta = "Parlons de votre projet"
+cta_cv = "Voir mon CV"
+
+hats_title = "Mes casquettes, dans l’ordre où passe un projet"
+log_title = "D’où je viens"
+log_more = "Tout mon parcours"
+apps_title = "À essayer tout de suite"
+apps_more = "Toutes les applications"
+repos_more = "dépôts publics"
+game_title = "Bonus stage"
+game_text = "Tant que vous êtes là, pourquoi ne pas faire une partie ?"
+game_label = "Jeu de course : sauter au-dessus des obstacles"
+game_keys = "Espace ou touchez pour sauter. Entrée pour recommencer."
+
+[[extra.hats]]
+name = "Produit"
+text = "Comprendre le besoin, choisir ce qui mérite d’être construit, tenir la feuille de route."
+proof = "Fait chez Sinaps, un réseau social que j’ai cofondé, du premier jet aux retours des utilisateurs."
+
+[[extra.hats]]
+name = "Développement"
+text = "Poser l’architecture et écrire le code, du modèle de données à l’interface."
+proof = "TypeScript, React et Node.js, aujourd’hui sur le [Code du travail numérique](https://code.travail.gouv.fr/)."
+
+[[extra.hats]]
+name = "IA"
+branch = true
+text = "Brancher des modèles sur des sources fiables, confier du travail à des agents et vérifier ce qu’ils rendent."
+proof = "[Mes outils pour agents](/projects/) sont publics, comme [secretgate](https://github.com/maxgfr/secretgate), qui leur cache les secrets."
+
+[[extra.hats]]
+name = "DevOps"
+text = "Tester, construire et livrer sans y penser, puis garder le tout en marche."
+proof = "Docker, Kubernetes, AWS, GitHub Actions. [Voir ma chaîne, étape par étape](/devops/)"
+
+[[extra.log]]
+when = "2021 →"
+who = "beta.gouv.fr"
+what = "Code du travail numérique, en freelance"
+
+[[extra.log]]
+when = "2018 - 2022"
+who = "Sinaps"
+what = "CTO et cofondateur, réseau social pour créateurs de contenus"
+
+[[extra.log]]
+when = "2017 - 2020"
+who = "IBM France"
+what = "Architecte IT junior : prototypes cloud, IA et blockchain"
+
+[[extra.log]]
+when = "2018"
+who = "Your Orientation"
+what = "CTO et cofondateur, orientation après le bac"
+
+[[extra.apps]]
+name = "cursus"
+lead = true
+text = "Réviser ses cours avec des notes, des cartes à répétition espacée et des explications tirées de ses propres sources. Marche hors ligne, sans compte."
+alt = "Cursus : un cours de biologie avec ses sections, ses cartes et le bouton pour commencer la révision"
+
+[[extra.apps]]
+name = "db-schema-viewer"
+text = "Voir le schéma d’une base de données."
+alt = "db-schema-viewer : les tables d’une boutique en ligne reliées entre elles"
+
+[[extra.apps]]
+name = "crible"
+text = "Filtrer des dizaines de milliers d’entreprises cotées, dans le navigateur."
+alt = "crible : un tableau d’entreprises triées selon leurs ratios financiers"
+
+[[extra.apps]]
+name = "pdfvault"
+text = "Modifier un PDF sans l’envoyer à personne."
+alt = "pdfvault : la page d’accueil, où déposer un fichier ou choisir un outil"
+
+[[extra.apps]]
+name = "devkit"
+text = "Les outils du développeur web, réunis dans une extension Chrome."
+alt = "devkit : le panneau de l’extension analyse les données d’une page produit"
 +++
 
-J'ai un [profil de CTO, en freelance](/freelance/) : je passe du produit au code, du code à la production, et je mets l'IA au travail là où elle sert vraiment. J'ai été deux fois CTO et cofondateur, et je travaille aujourd'hui avec beta.gouv.fr sur le [Code du travail numérique](https://code.travail.gouv.fr/).
-
-- **Produit** : comprendre le besoin, choisir quoi construire, tenir une feuille de route
-- **Développement** : architecture, web et mobile, en TypeScript, React et Node.js
-- **DevOps** : conteneurs, cloud, intégration continue, sécurité, mise en production
-- **IA** : brancher des modèles sur des sources fiables, et piloter des agents avec des garde-fous
-
-J'ai commencé chez IBM, à montrer à des clients ce que le cloud, l'IA et la blockchain pouvaient faire pour eux. J'ai ensuite cofondé Sinaps, un réseau social pour créateurs de contenus, où j'ai tenu l'architecture, l'infrastructure et la feuille de route. Depuis 2020, j'accompagne des entreprises et des startups en freelance, de l'idée à la mise en production.
-
-Le reste du temps, je publie en open source. Chacune des applications ci-dessous est passée par toutes ces étapes, de l'idée à la mise en ligne.
-
----
-
-## Quelques applications
-
-Gratuites, libres, à essayer tout de suite :
-
-- {{ <app name="cursus" /> }} : réviser ses cours avec des notes et des cartes à répétition espacée
-- {{ <app name="csv-ai-analyzer" /> }} : analyser un fichier CSV avec l'IA
-- {{ <app name="pdfvault" /> }} : modifier un PDF sans l'envoyer à personne
-- {{ <app name="hush" /> }} : messagerie et partage de fichiers chiffrés
-- {{ <app name="verbatim" /> }} : transcrire et monter une vidéo dans le navigateur
-- {{ <app name="db-schema-viewer" /> }} : voir le schéma d'une base de données
-- {{ <app name="toolbelt" /> }} : plus de 100 petits outils du quotidien
-
-[Toutes les applications](/apps/)
-
----
-
-## En savoir plus
-
-- [Travailler avec moi en freelance](/freelance/)
-- [Mes applications web](/apps/)
-- [Mes projets open source](/projects/)
-- [Mon parcours](/experience/)
-- [Ma formation](/education/)
-- [Mes compétences](/skills/)
-- [Mon CV (PDF)](/cv/)
-- [Me contacter](/contact/)
-
----
-
-## Pour me retrouver
-
-- **GitHub** : [maxgfr](https://github.com/maxgfr)
-- **LinkedIn** : [Maxime Golfier](https://www.linkedin.com/in/maxime-golfier/)
-- **Hugging Face** : [maxgfr](https://huggingface.co/maxgfr)
-
----
-
-## Bonus stage
-
-Tant que vous êtes là, pourquoi ne pas faire une partie ?
-
-<canvas id="dino-canvas" width="850" height="300"></canvas>
-<p class="dino-instructions">Espace ou touchez pour sauter. Entrée pour recommencer.</p>
+J'ai un profil de CTO, en freelance : je prends une idée et je la mène jusqu'en production. Produit, code, DevOps et IA : une seule personne pour toute la chaîne.

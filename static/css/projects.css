@@ -7,7 +7,7 @@
    projects-dex.css on top: it is the one view that deliberately breaks the
    site's palette, and keeping it in a separate file stops it leaking.
 
-   Colours come from the eleven suCSS variables (--bg, --text, --accent, --link,
+   Colours come from the eleven site.css variables (--bg, --text, --accent, --link,
    --border, …) rather than new literals, so light and dark are handled by the
    existing three-tier theme setup for free. The only hardcoded colours in this
    file are the per-language dots, which are the recognisable Linguist hues and
@@ -38,12 +38,12 @@
     text-decoration: none;
 }
 
-/* Links inherit the site's invert-on-hover from suCSS; only the current view
+/* Links inherit the site's invert-on-hover from site.css; only the current view
    needs its own treatment. A box, not just bold: the switcher sits directly
    under an h1 and bold alone did not read as "you are here". */
 .pv-switch-item[aria-current="page"] {
     border-color: var(--accent);
-    background-color: var(--accent);
+    background-color: var(--accent-strong);
     color: var(--accent-text);
     font-weight: 700;
 }
@@ -62,11 +62,11 @@
 
 /* No rules here, on purpose — a note about the ones that must NOT come back.
 
-   These views sit in suCSS's own content column, min(47rem, 90%), like every other
+   These views sit in site.css's own content column, --column, like every other
    page of the site. Nothing here breaks out of it.
 
    An earlier version widened the column to 78rem for the grids and the terminal,
-   and re-centred the h1/switcher/intro/footer inside it at 47rem. It did widen the
+   and re-centred the h1/switcher/intro/footer inside it at its own width. It did widen the
    content — but the widening was applied to the BODY grid, and `nav`, `main` and
    `footer` are all body children, so the site's nav bar and footer moved 248px
    outward on these pages and nowhere else. The page chrome no longer lined up with
@@ -96,7 +96,7 @@
     list-style: none;
 }
 
-/* suCSS gives every `ul li` a '» ' marker. These are data rows, not prose. */
+/* site.css gives every `ul li` a '» ' marker. These are data rows, not prose. */
 .pv-chips li::marker,
 .pv-chips li:hover::marker,
 .pv-metrics li::marker,
@@ -188,7 +188,7 @@
 /* --- /projects-cards ----------------------------------------------------- */
 
 .pvc-controls {
-    /* custom.css caps every `form` at 600px for the contact page. Here the form is
+    /* site.css sets the form of the contact page. Here the form is
        a toolbar for the grid below it, so it has to span the same width — capped, it
        stopped short of the grid and read as a third, ragged alignment edge. */
     max-width: none;
@@ -214,7 +214,7 @@
     color: var(--text-light);
 }
 
-/* suCSS makes every input full-width below 720px, which would stack these three
+/* site.css makes every input full-width below 720px, which would stack these three
    controls into a tall column. They are short; let them share a row. */
 .pvc-field input,
 .pvc-field select {
@@ -280,7 +280,7 @@
     font-size: 1.05rem;
 }
 
-/* suCSS prefixes every heading with '# '. It earns its place on section titles;
+/* site.css prefixes every heading with '# '. It earns its place on section titles;
    on 69 cards it is just noise. */
 .pvc-name::before {
     content: none;
@@ -334,7 +334,7 @@
 }
 
 .sh-echo-ps1 {
-    color: var(--accent);
+    color: var(--accent-strong);
 }
 
 .sh-dim {
@@ -342,7 +342,7 @@
 }
 
 .sh-err {
-    color: var(--accent);
+    color: var(--accent-strong);
 }
 
 .sh-strong {
@@ -357,7 +357,7 @@
 }
 
 .sh-dirtag {
-    color: var(--accent);
+    color: var(--accent-strong);
     font-weight: 700;
 }
 
@@ -382,12 +382,12 @@
 }
 
 .sh-ps1 {
-    color: var(--accent);
+    color: var(--accent-strong);
     font-size: 0.85rem;
     white-space: nowrap;
 }
 
-/* suCSS gives inputs a dashed border and a background; inside the screen the
+/* site.css gives inputs a dashed border and a background; inside the screen the
    prompt should look like part of the screen, not like a form field. */
 .sh-in {
     flex: 1;

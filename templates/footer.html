@@ -1,10 +1,18 @@
-<hr>
-<div id="footer-container">
-    <p>Built with <a target="_blank" rel="noopener noreferrer" href="https://github.com/getzola/zola">Zola</a></p>
-    <div class="lang-selector">
-        <select id="lang-select" aria-label="Select language">
-            <option value="en" {% if current_lang == 'en' %}selected{% endif %}>🇬🇧 English</option>
-            <option value="fr" {% if current_lang == 'fr' %}selected{% endif %}>🇫🇷 Français</option>
-        </select>
-    </div>
-</div>
+{# Included by base.html, which sets `en`, `lang_prefix` and `current_lang`. #}
+<footer class="site-footer">
+    <ul>
+        {% for item in config.extra.footer_nav %}
+        {# The articles entry shows only once the section holds a published article. #}
+        {% set articles = get_section(path="articles/_index.md", lang=current_lang) %}
+        {% if item.url != "/articles" or articles.pages | length > 0 %}
+        <li><a href="{{ lang_prefix }}{{ item.url }}/">/{{ item["name_" ~ current_lang] }}</a></li>
+        {% endif %}
+        {% endfor %}
+    </ul>
+    <ul>
+        <li><a href="{{ config.extra.cv.github }}" target="_blank" rel="noopener me">GitHub</a></li>
+        <li><a href="{{ config.extra.cv.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a></li>
+        <li><a href="{{ config.extra.cv.huggingface }}" target="_blank" rel="noopener me">Hugging Face</a></li>
+    </ul>
+    <p>{% if en %}Made by hand, built with <a href="https://www.getzola.org" target="_blank" rel="noopener">Zola</a>.{% else %}Fait à la main, construit avec <a href="https://www.getzola.org" target="_blank" rel="noopener">Zola</a>.{% endif %}<br><a href="https://github.com/maxgfr/maxgfr.github.io" target="_blank" rel="noopener">{% if en %}Source code of this site{% else %}Code source de ce site{% endif %}</a></p>
+</footer>

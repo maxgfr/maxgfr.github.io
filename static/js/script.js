@@ -35,12 +35,6 @@ class ThemeManager {
         this.render();
 
         this.toggle.addEventListener('click', () => this.cycleMode());
-        this.toggle.addEventListener('keydown', (event) => {
-            if (event.key === 'Enter' || event.key === ' ') {
-                event.preventDefault();
-                this.cycleMode();
-            }
-        });
 
         // In auto mode the OS can flip the theme while the page is open.
         this.systemDark.addEventListener('change', () => {

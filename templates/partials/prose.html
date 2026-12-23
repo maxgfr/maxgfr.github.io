@@ -1,0 +1,3 @@
+{# The body of a page. In French, the space before a colon or a question mark must not
+   break: the sources use a plain one, easier to write. Expects `prose` and `en`. #}
+{% if en %}{{ prose | safe }}{% else %}{{ prose | regex_replace(pattern=" ([:;?!»%])", rep="&nbsp;$1") | regex_replace(pattern="« ", rep="«&nbsp;") | safe }}{% endif %}

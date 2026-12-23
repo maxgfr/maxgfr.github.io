@@ -107,13 +107,13 @@
 
    A heading collapses cleanly against a following <p> — that pair shares a line
    box and `pdftotext` reads it as one line. Collapsing sibling headings against
-   each other does NOT: suCSS gives headings their own line-height, the emoji
+   each other does NOT: site.css gives headings their own line-height, the emoji
    takes a fallback font with its own baseline, and the run comes out of the PDF
    in the wrong order. That is precisely the ATS failure this file exists to
    avoid, so the three awards keep one line each.
 
    Separators go on ::after, never ::before: cv.css kills every heading ::before
-   with `content: none !important` to strip suCSS's '# ' prefix, and that would
+   with `content: none !important` to strip site.css's '# ' prefix, and that would
    take ours with it. */
 .cv-compact #cv-skills .cv-entry:last-child > h3,
 .cv-compact #cv-skills .cv-entry:last-child h4,
@@ -160,8 +160,8 @@
     margin: 8mm 9mm;
   }
 
-  /* suCSS lays the body out as `1fr min(47rem, 90%) 1fr` and drops content in
-     the middle column. At this font size 47rem is ~146mm inside 188mm of
+  /* site.css lays the body out as `1fr var(--column) 1fr` and drops content in
+     the middle column. At this font size, when that column was 47rem, it was ~146mm inside 188mm of
      printable width, so a fifth of every line was being thrown away as gutter —
      which on a one-pager is paid for in wrapped lines, not whitespace.
      Widening the middle column is NOT the same as `body { display: block }`,

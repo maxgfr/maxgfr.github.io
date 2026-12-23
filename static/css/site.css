@@ -1,0 +1,864 @@
+/* The site's own stylesheet, loaded by every page: tokens, elements, chrome, and the
+   pieces shared by several pages. A page with a look of its own loads one more file
+   (home.css, articles.css, cv.css, projects*.css).
+
+   The language is the one of a terminal and of Markdown: one monospace face, `#` before
+   a title, `»` before an item, dashed rules. */
+
+/* ---- Tokens --------------------------------------------------------------- */
+
+/* --accent draws marks and lines; --accent-strong is the same rose where it carries text
+   or sits behind it, at 4.5:1. In the dark theme one colour does both. */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #eeeeee;
+  --bg-light: #cbcdcd;
+  --bg-soft: #e4e5e5;
+  --text: #41474e;
+  --text-light: #5d6161;
+  --accent: #d26878;
+  --accent-strong: #b0405a;
+  --accent-light: #96314a;
+  --accent-text: #ffffff;
+  --border: #646868;
+  --link: #2a6585;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #222529;
+  --bg-light: #464949;
+  --bg-soft: #2b2f34;
+  --text: #d6d6d6;
+  --text-light: #b9b6a6;
+  --accent: #78b6ad;
+  --accent-strong: #78b6ad;
+  --accent-light: #87c9e5;
+  --accent-text: #222529;
+  --border: #dbd5bc;
+  --link: #e2aea2;
+}
+
+/* Without the script of templates/base.html, the system still decides. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #222529;
+    --bg-light: #464949;
+    --bg-soft: #2b2f34;
+    --text: #d6d6d6;
+    --text-light: #b9b6a6;
+    --accent: #78b6ad;
+    --accent-strong: #78b6ad;
+    --accent-light: #87c9e5;
+    --accent-text: #222529;
+    --border: #dbd5bc;
+    --link: #e2aea2;
+  }
+}
+
+:root {
+  --sans-font: -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Nimbus Sans L", Roboto,
+    "Noto Sans", "Segoe UI", Arial, Helvetica, "Helvetica Neue", sans-serif;
+  --mono-font: Consolas, Menlo, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+  --standard-border-radius: 5px;
+  /* The column every page sits in, chrome included, and the length of a line of prose. */
+  --column: min(60rem, 100% - 2.5rem);
+  --measure: 44rem;
+}
+
+/* ---- Elements ------------------------------------------------------------- */
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  scrollbar-color: var(--accent) var(--bg-light);
+  scrollbar-width: thin;
+}
+
+html {
+  font-family: var(--mono-font);
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  display: grid;
+  grid-template-columns: 1fr var(--column) 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100svh;
+  color: var(--text);
+  background-color: var(--bg);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+body > * {
+  grid-column: 2;
+  min-width: 0;
+}
+
+::selection {
+  color: var(--accent-text);
+  background: var(--accent-strong);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 2px;
+}
+
+:target {
+  scroll-margin-block: 5ex;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  margin: 2rem 0 0.75rem;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.4rem);
+  letter-spacing: -0.02em;
+  margin-top: 1rem;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem);
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+h4,
+h5,
+h6 {
+  font-size: 1rem;
+}
+
+/* As many # as Markdown would ask for, so the mark also says how deep one is. */
+:is(h1, h2, h3, h4, h5, h6)::before {
+  color: var(--accent);
+  content: "# ";
+}
+
+h2::before {
+  content: "## ";
+}
+
+h3::before {
+  content: "### ";
+}
+
+h4::before {
+  content: "#### ";
+}
+
+p {
+  margin: 1rem 0;
+  overflow-wrap: break-word;
+}
+
+p,
+li,
+figcaption {
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--link);
+  border-radius: 0.125rem;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+a:hover {
+  color: var(--bg);
+  background-color: var(--link);
+  text-decoration-color: transparent;
+}
+
+ul,
+ol {
+  margin: 0.25rem 0;
+  padding-inline-start: 2.5rem;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+ul > li::marker {
+  color: var(--accent);
+  content: "» ";
+}
+
+ol > li::marker {
+  color: var(--accent);
+}
+
+hr {
+  border: 0;
+  border-top: 2px dashed var(--accent);
+  margin: 2.5rem 0;
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  border: 1px dashed var(--accent);
+  border-radius: var(--standard-border-radius);
+  color: var(--text-light);
+}
+
+cite,
+figcaption {
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
+
+cite {
+  font-style: normal;
+}
+
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  display: block;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  text-align: start;
+}
+
+th,
+tr:nth-child(2n),
+pre,
+details {
+  background-color: var(--bg-soft);
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--mono-font);
+}
+
+pre {
+  padding: 0.75rem;
+  max-height: 30rem;
+  overflow: auto;
+  border: 1px dashed var(--accent);
+  border-radius: var(--standard-border-radius);
+}
+
+:not(pre) > code {
+  padding: 0 0.25em;
+  border-radius: 3px;
+  background-color: var(--bg-light);
+}
+
+details {
+  padding: 0.5rem;
+  border-radius: var(--standard-border-radius);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+abbr[title] {
+  cursor: help;
+  text-decoration: underline dotted;
+}
+
+/* ---- Forms and buttons ---------------------------------------------------- */
+
+button,
+input,
+select,
+textarea {
+  appearance: none;
+  -webkit-appearance: none;
+  max-width: 100%;
+  padding: 0.25rem;
+  border-radius: var(--standard-border-radius);
+  color: var(--text);
+  background-color: var(--bg);
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  border: 1px dashed var(--border);
+}
+
+label {
+  display: block;
+}
+
+fieldset {
+  border: 1px dashed var(--accent);
+  border-radius: var(--standard-border-radius);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+}
+
+input[type="radio"] {
+  border-radius: 100%;
+}
+
+:is(input[type="checkbox"], input[type="radio"]):checked {
+  background-color: var(--accent-strong);
+}
+
+.button,
+button {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--accent-strong);
+  color: var(--accent-text);
+  background-color: var(--accent-strong);
+  line-height: normal;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button {
+  border-radius: var(--standard-border-radius);
+  font-weight: 700;
+}
+
+.button:hover,
+button:enabled:hover {
+  color: var(--accent-text);
+  border-color: var(--accent-light);
+  background-color: var(--accent-light);
+}
+
+:is(button, input, select, textarea):disabled {
+  cursor: not-allowed;
+  color: var(--text-light);
+  border-color: var(--bg-light);
+  background-color: var(--bg-light);
+}
+
+/* The contact form. */
+.post-content > form {
+  display: grid;
+  gap: 0.5rem;
+  max-width: var(--measure);
+  margin: 1.5rem 0;
+}
+
+.post-content > form label {
+  font-weight: 700;
+}
+
+.post-content > form :is(input, textarea) {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem;
+  background-color: var(--bg-soft);
+}
+
+.post-content > form textarea {
+  resize: vertical;
+}
+
+.post-content > form :is(input, textarea)::placeholder {
+  color: var(--text-light);
+  opacity: 1;
+}
+
+.post-content > form button {
+  justify-self: start;
+  font-weight: 700;
+}
+
+/* ---- Chrome --------------------------------------------------------------- */
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: 0.5rem;
+  z-index: 10;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.5rem;
+  padding: 0.75rem 0;
+  border-bottom: 2px dashed var(--accent);
+}
+
+.site-brand {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-brand::before {
+  content: "~/";
+  color: var(--accent);
+}
+
+.site-brand:hover::before {
+  color: inherit;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-inline-start: auto;
+}
+
+.site-nav a,
+.site-brand {
+  padding: 0.6rem 0;
+}
+
+.site-nav a {
+  text-decoration: none;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.site-nav a[aria-current="page"]:hover {
+  color: var(--bg);
+}
+
+.site-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.site-tools > * {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  text-decoration: none;
+}
+
+.theme-toggle {
+  padding: 0;
+  border: 0;
+  color: var(--text);
+  background: none;
+}
+
+.theme-toggle:enabled:hover {
+  color: var(--accent-strong);
+  background: none;
+}
+
+.icon {
+  width: 1.3rem;
+  height: 1.3rem;
+  fill: currentColor;
+}
+
+main {
+  padding: 1.5rem 0 4rem;
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1.5rem 2rem;
+  padding: 1.5rem 0 2rem;
+  border-top: 2px dashed var(--accent);
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer li {
+  margin: 0;
+}
+
+.site-footer li::marker {
+  content: none;
+}
+
+.site-footer li a {
+  display: inline-block;
+  padding: 0.2rem 0;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 54rem) {
+  .site-nav {
+    order: 3;
+    flex-basis: 100%;
+    margin: 0;
+    font-size: 0.95rem;
+  }
+
+  .site-tools {
+    margin-inline-start: auto;
+  }
+}
+
+/* ---- Pages ---------------------------------------------------------------- */
+
+/* Prose keeps a readable line; whatever is not prose may use the whole column. */
+.post-content > :is(p, ul, ol, blockquote),
+.lede {
+  max-width: var(--measure);
+}
+
+.post-content > ul {
+  padding-inline-start: 1.5rem;
+}
+
+.lede {
+  font-size: 1.125rem;
+}
+
+/* Sections already stand apart: a rule right before a title would say it twice. */
+.post-content > hr {
+  height: 0;
+  margin: 2.5rem 0 0;
+  border: 0;
+}
+
+.post-content > hr + h2 {
+  margin-top: 0;
+}
+
+/* The history pages (experience, education) as a git log: one line, a commit per entry. */
+.post-log .post-content {
+  position: relative;
+  margin-top: 2rem;
+  padding-inline-start: 2.25rem;
+}
+
+.post-log .post-content::before {
+  content: "";
+  position: absolute;
+  inset-block: 0.5rem 0;
+  inset-inline-start: 0.5rem;
+  border-inline-start: 2px dashed var(--accent);
+}
+
+.post-log .post-content > hr:first-child {
+  margin: 0;
+}
+
+.post-log .post-content > h2 {
+  position: relative;
+  font-size: 1.25rem;
+}
+
+.post-log .post-content > h2::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: calc(-2.25rem + 2px);
+  top: 0.25em;
+  width: 0.95rem;
+  height: 0.95rem;
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.post-log .post-content > h2 + p {
+  margin-top: 0;
+  color: var(--text-light);
+}
+
+/* The git graph: hats of the home page, steps of the DevOps page. Each item is a commit
+   on the main line; .graph-branch leaves it and comes back. */
+.graph {
+  --lane: 0.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.graph > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+  gap: 0 1.5rem;
+  margin: 0;
+  padding: 0 0 1.75rem 4rem;
+}
+
+.graph > li::marker {
+  content: none;
+}
+
+.graph > li::before {
+  content: "";
+  position: absolute;
+  inset-block: 0.75rem -0.75rem;
+  inset-inline-start: var(--lane);
+  border-inline-start: 2px solid var(--accent);
+}
+
+.graph > li:last-child {
+  padding-bottom: 0;
+}
+
+.graph > li:last-child::before {
+  content: none;
+}
+
+.graph-node {
+  position: absolute;
+  top: 0.3rem;
+  inset-inline-start: calc(var(--lane) - 0.4rem + 1px);
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.graph-branch > .graph-node {
+  inset-inline-start: calc(var(--lane) + 1.6rem);
+  background: var(--link);
+}
+
+.graph-branch::after {
+  content: "";
+  position: absolute;
+  inset-block: -1.25rem 0.5rem;
+  inset-inline-start: var(--lane);
+  width: calc(2rem + 1px);
+  border: 2px solid var(--link);
+  border-inline-start: 0;
+  border-start-end-radius: 1.25rem;
+  border-end-end-radius: 1.25rem;
+  z-index: -1;
+}
+
+.graph :is(h2, h3) {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
+}
+
+.graph :is(h2, h3)::before {
+  content: none;
+}
+
+.graph p {
+  margin: 0;
+  max-width: var(--measure);
+}
+
+.graph p + p {
+  margin-top: 0.25rem;
+}
+
+.graph .proof {
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 40rem) {
+  .graph > li {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline-start: 3.25rem;
+  }
+}
+
+/* The one movement of the site: the graph is pushed, commit after commit. It is drawn
+   without it too, and stays still for whoever asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .graph-live > li::before {
+    animation: graph-line 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    animation-delay: calc(var(--i) * 0.22s + 0.1s);
+    transform-origin: top;
+  }
+
+  .graph-live .graph-node {
+    animation: graph-node 0.4s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    animation-delay: calc(var(--i) * 0.22s);
+  }
+
+  .graph-live .graph-branch::after {
+    animation: graph-branch 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    animation-delay: calc(var(--i) * 0.22s - 0.1s);
+  }
+}
+
+@keyframes graph-line {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes graph-node {
+  from {
+    transform: scale(0);
+  }
+}
+
+@keyframes graph-branch {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+}
+
+/* A closing invitation, on the pages that sell something. */
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin: 1.75rem 0;
+}
+
+/* ---- Notices -------------------------------------------------------------- */
+
+/* "This page is also in English", for a browser that prefers it (static/js/language.js). */
+.lang-offer {
+  margin: 1rem 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.lang-offer[hidden] {
+  display: none;
+}
+
+/* Notice when a theme or language choice cannot be stored (window.siteNotice).
+   Never display:none or visibility:hidden, so its live region stays announced;
+   emptied once faded out. */
+.site-notice {
+  position: fixed;
+  inset-inline: 1rem;
+  bottom: 1.25rem;
+  z-index: 20;
+  width: fit-content;
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--standard-border-radius);
+  background: var(--bg);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(0.5rem);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.site-notice.is-shown {
+  opacity: 1;
+  transform: none;
+}
+
+/* Read but not seen. `clip-path` rather than display:none or visibility:hidden, which
+   take the element out of the accessibility tree along with its text. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Being positioned, the note js/external-links.js adds needs a containing block inside
+   whatever scrolls, or a link in a scrolled box widens the whole page by its 1px. */
+a[data-new-tab-noted] {
+  position: relative;
+}
+
+body.theme-transition,
+body.theme-transition :is(*, ::before, ::after) {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-notice,
+  body.theme-transition,
+  body.theme-transition :is(*, ::before, ::after) {
+    transition: none !important;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .site-notice,
+  .lang-offer,
+  .skip-link {
+    display: none;
+  }
+}

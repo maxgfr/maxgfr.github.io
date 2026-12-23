@@ -1,15 +1,9 @@
 # General
 base_url = "https://maxgfr.fr"
-theme = "anemone"
 compile_sass = false
 minify_html = true
 generate_feeds = true
 generate_sitemap = true
-
-# Taxonomies
-taxonomies = [
-    {name = "tags", feed = true, paginate_by = 10},
-]
 
 # Language
 default_language = "fr"
@@ -46,22 +40,21 @@ internal_level = "warn"
 # Extra
 [extra]
 author = "Maxime Golfier"
-favicon = "favicon.ico"
-list_pages = false
-twitter_card = true
-enable_search = true
 
-## Navigation
+## Navigation: the header, then the rest in the footer. The home page is the site's name.
 header_nav = [
-  { url = "/", name_en = "/home", name_fr = "/accueil", short_en = "/~", short_fr = "/~" },
-  { url = "/freelance", name_en = "/freelance", name_fr = "/freelance", short_en = "/hire", short_fr = "/pro" },
-  { url = "/experience", name_en = "/experience", name_fr = "/expérience", short_en = "/xp", short_fr = "/xp" },
-  { url = "/education", name_en = "/education", name_fr = "/formation", short_en = "/lvl", short_fr = "/lvl" },
-  { url = "/skills", name_en = "/skills", name_fr = "/compétences", short_en = "/++", short_fr = "/++" },
-  { url = "/projects", name_en = "/projects", name_fr = "/projets", short_en = "/oss", short_fr = "/oss" },
-  { url = "/articles", name_en = "/articles", name_fr = "/articles", short_en = "/txt", short_fr = "/txt" },
-  { url = "/cv", name_en = "/cv", name_fr = "/cv", short_en = "/cv", short_fr = "/cv" },
-  { url = "/contact", name_en = "/contact", name_fr = "/contact", short_en = "/@", short_fr = "/@" }
+  { url = "/freelance", name_en = "freelance", name_fr = "freelance" },
+  { url = "/devops", name_en = "devops", name_fr = "devops" },
+  { url = "/apps", name_en = "apps", name_fr = "apps" },
+  { url = "/projects", name_en = "projects", name_fr = "projets" },
+  { url = "/experience", name_en = "experience", name_fr = "expérience" },
+  { url = "/cv", name_en = "cv", name_fr = "cv" },
+  { url = "/contact", name_en = "contact", name_fr = "contact" }
+]
+footer_nav = [
+  { url = "/skills", name_en = "skills", name_fr = "compétences" },
+  { url = "/education", name_en = "education", name_fr = "formation" },
+  { url = "/articles", name_en = "articles", name_fr = "articles" }
 ]
 
 ## The /projects views. One nav entry (/projects) leads to all of them; this list

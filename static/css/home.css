@@ -1,0 +1,145 @@
+/* The home page only (templates/index.html). */
+
+.home > h1 {
+  font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.5rem);
+  margin: 2.5rem 0 0;
+}
+
+.home .lede {
+  font-size: clamp(1.125rem, 1.05rem + 0.4vw, 1.3rem);
+}
+
+.home > section {
+  margin-top: 5rem;
+}
+
+.home > section > h2 {
+  margin-top: 0;
+}
+
+/* Who, as a log: the year, the name, what it was. */
+.log {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.log li {
+  display: grid;
+  grid-template-columns: 7rem 13rem minmax(0, 1fr);
+  gap: 0 1.5rem;
+  margin: 0;
+  padding: 0.75rem 0;
+  border-top: 1px dashed color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.log li::marker {
+  content: none;
+}
+
+.log .when {
+  color: var(--text-light);
+  white-space: nowrap;
+}
+
+/* The apps, shown rather than described: one large, then pairs. */
+.shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem 2rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.shots > li {
+  margin: 0;
+}
+
+.shots > li::marker {
+  content: none;
+}
+
+.shots a {
+  display: block;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.shots a:hover {
+  background: none;
+}
+
+.shots img {
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  border: 2px dashed var(--accent);
+  border-radius: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.shots a:hover img,
+.shots a:focus-visible img {
+  border-style: solid;
+  border-color: var(--link);
+}
+
+.shots h3 {
+  margin: 0.75rem 0 0.25rem;
+  color: var(--link);
+}
+
+.shots a:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.shots h3::before {
+  content: "» ";
+}
+
+.shots p {
+  margin: 0;
+}
+
+.shots > .shot-lead {
+  grid-column: 1 / -1;
+}
+
+.shot-lead a {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 0 2rem;
+  align-items: center;
+}
+
+@media (max-width: 45rem) {
+  .home > section {
+    margin-top: 3.5rem;
+  }
+
+  .log li {
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+  }
+
+  .log li > :last-child {
+    grid-column: 1 / -1;
+  }
+
+  .shots,
+  .shot-lead a {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* The game. */
+#dino-canvas {
+  margin: 1.25rem 0 0;
+  border: 2px dashed var(--accent);
+  border-radius: 10px;
+}
+
+.dino-instructions {
+  color: var(--text-light);
+  font-size: 0.9rem;
+}

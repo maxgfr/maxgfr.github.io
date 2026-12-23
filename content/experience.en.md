@@ -3,6 +3,7 @@ title = "Professional experience"
 description = "The experience of Maxime Golfier: IT architect at IBM, twice a CTO and co-founder, then freelance, including for the French public sector: product, code, DevOps, AI."
 
 [extra]
+log = true
 seo_title = "Experience: beta.gouv.fr, IBM, two startups | Maxime Golfier"
 +++
 
@@ -23,7 +24,7 @@ Code du travail numérique (code.travail.gouv.fr): full migration to the DSFR, R
 - Integration and experimentation of LLMs (Large Language Models) for assistance in searching and retrieving legal information, relying exclusively on official sources: Légifrance and Code du travail numérique
 - Close collaboration with legal experts to ensure the reliability, traceability, and legal compliance of generated responses
 
-**Skills:** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress) , CI/CD, accessibility (RGAA), DSFR, PostgreSQL, Hasura
+**Skills:** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress), CI/CD, accessibility (RGAA), DSFR, PostgreSQL, Hasura
 
 ---
 
@@ -64,7 +65,7 @@ Cloud, AI and blockchain pre-sales: containerised client prototypes on Kubernete
 
 Post-baccalaureate guidance app: matching high-school students with business and engineering school students.
 
-**Skills:** PHP, Laravel, AWS, CI /CD, MySQL
+**Skills:** PHP, Laravel, AWS, CI/CD, MySQL
 
 ---
 

@@ -28,7 +28,7 @@ React and Next.js for the interface, Node.js and NestJS for the server, PostgreS
 
 ### Get to production, and stay there (DevOps)
 
-Docker, Kubernetes, AWS, GitHub Actions: releases that are automatic, tested and repeatable. I deployed prototypes on IBM Cloud's Kubernetes and designed the infrastructure of Sinaps. My open-source projects are checked and published the same way.
+Docker, Kubernetes, AWS, GitHub Actions: releases that are automatic, tested and repeatable. I deployed prototypes on IBM Cloud's Kubernetes and designed the infrastructure of Sinaps. My open-source projects are checked and published the same way: [see my DevOps pipeline](/en/devops/).
 
 ### Put AI to work, without trusting it blindly
 

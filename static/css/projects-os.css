@@ -3,7 +3,7 @@
 
    Loaded only by templates/projects-os.html, on top of projects.css. The chrome
    is the site's own language pushed further — dashed accent borders, mono type,
-   hard offset shadows — and every surface colour is a suCSS variable, so light
+   hard offset shadows — and every surface colour is a site.css variable, so light
    and dark come for free. The only literals are the eighteen type hues the
    sprites are tinted with, copied from projects-dex.css so the same repo wears
    the same colour on both views.
@@ -15,8 +15,8 @@
     --os-radius: 6px;
 }
 
-/* --- suCSS resets ---------------------------------------------------------
-   suCSS marks every `ul li` with '» ', caps iframes at 90% and paints every
+/* --- site.css resets ---------------------------------------------------------
+   site.css marks every `ul li` with '» ', caps iframes at 90% and paints every
    enabled button accent-light on hover (button:enabled:hover, which outranks a
    single class). Hover rules below are prefixed with .os-root to win back. */
 
@@ -125,7 +125,7 @@
 
 /* --- the screen ------------------------------------------------------------ */
 
-/* Same width as the rest of the site (suCSS's content column); the full-screen
+/* Same width as the rest of the site (site.css's content column); the full-screen
    button is there for anyone who wants more room. */
 .os-screen {
     position: relative;
@@ -304,7 +304,7 @@
     min-width: 1.2rem;
     padding: 0 0.3rem;
     border-radius: 999px;
-    background-color: var(--accent);
+    background-color: var(--accent-strong);
     color: var(--accent-text);
     font-size: 0.65rem;
     font-weight: 700;
@@ -490,7 +490,7 @@
 .os-tool:focus-visible {
     border-color: var(--accent);
     background: none;
-    color: var(--accent);
+    color: var(--accent-strong);
 }
 
 .os-winbody {
@@ -617,14 +617,14 @@
     padding: 0.4rem 0.9rem;
     border: 1px solid var(--accent);
     border-radius: 4px;
-    background-color: var(--accent);
+    background-color: var(--accent-strong);
     color: var(--accent-text) !important;
     font-weight: 700;
 }
 
 .os-root .os-locked-open:hover {
     background-color: var(--bg);
-    color: var(--accent) !important;
+    color: var(--accent-strong) !important;
 }
 
 /* README window */
@@ -716,7 +716,7 @@
     padding: 0 0.6rem;
     border: 1px solid var(--accent);
     border-radius: 4px;
-    background-color: var(--accent);
+    background-color: var(--accent-strong);
     color: var(--accent-text);
     font: inherit;
     font-weight: 700;
@@ -726,7 +726,7 @@
 .os-root .os-start:hover,
 .os-start[aria-expanded="true"] {
     background-color: var(--bg);
-    color: var(--accent);
+    color: var(--accent-strong);
 }
 
 .os-start .os-kbd {
@@ -816,7 +816,7 @@
 .os-root .os-tray-btn:hover {
     border-color: var(--accent);
     background: none;
-    color: var(--accent);
+    color: var(--accent-strong);
 }
 
 .os-clock {
@@ -924,7 +924,7 @@
 .os-result-kind[data-kind="window"] {
     border-style: solid;
     border-color: var(--accent);
-    color: var(--accent);
+    color: var(--accent-strong);
 }
 
 .os-empty {
@@ -1025,7 +1025,7 @@
     padding: 0 0.4rem;
     border: 0;
     background: none;
-    color: var(--accent);
+    color: var(--accent-strong);
     font: inherit;
     font-weight: 700;
     cursor: pointer;

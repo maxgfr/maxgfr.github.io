@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{# The pages that are only text. [extra] log = true sets the page as a git log, a commit
+   per ## title (static/css/site.css, .post-log). #}
+
+{% block content %}
+<article class="post{% if page.extra.log is defined %} post-log{% endif %}">
+    <h1>{{ page.title }}</h1>
+    <div class="post-content">
+        {% set en = page.lang == "en" %}{% set prose = page.content %}{% include "partials/prose.html" %}
+    </div>
+</article>
+{% endblock content %}

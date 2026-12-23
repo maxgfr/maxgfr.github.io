@@ -1,6 +1,6 @@
 # maxgfr.github.io
 
-Maxime's personal site and CV, built with Zola (Anemone theme) by `.github/actions/build`, which also
+Maxime's personal site and CV, built with Zola (own templates and CSS, no theme) by `.github/actions/build`, which also
 renders the CV PDFs with `.github/scripts/render-cv-pdf.mjs`. See `README.md` for the layout and local
 commands.
 

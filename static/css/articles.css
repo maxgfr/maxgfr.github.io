@@ -2,7 +2,7 @@
    (templates/article.html, the components in templates/components/). Loaded by those two
    templates only, so nothing here reaches the rest of the site.
 
-   Colours are the theme's variables (suCSS: --bg, --bg-light, --text,
+   Colours are the theme's variables (site.css: --bg, --bg-light, --text,
    --text-light, --accent, --border, --link), so light, dark and the manual toggle
    come for free. Small text uses --text-light, never --accent, which is under
    4.5:1 on the light background. */
@@ -141,7 +141,7 @@
 /* ---- Tables -------------------------------------------------------------- */
 
 /* templates/article.html wraps every table in .table-scroll. The box scrolls;
-   the table goes back to a real table (suCSS makes every table a scrolling
+   the table goes back to a real table (site.css makes every table a scrolling
    block, which some screen readers stop announcing as a table) and back to
    wrapping its cells' text where they need it. */
 .table-scroll {
@@ -194,7 +194,7 @@
 
 /* ---- Callouts (component `note`) ----------------------------------------- */
 
-/* suCSS floats every <aside> into a 35% side column; a callout spans the text. */
+/* site.css floats every <aside> into a 35% side column; a callout spans the text. */
 .article-body aside.note {
   float: none;
   width: auto;

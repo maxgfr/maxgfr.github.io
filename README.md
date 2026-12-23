@@ -14,17 +14,16 @@ A minimalist personal website built with [Zola](https://www.getzola.org).
 
 ```
 .
-├── config.toml          # Zola configuration
-├── content/             # Site content (Markdown files)
-│   ├── _index.md       # Home page
-│   ├── experience.md   # Professional experience
-│   ├── education.md    # Academic background
-│   └── contact.md      # Contact information
-├── static/             # Static assets (CSS, JS, images)
-├── templates/          # Custom templates (if needed)
-├── themes/             # Installed themes
-│   └── anemone/       # Anemone theme
-└── public/             # Generated site (built output)
+├── config.toml          # Addresses, languages, navigation, CV header
+├── content/             # The words: x.md in French, x.en.md in English
+│   ├── _index.md        # Home page: introduction, hats, references, apps
+│   ├── devops.md        # /devops: the pipeline and a real run of it
+│   └── …
+├── data/projects.json   # Generated: every project, its address and description
+├── templates/           # base.html and one template per kind of page
+├── static/css/site.css  # Tokens, elements, header and footer, shared pieces
+├── static/css/*.css     # What a single page needs on top (home, devops, cv…)
+└── public/              # Generated site (built output)
 ```
 
 ## Development
@@ -122,22 +121,23 @@ and `/en/atom.xml` (only dated pages are entries, and only articles carry a date
 
 ### Navigation
 
-Edit the `header_nav` section in `config.toml`:
+`header_nav` and `footer_nav` in `config.toml`. The home page is the site's name, in the header.
 
-```toml
-[extra]
-header_nav = [
-  { url = "/", name_en = "/home/", name_fr = "/accueil/" },
-  { url = "/experience", name_en = "/experience/", name_fr = "/experience/" },
-  { url = "/education", name_en = "/education/", name_fr = "/education/" },
-  { url = "/contact", name_en = "/contact/", name_fr = "/contact/" },
-  # Add more links...
-]
-```
+### Look
 
-### Theme Colors
+There is no theme: `templates/` and `static/css/` hold everything. The colours are the variables
+at the top of `static/css/site.css`, once for light and once for dark. `--accent` draws marks and
+lines; text goes in `--accent-strong`, readable on the background (4.5:1). Prose stays within
+`--measure`, everything within `--column`.
 
-The Anemone theme uses CSS variables for theming. You can customize colors by creating `static/css/custom.css`.
+`.graph` is the git graph of the home and DevOps pages, `[extra] log = true` sets a page of `##`
+entries as a log (experience, education).
+
+### Home page
+
+Hats, references and apps are lists in the front matter of `content/_index.md` and its twin. An app
+needs a picture, `static/apps/<repository>.webp`, 1120 × 700; its address comes from
+`data/projects.json`.
 
 ### Site Information
 
@@ -150,7 +150,6 @@ description = "Your site description"
 
 [extra]
 author = "Your Name"
-favicon = "favicon.ico"
 ```
 
 ## Deployment
@@ -166,12 +165,12 @@ The site is ready for GitHub Pages. The `public/` directory contains the built s
 ## Credits
 
 - Built with [Zola](https://www.getzola.org)
-- Theme: [Anemone](https://github.com/Speyll/anemone) by Speyll
-- CSS Framework: [suCSS](https://speyll.github.io/suCSS/)
+- The look started from the [Anemone](https://github.com/Speyll/anemone) theme by Speyll, from which `icons.svg`
+  and `click.ogg` still come
 
 ## License
 
-This project is open source and available under the [GPLv3 License](themes/anemone/LICENSE).
+This project is open source and available under the [GPLv3 License](LICENSE).
 
 ## Agent skill
 

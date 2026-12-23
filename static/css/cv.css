@@ -36,7 +36,7 @@
   display: none;
 }
 
-/* suCSS gives every `ul li` a '» ' marker; the contact line is a list only for
+/* site.css gives every `ul li` a '» ' marker; the contact line is a list only for
    semantics, so silence it in both media. */
 .cv-contact li {
   margin: 0;
@@ -82,7 +82,7 @@
    `[data-cv-font]` the attribute above are unrelated: the first is this
    fieldset, the second is what ?font= sets on <html>.
 
-   suCSS gives fieldset a dashed accent border, which shouts next to the two
+   site.css gives fieldset a dashed accent border, which shouts next to the two
    buttons. These are quiet preference controls, so each reads as a caption with
    its choices beside it. */
 .cv-choice {
@@ -117,12 +117,12 @@
   cursor: pointer;
 }
 
-/* suCSS resets appearance on inputs, which leaves native choices invisible. */
+/* site.css resets appearance on inputs, which leaves native choices invisible. */
 .cv-choice input[type="radio"],
 .cv-choice input[type="checkbox"] {
   appearance: revert;
   -webkit-appearance: revert;
-  accent-color: var(--accent);
+  accent-color: var(--accent-strong);
   width: auto;
   height: auto;
   margin: 0;
@@ -134,7 +134,7 @@
   padding: 0.6rem 1.2rem;
   border: 2px solid var(--accent);
   border-radius: var(--standard-border-radius, 5px);
-  background-color: var(--accent);
+  background-color: var(--accent-strong);
   color: var(--accent-text);
   font-weight: 600;
   text-decoration: none;
@@ -153,7 +153,7 @@
 /* The full CV is the secondary choice: most people want the one-pager. */
 .cv-download-alt {
   background-color: transparent;
-  color: var(--accent);
+  color: var(--accent-strong);
 }
 
 .cv-download:hover,
@@ -225,6 +225,7 @@
     --text: #111;
     --text-light: #444;
     --accent: #222;
+    --accent-strong: #222;
     --accent-light: #444;
     --border: #bbb;
     --link: #14508a;
@@ -236,6 +237,7 @@
     background: #fff !important;
     color: #111 !important;
     font-size: 10.5pt;
+    line-height: 1.5;
     max-width: none;
     margin: 0;
     padding: 0;
@@ -244,7 +246,7 @@
   }
 
   /* Site chrome has no place in a CV. */
-  #nav-bar,
+  .site-header,
   footer,
   .theme-toggle,
   .cv-actions,
@@ -254,7 +256,7 @@
     display: none !important;
   }
 
-  /* Note: do NOT set `body { display: block }` to undo suCSS's 3-column grid.
+  /* Note: do NOT set `body { display: block }` to undo site.css's 3-column grid.
      It widens the text column but measurably ADDS pages (EN one-pager went
      1 -> 2), so the grid stays. */
   main {
@@ -270,7 +272,7 @@
     margin-bottom: 0;
   }
 
-  /* suCSS prefixes every heading with '# ' (h1::before { content: '# ' }).
+  /* site.css prefixes every heading with '# ' (h1::before { content: '# ' }).
      That is the site's terminal look on screen, but on a CV handed to a
      recruiter it reads as a rendering fault. Screen keeps it; paper does not. */
   h1::before,
@@ -334,7 +336,7 @@
     margin-bottom: 0.1rem;
   }
 
-  /* suCSS ends with `h1,…,h6 { margin: .5em 0 }`, and only the bottom half of
+  /* site.css ends with `h1,…,h6 { margin: .5em 0 }`, and only the bottom half of
      that was ever overridden above. The top half is em-based, so it resolved to
      a different number of pixels per level (8.7 / 7.7 / 7.0) and to a different
      number again in each typeface, while every other gap in this file is rem and

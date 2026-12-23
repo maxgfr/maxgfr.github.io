@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{# The home page. Its words are in content/_index.md and _index.en.md: the introduction
+   in the body, the hats, the references and the apps under [extra]. The address of an app
+   comes from data/projects.json, its picture from static/apps/<name>.webp. #}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{{ get_url(path='css/home.css') }}?v={{ get_hash(path='static/css/home.css', sha_type=256) | truncate(length=8, end='') }}">
+<script src="{{ get_url(path='js/dino.js') }}" defer></script>
+<script src="{{ get_url(path='js/published.js') }}" defer></script>
+{% endblock extra_head %}
+
+{% block content %}
+{% set en = section.lang == "en" %}
+{% set prefix = "" %}
+{% if en %}{% set prefix = "/en" %}{% endif %}
+{% set t = section.extra %}
+{% set data = load_data(path="data/projects.json") %}
+<div class="home">
+    <h1>{{ section.title }}</h1>
+    <div class="lede">{% set prose = section.content %}{% include "partials/prose.html" %}</div>
+    <p class="cta">
+        <a class="button" href="{{ prefix }}/contact/">{{ t.cta }}</a>
+        <a href="{{ prefix }}/cv/">{{ t.cta_cv }}</a>
+    </p>
+
+    <section>
+        <h2>{{ t.hats_title }}</h2>
+        <ol class="graph graph-live">
+            {% for hat in t.hats %}
+            <li{% if hat.branch is defined %} class="graph-branch"{% endif %} style="--i: {{ loop.index0 }}">
+                <span class="graph-node" aria-hidden="true"></span>
+                <h3>{{ hat.name }}</h3>
+                <div>
+                    <p>{{ hat.text }}</p>
+                    <p class="proof">{{ hat.proof | markdown(inline=true) | safe }}</p>
+                </div>
+            </li>
+            {% endfor %}
+            {% include "partials/published.html" %}
+        </ol>
+    </section>
+
+    <section>
+        <h2>{{ t.log_title }}</h2>
+        <ol class="log">
+            {% for line in t.log %}
+            <li><span class="when">{{ line.when }}</span> <strong>{{ line.who }}</strong> <span>{{ line.what }}</span></li>
+            {% endfor %}
+        </ol>
+        <p><a href="{{ prefix }}/experience/">{{ t.log_more }}</a></p>
+    </section>
+
+    <section>
+        <h2>{{ t.apps_title }}</h2>
+        <ul class="shots">
+            {% for app in t.apps %}
+            {% for repo in data.repos %}
+            {% if repo.name == app.name %}
+            <li{% if app.lead is defined %} class="shot-lead"{% endif %}>
+                <a href="{{ repo.home }}">
+                    <img src="{{ get_url(path='apps/' ~ app.name ~ '.webp') }}" width="1120" height="700" alt="{{ app.alt }}" loading="lazy" decoding="async">
+                    <div>
+                        <h3>{{ app.name }}</h3>
+                        <p>{{ app.text }}</p>
+                    </div>
+                </a>
+            </li>
+            {% endif %}
+            {% endfor %}
+            {% endfor %}
+        </ul>
+        <p><a href="{{ prefix }}/apps/">{{ t.apps_more }}</a> · <a href="{{ prefix }}/projects/">{{ data.totals.repos }} {{ t.repos_more }}</a></p>
+    </section>
+
+    <section>
+        <h2>{{ t.game_title }}</h2>
+        <p>{{ t.game_text }}</p>
+        <canvas id="dino-canvas" width="850" height="300" role="img" aria-label="{{ t.game_label }}"></canvas>
+        <p class="dino-instructions">{{ t.game_keys }}</p>
+    </section>
+</div>
+{% endblock content %}

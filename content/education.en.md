@@ -3,6 +3,7 @@ title = "Education"
 description = "Engineering degree from Isep in Paris, with highest honours, in information systems architecture, after UQAC in Canada and a two-year computer science degree."
 
 [extra]
+log = true
 seo_title = "Engineering degree at Isep, UQAC | Maxime Golfier"
 +++
 

@@ -3,6 +3,7 @@ title = "Expérience professionnelle"
 description = "Le parcours de Maxime Golfier : architecte IT chez IBM, deux fois CTO et cofondateur, puis freelance, notamment pour le secteur public : produit, code, DevOps, IA."
 
 [extra]
+log = true
 seo_title = "Expérience : beta.gouv.fr, IBM, deux startups | Maxime Golfier"
 +++
 
@@ -23,7 +24,7 @@ Code du travail numérique (code.travail.gouv.fr) : migration complète vers le 
 - Intégration et expérimentation de LLMs (Large Language Models) pour l'assistance à la recherche et à la restitution d'informations juridiques, en s'appuyant exclusivement sur des sources officielles : Légifrance et Code du travail numérique
 - Travail étroit avec des experts juridiques afin de garantir la fiabilité, la traçabilité et la conformité légale des réponses générées
 
-**Compétences :** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress) , CI/CD, accessibilité (RGAA), DSFR, PostgreSQL, Hasura
+**Compétences :** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress), CI/CD, accessibilité (RGAA), DSFR, PostgreSQL, Hasura
 
 ---
 
@@ -64,7 +65,7 @@ Avant-vente cloud, IA et blockchain : prototypes clients conteneurisés sur Kube
 
 Application d'orientation post-bac : matching entre lycéens et étudiants de grandes écoles de commerce et d'ingénieurs.
 
-**Compétences :** PHP, Laravel, AWS, CI /CD, MySQL
+**Compétences :** PHP, Laravel, AWS, CI/CD, MySQL
 
 ---
 

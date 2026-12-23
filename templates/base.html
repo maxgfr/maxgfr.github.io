@@ -1,40 +1,30 @@
 <!DOCTYPE html>
-{# `section` as well as `page`: the two home pages ARE sections, so without this
-   branch /en/ declared itself French — a screen reader read the English home in a
-   French voice, and js/external-links.js picked its wording off the same attribute.
-   Same three-way fallback as `current_lang` in the body below. #}
-<html lang="{% if page %}{{ page.lang }}{% elif section %}{{ section.lang }}{% else %}{{ config.default_language }}{% endif %}">
+{# `section` as well as `page`: the two home pages are sections. #}
+{% set current_lang = config.default_language %}
+{% if page %}{% set current_lang = page.lang %}{% elif section %}{% set current_lang = section.lang %}{% endif %}
+<html lang="{{ current_lang }}">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         {% include "partials/seo.html" %}
-        {# The feed of the page's language: Zola writes atom.xml (feed_filenames'
-           default), /atom.xml for French and /en/atom.xml for English; the old
-           link pointed at an rss.xml that no build ever produced. #}
+        {# The feed of the page's language: /atom.xml for French, /en/atom.xml for English. #}
         {% block rss %}
         <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{% if lang == config.default_language %}{{ get_url(path='atom.xml', trailing_slash=false) }}{% else %}{{ get_url(path='atom.xml', lang=lang, trailing_slash=false) }}{% endif %}">
         {% endblock %}
 
-        <link rel="preload" href="{{ get_url(path='css/style.css') }}" as="style">
-        <link rel="stylesheet" href="{{ get_url(path='css/reset-min.css') }}">
-        <link rel="stylesheet" href="{{ get_url(path='css/suCSS-min.css') }}">
-        <link rel="stylesheet" href="{{ get_url(path='css/style.css') }}">
-        <link rel="stylesheet" href="{{ get_url(path='css/custom.css') }}">
-
-        <!-- Add favicon with appropriate sizes -->
+        <link rel="stylesheet" href="{{ get_url(path='css/site.css') }}?v={{ get_hash(path='static/css/site.css', sha_type=256) | truncate(length=8, end='') }}">
         <link rel="icon" href="{{ get_url(path='favicon.ico') }}">
         <link rel="icon" type="image/svg+xml" href="{{ get_url(path='favicon.svg') }}">
 
-        <!-- Prevent theme flash on page load. Anything other than an explicit
-             'light'/'dark' preference — including no preference at all — means
-             auto, so the OS decides. data-theme always holds a resolved theme.
+        {# Applies the stored theme before the first paint. Anything other than an explicit
+           'light' or 'dark' means auto, so the system decides; data-theme always holds a
+           resolved theme.
 
-             The site's own keys carry a `maxgfr:` prefix. Visits from before the
-             prefix stored them bare; copy those over once (it runs first on every
-             page). The generic old names may belong to something else, so they are
-             only read, never removed; the maxos-* ones are this site's own and go
-             once copied. Storage may be full or blocked: nothing here is allowed
-             to throw. -->
+           The site's own keys carry a `maxgfr:` prefix. Visits from before the prefix
+           stored them bare; copy those over once (it runs first on every page). The generic
+           old names may belong to something else, so they are only read, never removed; the
+           maxos-* ones are this site's own and go once copied. Storage may be full or
+           blocked: nothing here is allowed to throw. #}
         <script>
         (function() {
             let saved = null;
@@ -66,106 +56,86 @@
         {% block extra_head %}{% endblock %}
     </head>
     <body>
+        {# Blocks and includes see the variables of this file, not the ones set above <html>. #}
         {% set current_lang = config.default_language %}
+        {% set here = "" %}
+        {% set translations = [] %}
         {% if page %}
-        {% set current_lang = page.lang %}
+        {% set current_lang = page.lang %}{% set here = page.path %}{% set translations = page.translations %}
         {% elif section %}
-        {% set current_lang = section.lang %}
+        {% set current_lang = section.lang %}{% set here = section.path %}{% set translations = section.translations %}
         {% endif %}
-        
-        <nav id="nav-bar">
-            {% set lang_prefix = '' %}
-            {% if current_lang == 'en' %}
-            {% set lang_prefix = '/en' %}
-            {% endif %}
-            
-            {# The articles entry shows only once the section holds a published article. #}
-            {% set articles_index = 'articles/_index.md' %}
-            {% if current_lang == 'en' %}
-            {% set articles_index = 'articles/_index.en.md' %}
-            {% endif %}
-            {% set articles_section = get_section(path=articles_index) %}
+        {% set en = current_lang == 'en' %}
+        {% set lang_prefix = '' %}
+        {% if en %}{% set lang_prefix = '/en' %}{% endif %}
 
-            {% for nav_item in config.extra.header_nav %}
-            {% if nav_item.url != '/articles' or articles_section.pages | length > 0 %}
-            <a href="{{ lang_prefix }}{{ nav_item.url }}{% if nav_item.url != '/' %}/{% endif %}" class="nav-link {% if current_url is defined and lang_prefix ~ nav_item.url == current_url %}active{% endif %}">
-                {% set language_key = 'name_' ~ current_lang %}
-                {% set short_key = 'short_' ~ current_lang %}
-                {% set full_name = nav_item[language_key] %}
-                {% set short_name = nav_item[short_key] %}
-                <span class="nav-full">{{ full_name }}</span>
-                <span class="nav-short">{{ short_name }}</span>
-            </a>
-            {% endif %}
-            {% endfor %}
+        <a class="skip-link" href="#main">{% if en %}Skip to content{% else %}Aller au contenu{% endif %}</a>
 
-            {% if current_lang == 'en' %}
-            {% set label_auto = 'Theme: auto (system)' %}
-            {% set label_light = 'Theme: light' %}
-            {% set label_dark = 'Theme: dark' %}
-            {% else %}
-            {% set label_auto = 'Thème : auto (système)' %}
-            {% set label_light = 'Thème : clair' %}
-            {% set label_dark = 'Thème : sombre' %}
-            {% endif %}
+        <header class="site-header">
+            <a class="site-brand" href="{{ lang_prefix }}/"{% if here == lang_prefix ~ '/' %} aria-current="page"{% endif %}>{{ config.title | lower | replace(from=" ", to="-") }}</a>
 
-            {% if current_lang == 'en' %}
-            {% set notice_theme = "This browser isn’t saving preferences: the theme will reset when you reload." %}
-            {% set notice_lang = "This browser isn’t saving preferences: the language will reset on your next visit." %}
-            {% else %}
-            {% set notice_theme = "Ce navigateur n’enregistre pas vos préférences : le thème reviendra au rechargement." %}
-            {% set notice_lang = "Ce navigateur n’enregistre pas vos préférences : la langue reviendra à votre prochaine visite." %}
-            {% endif %}
+            <nav class="site-nav" aria-label="{% if en %}Main{% else %}Principale{% endif %}">
+                {% for item in config.extra.header_nav %}
+                {% set url = lang_prefix ~ item.url %}
+                {% set name = item["name_" ~ current_lang] %}
+                {# /projects also stands for its other views, /projects-list and so on #}
+                <a href="{{ url }}/"{% if here is starting_with(pat=url) %} aria-current="page"{% endif %}>/{{ name }}</a>
+                {% endfor %}
+            </nav>
 
-            <div class="theme-toggle" id="theme-toggle" role="button" tabindex="0"
-                aria-label="{{ label_auto }}" title="{{ label_auto }}"
-                data-icon-base="{{ get_url(path='icons.svg') }}"
-                data-icon-auto="#autoMode"
-                data-icon-dark="#darkMode"
-                data-icon-light="#lightMode"
-                data-label-auto="{{ label_auto }}"
-                data-label-dark="{{ label_dark }}"
-                data-label-light="{{ label_light }}"
-                data-sound-src="{{ get_url(path='click.ogg') }}">
-                <svg class="icon">
-                    <use id="theme-icon"></use>
-                </svg>
+            <div class="site-tools">
+                {% if en %}{% set other_lang = 'fr' %}{% set other_name = 'Français' %}{% else %}{% set other_lang = 'en' %}{% set other_name = 'English' %}{% endif %}
+                {% set other_url = '/' %}
+                {% if other_lang == 'en' %}{% set other_url = '/en/' %}{% endif %}
+                {% for t in translations %}{% if t.lang == other_lang %}{% set_global other_url = t.permalink %}{% endif %}{% endfor %}
+                <a id="lang-link" href="{{ other_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}" aria-label="{{ other_name }}" title="{{ other_name }}" data-lang="{{ other_lang }}">{{ other_lang }}</a>
+
+                {% if en %}
+                {% set label_auto = 'Theme: auto (system)' %}{% set label_light = 'Theme: light' %}{% set label_dark = 'Theme: dark' %}
+                {% else %}
+                {% set label_auto = 'Thème : auto (système)' %}{% set label_light = 'Thème : clair' %}{% set label_dark = 'Thème : sombre' %}
+                {% endif %}
+                <button type="button" class="theme-toggle" id="theme-toggle"
+                    aria-label="{{ label_auto }}" title="{{ label_auto }}"
+                    data-icon-base="{{ get_url(path='icons.svg') }}"
+                    data-icon-auto="#autoMode"
+                    data-icon-dark="#darkMode"
+                    data-icon-light="#lightMode"
+                    data-label-auto="{{ label_auto }}"
+                    data-label-dark="{{ label_dark }}"
+                    data-label-light="{{ label_light }}"
+                    data-sound-src="{{ get_url(path='click.ogg') }}">
+                    <svg class="icon" aria-hidden="true"><use id="theme-icon" href="{{ get_url(path='icons.svg') }}#autoMode"></use></svg>
+                </button>
             </div>
-        </nav>
+        </header>
 
-        {# The other language, offered in its own words. Hidden until
-           static/js/language.js sees a browser that prefers it: the page itself
-           never sends anyone elsewhere, so both addresses can be shared, and
-           found in a search, as they are. #}
-        {% if current_lang == 'en' %}
-        {% set other_lang = 'fr' %}
-        {% set other_label = 'Cette page existe en français' %}
-        {% else %}
-        {% set other_lang = 'en' %}
-        {% set other_label = 'This page is also in English' %}
-        {% endif %}
-        <p id="lang-offer" class="lang-offer" lang="{{ other_lang }}" hidden><a href="#" hreflang="{{ other_lang }}">{{ other_label }}</a></p>
+        {# The other language, offered in its own words. Hidden until static/js/language.js
+           sees a browser that prefers it: the page itself never sends anyone elsewhere, so
+           both addresses can be shared, and found in a search, as they are. #}
+        <p id="lang-offer" class="lang-offer" lang="{{ other_lang }}" hidden><a href="{{ other_url }}" hreflang="{{ other_lang }}">{% if en %}Cette page existe en français{% else %}This page is also in English{% endif %}</a></p>
 
-        <main>
+        <main id="main">
             {% block content %}{% endblock %}
         </main>
 
-        {# Shown by window.siteNotice (static/js/script.js) when a theme or language
-           choice cannot be stored. Always in the DOM, so screen readers announce it. #}
+        {# Shown by window.siteNotice (static/js/language.js) when a theme or language choice
+           cannot be stored. Always in the DOM, so screen readers announce it. #}
         <p id="site-notice" class="site-notice" role="status"
-            data-theme-msg="{{ notice_theme }}" data-lang-msg="{{ notice_lang }}"></p>
+            {% if en %}
+            data-theme-msg="This browser isn’t saving preferences: the theme will reset when you reload."
+            data-lang-msg="This browser isn’t saving preferences: the language will reset on your next visit."
+            {% else %}
+            data-theme-msg="Ce navigateur n’enregistre pas vos préférences : le thème reviendra au rechargement."
+            data-lang-msg="Ce navigateur n’enregistre pas vos préférences : la langue reviendra à votre prochaine visite."
+            {% endif %}></p>
 
-        <footer>
-            {% include "footer.html" %}
-        </footer>
+        {% include "footer.html" %}
 
-        <!-- Move JS to end of body and add defer -->
-        <script src="{{ get_url(path='js/language.js') }}" defer></script>
-        <script src="{{ get_url(path='js/script.js') }}" defer></script>
-        <script src="{{ get_url(path='js/dino.js') }}" defer></script>
-        {# Last of the site-wide scripts, and after the per-page ones in extra_head:
-           deferred scripts run in document order, so anything a view builds at load
-           is already in the DOM when this makes its first pass. #}
+        <script src="{{ get_url(path='js/language.js') }}?v={{ get_hash(path='static/js/language.js', sha_type=256) | truncate(length=8, end='') }}" defer></script>
+        <script src="{{ get_url(path='js/script.js') }}?v={{ get_hash(path='static/js/script.js', sha_type=256) | truncate(length=8, end='') }}" defer></script>
+        {# After the per-page scripts of extra_head: deferred scripts run in document order,
+           so anything a view builds at load is already in the DOM. #}
         <script src="{{ get_url(path='js/external-links.js') }}" defer></script>
     </body>
 </html>

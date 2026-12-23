@@ -1,0 +1,55 @@
+/* The DevOps page only (templates/devops.html): a real run, job by job. */
+
+.run {
+  margin: 1.5rem 0 0;
+}
+
+.run-jobs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.run-jobs li {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: 0 1rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.2rem 0;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.run-jobs li::marker {
+  content: none;
+}
+
+/* The bar is as long as the job, next to its time in full. */
+.run-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  white-space: nowrap;
+}
+
+.run-bar::before {
+  content: "";
+  flex: none;
+  width: calc((100% - 5rem) * var(--share));
+  height: 0.75rem;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+.run figcaption {
+  max-width: var(--measure);
+  margin-top: 1rem;
+}
+
+@media (max-width: 45rem) {
+  .run-jobs li {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0.35rem 0;
+  }
+}
