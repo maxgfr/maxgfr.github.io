@@ -1,6 +1,9 @@
 +++
 title = "Education"
-description = "The education of Maxime Golfier, software engineer: degrees, schools and years."
+description = "Engineering degree from Isep in Paris, with highest honours, in information systems architecture, after UQAC in Canada and a two-year computer science degree."
+
+[extra]
+seo_title = "Engineering degree at Isep, UQAC | Maxime Golfier"
 +++
 
 ---

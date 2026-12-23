@@ -1,6 +1,9 @@
 +++
 title = "Professional experience"
 description = "The experience of Maxime Golfier: developer and architect at IBM, startup CTO, then freelance full-stack engineer, including for the French public sector."
+
+[extra]
+seo_title = "Experience: beta.gouv.fr, IBM, two startups | Maxime Golfier"
 +++
 
 ---

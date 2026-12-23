@@ -1,6 +1,9 @@
 +++
 title = "Contactez-moi"
 description = "Écrire à Maxime Golfier, développeur full-stack freelance : mission, question sur un projet open source ou simple bonjour."
+
+[extra]
+seo_title = "Contacter Maxime Golfier, développeur freelance"
 +++
 
 Vous avez une idée ? Un défi technique ? Une opportunité passionnante ? Je suis toujours ouvert à discuter de nouveaux projets, d'innovations ou de collaborations.

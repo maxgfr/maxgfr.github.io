@@ -1,6 +1,9 @@
 +++
 title = "Formation"
-description = "Les études de Maxime Golfier, ingénieur logiciel : diplômes, écoles et années."
+description = "Diplôme d'ingénieur de l'Isep, mention très bien, en architecture des systèmes d'information, après l'UQAC au Canada et un DUT informatique."
+
+[extra]
+seo_title = "Formation d'ingénieur à l'Isep, UQAC | Maxime Golfier"
 +++
 
 ---

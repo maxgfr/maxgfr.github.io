@@ -1,6 +1,9 @@
 +++
 title = "Contact me"
 description = "Write to Maxime Golfier, freelance full-stack developer: contract work, a question about an open-source project, or just to say hello."
+
+[extra]
+seo_title = "Contact Maxime Golfier, freelance developer"
 +++
 
 You have an idea? A technical challenge? An exciting opportunity? I'm always open to discussing new projects, innovations, or collaborations.

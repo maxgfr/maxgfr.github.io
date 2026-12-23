@@ -1,0 +1,17 @@
+{#
+  app: a link to one of the web apps, at the address data/projects.json gives it
+  today (each app moves to its own subdomain in its own time):
+
+    {{ <app name="hush" /> }}
+
+  name  required. The repository's name; an unknown one stops the build.
+#}
+{% component app(name: string) -%}
+{%- set data = load_data(path="data/projects.json") -%}
+{%- set address = "" -%}
+{%- for repo in data.repos -%}
+{%- if repo.name == name -%}{%- set_global address = repo.home -%}{%- endif -%}
+{%- endfor -%}
+{%- if not address -%}{{ throw(message="app: no address for " ~ name) }}{%- endif -%}
+[{{ name }}]({{ address | safe }})
+{%- endcomponent app %}

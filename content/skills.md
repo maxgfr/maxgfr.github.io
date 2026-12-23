@@ -3,6 +3,7 @@ title = "Compétences"
 description = "Les compétences de Maxime Golfier : TypeScript, React, Node.js, architecture logicielle, cloud, et ses distinctions et langues."
 
 [extra]
+seo_title = "Compétences TypeScript, React, Node.js, cloud | Maxime Golfier"
 # Section heading on the CV only — see the note in templates/cv.html.
 cv_title = "Distinctions & langues"
 +++

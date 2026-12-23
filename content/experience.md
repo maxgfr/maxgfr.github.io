@@ -1,6 +1,9 @@
 +++
 title = "Expérience professionnelle"
 description = "Le parcours de Maxime Golfier : architecte développeur chez IBM, CTO de startups, puis freelance full-stack, notamment pour le secteur public."
+
+[extra]
+seo_title = "Expérience : beta.gouv.fr, IBM, deux startups | Maxime Golfier"
 +++
 
 ---

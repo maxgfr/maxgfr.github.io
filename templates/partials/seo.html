@@ -77,6 +77,15 @@
       "publisher": { "@id": "{{ config.base_url | safe }}/#me" }
     },
     {
+      "@type": "ProfilePage",
+      "@id": "{{ seo_url | safe }}#page",
+      "url": "{{ seo_url | safe }}",
+      "name": {{ seo_title | json_encode | safe }},
+      "inLanguage": "{{ doc.lang }}",
+      "isPartOf": { "@id": "{{ config.base_url | safe }}/#site" },
+      "mainEntity": { "@id": "{{ config.base_url | safe }}/#me" }
+    },
+    {
       "@type": "Person",
       "@id": "{{ config.base_url | safe }}/#me",
       "name": "{{ config.title }}",
@@ -84,9 +93,24 @@
       "url": "{{ config.base_url | safe }}/",
       "jobTitle": "{% if doc.lang == "en" %}Freelance full-stack software engineer{% else %}Ingénieur logiciel full-stack freelance{% endif %}",
       "description": {{ seo_description | json_encode | safe }},
-      "knowsAbout": ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "Docker", "Kubernetes"],
+      "knowsAbout": ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "RGAA", "DSFR", "Docker", "Kubernetes"],
+      "knowsLanguage": ["fr", "en"],
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Isep" },
       "sameAs": ["{{ config.extra.cv.github | safe }}", "{{ config.extra.cv.linkedin | safe }}", "{{ config.extra.cv.huggingface | safe }}"]
     }
+  ]
+}
+</script>
+{% elif not empty_list and doc.extra.noindex is not defined and doc.extra.canonical is not defined %}
+{% set home_url = config.base_url ~ "/" %}
+{% if doc.lang == "en" %}{% set home_url = config.base_url ~ "/en/" %}{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "{{ config.title }}", "item": "{{ home_url | safe }}" },
+    { "@type": "ListItem", "position": 2, "name": {{ doc.title | json_encode | safe }}, "item": "{{ seo_url | safe }}" }
   ]
 }
 </script>
