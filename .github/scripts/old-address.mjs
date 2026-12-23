@@ -69,7 +69,11 @@ for (const file of files(built)) {
     moved += 1;
   } else if (/\.pdf$|atom\.xml$|^favicon\./.test(file)) cpSync(join(built, file), target);
 }
-writeFileSync(join(out, 'robots.txt'), 'User-agent: *\nAllow: /\n');
+// Cursus is the one app that keeps its address here, and only a robots.txt at the root is read.
+writeFileSync(
+  join(out, 'robots.txt'),
+  'User-agent: *\nAllow: /\n\nSitemap: https://maxgfr.github.io/cursus/sitemap.xml\n',
+);
 
 if (moved < 20 || !readFileSync(join(out, 'move/apps.js'), 'utf8').includes('loyalty-card-vault')) {
   throw new Error(`Only ${moved} pages, or no /move/: refusing to publish that.`);
