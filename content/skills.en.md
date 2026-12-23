@@ -1,9 +1,9 @@
 +++
 title = "Skills"
-description = "The skills of Maxime Golfier: TypeScript, React, Node.js, software architecture, cloud, plus awards and languages."
+description = "The skills of Maxime Golfier: product, architecture, full-stack development, DevOps, cloud, AI and agents, plus awards and languages."
 
 [extra]
-seo_title = "Skills in TypeScript, React, Node.js, cloud | Maxime Golfier"
+seo_title = "Skills: product, full-stack, DevOps and AI | Maxime Golfier"
 # Section heading on the CV only — see the note in templates/cv.html.
 cv_title = "Awards & languages"
 +++
@@ -14,10 +14,11 @@ I firmly believe that skills are proven through practice rather than exhaustive 
 
 ## What I do best
 
-- **Software architecture**: Designing robust and scalable systems that meet business needs
-- **Full-stack development**: Creating complete user experiences, from backend to interface
-- **Technical leadership**: Guiding teams and defining technological directions
-- **Operational excellence**: Implementing quality processes (TDD, CI/CD, accessibility)
+- **Product**: Starting from the need, defining a first version, holding the roadmap and deciding with user feedback
+- **Architecture and engineering**: Designing robust systems and building them, from the data model to the interface
+- **DevOps**: Containerising, automating tests and releases, securing and running in production
+- **AI**: Grounding language models in sources that can be checked, choosing the right model, running and reviewing agents
+- **Technical leadership**: Guiding teams, settling technology choices and quality (TDD, accessibility)
 
 ---
 

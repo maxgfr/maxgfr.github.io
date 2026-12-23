@@ -1,6 +1,6 @@
 +++
 title = "Professional experience"
-description = "The experience of Maxime Golfier: developer and architect at IBM, startup CTO, then freelance full-stack engineer, including for the French public sector."
+description = "The experience of Maxime Golfier: IT architect at IBM, twice a CTO and co-founder, then freelance, including for the French public sector: product, code, DevOps, AI."
 
 [extra]
 seo_title = "Experience: beta.gouv.fr, IBM, two startups | Maxime Golfier"

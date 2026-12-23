@@ -1,18 +1,21 @@
 +++
 title = "👋 Salut, moi c'est Maxime Golfier"
-description = "Ingénieur logiciel full-stack freelance en TypeScript, React et Node.js, ancien d'IBM. Mon parcours, mon CV, et une soixantaine d'applications web libres et gratuites."
+description = "Profil CTO freelance, deux fois cofondateur : produit, développement, DevOps et IA. Mon parcours, mon CV, et une soixantaine d'applications web libres et gratuites."
 
 [extra]
-seo_title = "Maxime Golfier : ingénieur logiciel full-stack freelance"
+seo_title = "Maxime Golfier : profil CTO freelance, produit, DevOps et IA"
 +++
 
-Je suis [développeur full-stack freelance](/freelance/), spécialisé en TypeScript, React et Node.js. Je travaille aujourd'hui avec beta.gouv.fr sur le [Code du travail numérique](https://code.travail.gouv.fr/).
+J'ai un [profil de CTO, en freelance](/freelance/) : je passe du produit au code, du code à la production, et je mets l'IA au travail là où elle sert vraiment. J'ai été deux fois CTO et cofondateur, et je travaille aujourd'hui avec beta.gouv.fr sur le [Code du travail numérique](https://code.travail.gouv.fr/).
 
-Ingénieur logiciel spécialisé en architecture des systèmes d'information, j'ai commencé ma carrière chez IBM en tant qu'architecte développeur. Cette expérience m'a permis de construire des bases solides sur des environnements complexes, exigeants et à grande échelle.
+- **Produit** : comprendre le besoin, choisir quoi construire, tenir une feuille de route
+- **Développement** : architecture, web et mobile, en TypeScript, React et Node.js
+- **DevOps** : conteneurs, cloud, intégration continue, sécurité, mise en production
+- **IA** : brancher des modèles sur des sources fiables, et piloter des agents avec des garde-fous
 
-Animé par l'envie de créer et d'innover, j'ai ensuite pris la voie de l'entrepreneuriat en lançant mon propre réseau social dédié aux créateurs de contenu. En parallèle, j'accompagne des entreprises et des startups en tant que freelance, en contribuant à des projets à forte valeur ajoutée, de la conception à la mise en production.
+J'ai commencé chez IBM, à montrer à des clients ce que le cloud, l'IA et la blockchain pouvaient faire pour eux. J'ai ensuite cofondé Sinaps, un réseau social pour créateurs de contenus, où j'ai tenu l'architecture, l'infrastructure et la feuille de route. Depuis 2020, j'accompagne des entreprises et des startups en freelance, de l'idée à la mise en production.
 
-Passionné par l'open source, je conçois et partage des solutions ouvertes, avec une conviction forte : le logiciel progresse mieux quand il est partagé.
+Le reste du temps, je publie en open source. Chacune des applications ci-dessous est passée par toutes ces étapes, de l'idée à la mise en ligne.
 
 ---
 
@@ -20,6 +23,7 @@ Passionné par l'open source, je conçois et partage des solutions ouvertes, ave
 
 Gratuites, libres, à essayer tout de suite :
 
+- {{ <app name="cursus" /> }} : réviser ses cours avec des notes et des cartes à répétition espacée
 - {{ <app name="csv-ai-analyzer" /> }} : analyser un fichier CSV avec l'IA
 - {{ <app name="pdfvault" /> }} : modifier un PDF sans l'envoyer à personne
 - {{ <app name="hush" /> }} : messagerie et partage de fichiers chiffrés

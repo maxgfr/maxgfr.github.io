@@ -5,7 +5,13 @@ title = "Technical skills"
 noindex = true
 +++
 
+**Product & leadership:** scoping, MVP, roadmap, design thinking, Agile / Scrum
+
 **Programming languages:** TypeScript, JavaScript (ES6+), Rust, Python, Java, PHP, C, HTML5, CSS3, SQL, Bash / Shell
+
+**Cloud & DevOps:** Docker, Kubernetes, GitHub Actions, CI/CD, AWS, IBM Cloud, OVH, npm, Homebrew
+
+**Data & AI:** AI agents (Claude Code, MCP, agent skills), LLM, RAG, TensorFlow, Keras, Watson
 
 **Front-end:** React, Next.js, Angular, Redux, Zustand, DSFR (French State Design System), RGAA / WCAG
 
@@ -19,8 +25,4 @@ noindex = true
 
 **Databases:** PostgreSQL, MySQL, MongoDB, Firestore
 
-**Cloud & DevOps:** Docker, Kubernetes, GitHub Actions, CI/CD, AWS, IBM Cloud, OVH, npm, Homebrew
-
-**Data & AI:** AI agents (Claude Code, MCP, agent skills), LLM, RAG, TensorFlow, Keras, Watson
-
-**Methodologies:** Agile / Scrum, TDD, design patterns, UML, Git / GitFlow, open source (~150 public repos)
+**Methodologies:** TDD, design patterns, UML, Git / GitFlow, open source (~150 public repos)

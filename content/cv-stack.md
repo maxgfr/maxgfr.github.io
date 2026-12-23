@@ -5,7 +5,13 @@ title = "Compétences techniques"
 noindex = true
 +++
 
+**Produit & pilotage :** cadrage, MVP, feuille de route, design thinking, Agile / Scrum
+
 **Langages de programmation :** TypeScript, JavaScript (ES6+), Rust, Python, Java, PHP, C, HTML5, CSS3, SQL, Bash / Shell
+
+**Cloud & DevOps :** Docker, Kubernetes, GitHub Actions, CI/CD, AWS, IBM Cloud, OVH, npm, Homebrew
+
+**Data & IA :** agents IA (Claude Code, MCP, skills d'agent), LLM, RAG, TensorFlow, Keras, Watson
 
 **Front-end :** React, Next.js, Angular, Redux, Zustand, DSFR (Système de Design de l'État), RGAA / WCAG
 
@@ -19,8 +25,4 @@ noindex = true
 
 **Bases de données :** PostgreSQL, MySQL, MongoDB, Firestore
 
-**Cloud & DevOps :** Docker, Kubernetes, GitHub Actions, CI/CD, AWS, IBM Cloud, OVH, npm, Homebrew
-
-**Data & IA :** agents IA (Claude Code, MCP, skills d'agent), LLM, RAG, TensorFlow, Keras, Watson
-
-**Méthodologies :** Agile / Scrum, TDD, design patterns, UML, Git / GitFlow, open source (~150 dépôts)
+**Méthodologies :** TDD, design patterns, UML, Git / GitFlow, open source (~150 dépôts)

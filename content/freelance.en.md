@@ -1,12 +1,12 @@
 +++
-title = "Freelance full-stack developer"
-description = "Freelance developer in TypeScript, React, Next.js and Node.js: web apps, accessibility, testing and architecture. Based in France, remote or hybrid."
+title = "Freelance: product, engineering, DevOps and AI"
+description = "Freelance CTO profile: product scoping, architecture, full-stack React and Node.js development, DevOps and AI integration. Based in France, remote or hybrid."
 
 [extra]
-seo_title = "Freelance full-stack developer, React, Node.js | Maxime Golfier"
+seo_title = "Freelance CTO: product, full-stack, DevOps, AI | Maxime Golfier"
 +++
 
-I'm Maxime Golfier, a software engineer, freelance since 2020. I design and build web and mobile applications in TypeScript, from the data model to the interface, and take them to production. I work from France, remotely or hybrid.
+I'm Maxime Golfier, a software engineer with a CTO profile, freelance since 2020. Do you need someone who shapes the product, chooses the architecture, writes the code, takes it to production and knows where AI helps? I cover the whole chain, or only the link you are missing. I work from France, remotely or hybrid.
 
 [Tell me about your project](/en/contact/) · [See my resume](/en/cv/)
 
@@ -14,9 +14,25 @@ I'm Maxime Golfier, a software engineer, freelance since 2020. I design and buil
 
 ## What I can do for you
 
+### Shape the product
+
+Start from the need, choose what deserves to be built, ship a first version quickly and improve it with feedback. I held that role at Sinaps, roadmap included.
+
+### Set the architecture and guide the team
+
+I have been a CTO and co-founder twice. Technical choices, infrastructure, security, priorities: I also know the side of the people who decide.
+
 ### Build a web application, or take over yours
 
 React and Next.js for the interface, Node.js and NestJS for the server, PostgreSQL or MongoDB for the data. I can start from a blank page or from existing code, alone or within your team.
+
+### Get to production, and stay there (DevOps)
+
+Docker, Kubernetes, AWS, GitHub Actions: releases that are automatic, tested and repeatable. I deployed prototypes on IBM Cloud's Kubernetes and designed the infrastructure of Sinaps. My open-source projects are checked and published the same way.
+
+### Put AI to work, without trusting it blindly
+
+Search and answers that rest on official documents and can be traced back to the original text. I also organise the work of coding agents: what to hand them, how to check them, how to keep secrets safe. That gave [public tools and skills](/en/projects/), and models that run in the browser.
 
 ### Make a site accessible
 
@@ -30,20 +46,12 @@ I carried out the full migration of the Code du travail numérique to the French
 
 Severance pay, mutual termination, retirement notice: I build simulators where a wrong figure has consequences. Tests are written before the code, and the rules are checked with the experts of the field.
 
-### Connect a language model to your sources
-
-Search and answers that rest on official documents and can be traced back to the original text. I also build tools for agents, and models that run in the browser.
-
-### Set the architecture and guide the team
-
-I have been a CTO and co-founder twice. Technical choices, infrastructure, security, continuous integration, roadmap: I also know the side of the people who decide.
-
 ---
 
 ## Some references
 
 - **beta.gouv.fr**, since 2021: freelance full-stack developer on the [Code du travail numérique](https://code.travail.gouv.fr/)
-- **Sinaps**, 2018 to 2022: CTO and co-founder of a social network for content creators
+- **Sinaps**, 2018 to 2022: CTO and co-founder of a social network for content creators, from the infrastructure to the roadmap
 - **IBM France**, 2017 to 2020: junior IT architect, cloud, AI and blockchain prototypes on Kubernetes
 
 More on the [experience](/en/experience/) page.
@@ -68,7 +76,7 @@ Yes, remotely or hybrid, from France. I work in French and in English.
 
 ### What kind of work are you looking for?
 
-Full-stack development, lead developer or software architecture.
+Anything that calls for several hats: technical leadership, lead developer, architecture, product scoping, DevOps, AI integration. Full-stack development too.
 
 ### How can I reach you?
 

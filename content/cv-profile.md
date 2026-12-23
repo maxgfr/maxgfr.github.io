@@ -5,6 +5,6 @@ title = "Profil"
 noindex = true
 +++
 
-Ingénieur logiciel full-stack, freelance depuis 2020, 9 ans d'expérience en conception et développement d'applications web et mobiles. Spécialisé dans l'écosystème TypeScript (React, Next.js, Node.js, NestJS), l'architecture des systèmes d'information et le déploiement cloud (Docker, Kubernetes, CI/CD). Intervient sur des produits numériques du secteur public (beta.gouv.fr, Code du travail numérique) avec une exigence forte sur l'accessibilité (RGAA), la qualité de code (TDD) et la fiabilité fonctionnelle. Fondateur technique (CTO) de deux startups.
+Ingénieur logiciel au profil de CTO, freelance depuis 2020, 9 ans d'expérience en conception, développement et mise en production. Deux fois CTO et cofondateur de startup : architecture, infrastructure, sécurité et feuille de route. Développe en TypeScript (React, Next.js, Node.js, NestJS), automatise les livraisons (Docker, Kubernetes, AWS, CI/CD) et intègre l'IA sur des sources vérifiables (LLM, RAG, agents). Intervient sur le Code du travail numérique (beta.gouv.fr) avec une exigence forte sur l'accessibilité (RGAA), les tests (TDD) et la fiabilité.
 
-**Recherche :** missions freelance full-stack, lead développeur ou architecte logiciel.
+**Recherche :** missions freelance de direction technique, lead développeur, architecture, DevOps ou IA.

@@ -1,9 +1,9 @@
 +++
 title = "Compétences"
-description = "Les compétences de Maxime Golfier : TypeScript, React, Node.js, architecture logicielle, cloud, et ses distinctions et langues."
+description = "Les compétences de Maxime Golfier : produit, architecture, développement full-stack, DevOps, cloud, IA et agents, et ses distinctions et langues."
 
 [extra]
-seo_title = "Compétences TypeScript, React, Node.js, cloud | Maxime Golfier"
+seo_title = "Compétences : produit, full-stack, DevOps, IA | Maxime Golfier"
 # Section heading on the CV only — see the note in templates/cv.html.
 cv_title = "Distinctions & langues"
 +++
@@ -14,10 +14,11 @@ Je crois fermement que les compétences se prouvent par la pratique plutôt que 
 
 ## Ce que je fais le mieux
 
-- **Architecture logicielle** : Concevoir des systèmes robustes et évolutifs qui répondent aux besoins business
-- **Développement full-stack** : Créer des expériences utilisateur complètes, du backend à l'interface
-- **Leadership technique** : Guider des équipes et définir les orientations technologiques
-- **Excellence opérationnelle** : Mettre en place des processus de qualité (TDD, CI/CD, accessibilité)
+- **Produit** : Partir du besoin, définir une première version, tenir la feuille de route et décider avec les retours des utilisateurs
+- **Architecture et développement** : Concevoir des systèmes robustes et les construire, du modèle de données à l'interface
+- **DevOps** : Conteneuriser, automatiser les tests et les livraisons, sécuriser et mettre en production
+- **IA** : Appuyer des modèles de langage sur des sources vérifiables, choisir le bon modèle, piloter et contrôler des agents
+- **Direction technique** : Guider des équipes, arbitrer les choix technologiques et la qualité (TDD, accessibilité)
 
 ---
 

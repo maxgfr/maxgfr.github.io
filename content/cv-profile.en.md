@@ -5,6 +5,6 @@ title = "Profile"
 noindex = true
 +++
 
-Full-stack software engineer, freelance since 2020, with 9 years' experience designing and building web and mobile applications. Specialised in the TypeScript ecosystem (React, Next.js, Node.js, NestJS), information-system architecture and cloud deployment (Docker, Kubernetes, CI/CD). Works on French public-sector digital products (beta.gouv.fr, Code du travail numérique) to a high bar on accessibility (RGAA), code quality (TDD) and functional reliability. Technical founder (CTO) of two startups.
+Software engineer with a CTO profile, freelance since 2020, with 9 years' experience in design, development and production. Twice a startup CTO and co-founder: architecture, infrastructure, security and roadmap. Builds in TypeScript (React, Next.js, Node.js, NestJS), automates releases (Docker, Kubernetes, AWS, CI/CD) and integrates AI on sources that can be checked (LLM, RAG, agents). Works on the Code du travail numérique (beta.gouv.fr) to a high bar on accessibility (RGAA), testing (TDD) and reliability.
 
-**Looking for:** freelance full-stack engagements, lead developer or software architect roles.
+**Looking for:** freelance work in technical leadership, lead development, architecture, DevOps or AI.

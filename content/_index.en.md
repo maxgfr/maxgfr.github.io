@@ -1,18 +1,21 @@
 +++
 title = "👋 Hi, I'm Maxime Golfier"
-description = "Freelance full-stack software engineer in TypeScript, React and Node.js, formerly at IBM. My experience, my resume, and some sixty free and open-source web apps."
+description = "Freelance CTO profile, twice a co-founder: product, engineering, DevOps and AI. My experience, my resume, and some sixty free and open-source web apps."
 
 [extra]
-seo_title = "Maxime Golfier: freelance full-stack software engineer"
+seo_title = "Maxime Golfier: freelance CTO profile, product, DevOps and AI"
 +++
 
-I am a [freelance full-stack developer](/en/freelance/) working in TypeScript, React and Node.js. Today I work with beta.gouv.fr on the [Code du travail numérique](https://code.travail.gouv.fr/), the French labour code online.
+I have a [CTO profile, as a freelancer](/en/freelance/): I go from product to code, from code to production, and I put AI to work where it really helps. I have been a CTO and co-founder twice, and today I work with beta.gouv.fr on the [Code du travail numérique](https://code.travail.gouv.fr/), the French labour code online.
 
-Software engineer specializing in information systems architecture, I started my career at IBM as a developer architect. This experience allowed me to build solid foundations on complex, demanding, and large-scale environments.
+- **Product**: understand the need, choose what to build, hold a roadmap
+- **Engineering**: architecture, web and mobile, in TypeScript, React and Node.js
+- **DevOps**: containers, cloud, continuous integration, security, releases
+- **AI**: connect models to sources you can trust, and run agents within guardrails
 
-Driven by the desire to create and innovate, I then took the path of entrepreneurship by launching my own social network dedicated to content creators. In parallel, I support companies and startups as a freelancer, contributing to high-value-added projects, from design to production.
+I started at IBM, showing clients what cloud, AI and blockchain could do for them. I then co-founded Sinaps, a social network for content creators, where I owned the architecture, the infrastructure and the roadmap. Since 2020 I have worked with companies and startups as a freelancer, from the idea to production.
 
-Passionate about open source, I design and share open solutions, with a strong conviction: software progresses better when it is shared.
+The rest of the time, I publish open source. Each of the apps below went through all of these steps, from the idea to the live site.
 
 ---
 
@@ -20,6 +23,7 @@ Passionate about open source, I design and share open solutions, with a strong c
 
 Free, open source, ready to try:
 
+- {{ <app name="cursus" /> }}: study with notes and spaced-repetition cards
 - {{ <app name="csv-ai-analyzer" /> }}: analyse a CSV file with AI
 - {{ <app name="pdfvault" /> }}: edit a PDF without sending it to anyone
 - {{ <app name="hush" /> }}: encrypted messaging and file sharing

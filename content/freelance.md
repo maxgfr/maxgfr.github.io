@@ -1,12 +1,12 @@
 +++
-title = "Développeur full-stack freelance"
-description = "Développeur freelance TypeScript, React, Next.js et Node.js : applications web, accessibilité RGAA, DSFR, tests et architecture. En remote ou hybride, en France."
+title = "Freelance : produit, développement, DevOps et IA"
+description = "Profil CTO freelance : cadrage produit, architecture, développement full-stack React et Node.js, DevOps et intégration de l'IA. En remote ou hybride, en France."
 
 [extra]
-seo_title = "Développeur full-stack freelance React, Node.js | Maxime Golfier"
+seo_title = "CTO freelance : produit, full-stack, DevOps, IA | Maxime Golfier"
 +++
 
-Je suis Maxime Golfier, ingénieur logiciel, freelance depuis 2020. Je conçois et développe des applications web et mobiles en TypeScript, du modèle de données à l'interface, et je les amène jusqu'en production. Je travaille depuis la France, à distance ou en hybride.
+Je suis Maxime Golfier, ingénieur logiciel au profil de CTO, freelance depuis 2020. Vous avez besoin de quelqu'un qui cadre le produit, choisit l'architecture, écrit le code, le met en production et sait où l'IA est utile ? Je couvre toute la chaîne, ou seulement le maillon qui vous manque. Je travaille depuis la France, à distance ou en hybride.
 
 [Me parler de votre projet](/contact/) · [Voir mon CV](/cv/)
 
@@ -14,9 +14,25 @@ Je suis Maxime Golfier, ingénieur logiciel, freelance depuis 2020. Je conçois 
 
 ## Ce que je peux faire pour vous
 
+### Cadrer le produit
+
+Partir du besoin, choisir ce qui mérite d'être construit, livrer une première version vite et l'améliorer avec les retours. J'ai tenu ce rôle chez Sinaps, feuille de route comprise.
+
+### Poser l'architecture et guider l'équipe
+
+J'ai été deux fois CTO et cofondateur. Choix techniques, infrastructure, sécurité, priorités : je connais aussi le côté de ceux qui décident.
+
 ### Construire une application web, ou reprendre la vôtre
 
 React et Next.js côté interface, Node.js et NestJS côté serveur, PostgreSQL ou MongoDB pour les données. Je peux partir d'une page blanche ou d'un code existant, seul ou dans votre équipe.
+
+### Mettre en production, et y rester (DevOps)
+
+Docker, Kubernetes, AWS, GitHub Actions : des livraisons automatiques, testées et répétables. J'ai déployé des prototypes sur le Kubernetes d'IBM Cloud et conçu l'infrastructure de Sinaps. Mes projets open source sont vérifiés et publiés de la même façon.
+
+### Faire travailler l'IA, sans lui faire une confiance aveugle
+
+Recherche et réponses appuyées sur des documents officiels, que l'on peut remonter jusqu'au texte d'origine. J'organise aussi le travail d'agents de code : quoi leur confier, comment les vérifier, comment protéger les secrets. J'en ai tiré [des outils et des skills publics](/projects/), et des modèles qui tournent dans le navigateur.
 
 ### Rendre un site accessible (RGAA)
 
@@ -30,20 +46,12 @@ J'ai réalisé la migration complète du Code du travail numérique vers le Desi
 
 Indemnités de licenciement, rupture conventionnelle, préavis de retraite : je développe des simulateurs où une erreur de calcul a des conséquences. Les tests sont écrits avant le code, et les règles relues avec les experts du métier.
 
-### Brancher un modèle de langage sur vos sources
-
-Recherche et réponses appuyées sur des documents officiels, que l'on peut remonter jusqu'au texte d'origine. Je construis aussi des outils pour agents et des modèles qui tournent dans le navigateur.
-
-### Poser l'architecture et guider l'équipe
-
-J'ai été deux fois CTO et cofondateur. Choix techniques, infrastructure, sécurité, intégration continue, feuille de route : je connais aussi le côté de ceux qui décident.
-
 ---
 
 ## Quelques références
 
 - **beta.gouv.fr**, depuis 2021 : développeur full-stack freelance sur le [Code du travail numérique](https://code.travail.gouv.fr/)
-- **Sinaps**, de 2018 à 2022 : CTO et cofondateur d'un réseau social pour créateurs de contenus
+- **Sinaps**, de 2018 à 2022 : CTO et cofondateur d'un réseau social pour créateurs de contenus, de l'infrastructure à la feuille de route
 - **IBM France**, de 2017 à 2020 : architecte IT junior, prototypes cloud, IA et blockchain sur Kubernetes
 
 Le détail est sur la page [expérience](/experience/).
@@ -68,7 +76,7 @@ Oui, à distance ou en hybride, en France. Je travaille en français et en angla
 
 ### Quel type de mission cherchez-vous ?
 
-Développement full-stack, lead développeur ou architecture logicielle.
+Tout ce qui demande plusieurs casquettes : direction technique, lead développeur, architecture, cadrage produit, DevOps, intégration de l'IA. Le développement full-stack aussi.
 
 ### Comment vous joindre ?
 

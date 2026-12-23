@@ -1,8 +1,8 @@
 +++
 title = "Resume"
-description = "Resume of Maxime Golfier, freelance full-stack software engineer: contracts, TypeScript, React and Node.js stack, education. Read it online or as a PDF."
+description = "Resume of Maxime Golfier, freelance CTO profile: product, full-stack engineering, DevOps and AI, contracts and education. Read it online or as a PDF."
 template = "cv.html"
 
 [extra]
-seo_title = "Resume, freelance full-stack engineer | Maxime Golfier"
+seo_title = "Resume: CTO profile, product, DevOps, AI | Maxime Golfier"
 +++

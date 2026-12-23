@@ -91,9 +91,9 @@
       "name": "{{ config.title }}",
       "alternateName": "maxgfr",
       "url": "{{ config.base_url | safe }}/",
-      "jobTitle": "{% if doc.lang == "en" %}Freelance full-stack software engineer{% else %}Ingénieur logiciel full-stack freelance{% endif %}",
+      "jobTitle": "{% if doc.lang == "en" %}Freelance CTO profile and software engineer{% else %}Profil CTO et ingénieur logiciel freelance{% endif %}",
       "description": {{ seo_description | json_encode | safe }},
-      "knowsAbout": ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "RGAA", "DSFR", "Docker", "Kubernetes"],
+      "knowsAbout": ["{% if doc.lang == "en" %}Product management{% else %}Gestion de produit{% endif %}", "{% if doc.lang == "en" %}Software architecture{% else %}Architecture logicielle{% endif %}", "DevOps", "CI/CD", "Kubernetes", "Docker", "{% if doc.lang == "en" %}Artificial intelligence{% else %}Intelligence artificielle{% endif %}", "LLM", "{% if doc.lang == "en" %}AI agents{% else %}Agents IA{% endif %}", "TypeScript", "React", "Next.js", "Node.js", "RGAA", "DSFR"],
       "knowsLanguage": ["fr", "en"],
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Isep" },
       "sameAs": ["{{ config.extra.cv.github | safe }}", "{{ config.extra.cv.linkedin | safe }}", "{{ config.extra.cv.huggingface | safe }}"]
