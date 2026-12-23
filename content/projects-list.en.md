@@ -90,13 +90,13 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[tok](https://github.com/maxgfr/tok)** — Counts rallies and keeps score from your phone's mic and camera (ping-pong, volley…). · [demo](https://tok.maxgfr.fr/)
 - **[lastdone](https://github.com/maxgfr/lastdone)** — Recurring reminders you talk to, powered by an LLM running in the browser. · [demo](https://lastdone.maxgfr.fr/)
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Tournament engine for any sport: brackets, leagues, groups, Elo. In the browser. · [demo](https://bracketeer.maxgfr.fr/)
-- **[regie](https://github.com/maxgfr/regie)** — Watch several streams at once (Twitch, YouTube, Kick…), no account. · [demo](https://maxgfr.github.io/regie/)
+- **[regie](https://github.com/maxgfr/regie)** — Watch several streams at once (Twitch, YouTube, Kick…), no account. · [demo](https://regie.maxgfr.fr/)
 - **[ephemeral](https://github.com/maxgfr/ephemeral)** — Live reactions, polls and Q&A over WebRTC, with no backend. · [demo](https://ephemeral.maxgfr.fr/)
-- **[murmur](https://github.com/maxgfr/murmur)** — AI chat bubble that answers from your site's own pages. One script tag. · [demo](https://maxgfr.github.io/murmur/)
+- **[murmur](https://github.com/maxgfr/murmur)** — AI chat bubble that answers from your site's own pages. One script tag. · [demo](https://murmur.maxgfr.fr/)
 - **[notabot](https://github.com/maxgfr/notabot)** — Open source, transparent bot detection with no backend. · [demo](https://maxgfr.github.io/notabot/)
 - **[veil](https://github.com/maxgfr/veil)** — Private P2P rooms for chat, files and calls, end-to-end encrypted. · [demo](https://maxgfr.github.io/veil/)
 - **[hush](https://github.com/maxgfr/hush)** — Post-quantum encrypted messaging and file sharing, no account. · [demo](https://maxgfr.github.io/hush/)
-- **[agora](https://github.com/maxgfr/agora)** — Anonymous, encrypted polls: one person, one vote. No server. · [demo](https://maxgfr.github.io/agora/)
+- **[agora](https://github.com/maxgfr/agora)** — Anonymous, encrypted polls: one person, one vote. No server. · [demo](https://agora.maxgfr.fr/)
 - **[obscura](https://github.com/maxgfr/obscura)** — Private recording studio in the browser, OBS-style. · [demo](https://maxgfr.github.io/obscura/)
 - **[nubes](https://github.com/maxgfr/nubes)** — Your own cloud in a GitHub repo: drop files anywhere, sync folders. · [demo](https://maxgfr.github.io/nubes/)
 - **[stepcast](https://github.com/maxgfr/stepcast)** — Record your screen and AI turns it into an interactive demo. · [demo](https://stepcast.maxgfr.fr/)
@@ -109,10 +109,10 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[ways](https://github.com/maxgfr/ways)** — Map to get around, Google Maps-style, on open data: transit, bike, walking, even offline. · [demo](https://ways.maxgfr.fr/)
 - **[sealbin](https://github.com/maxgfr/sealbin)** — Encrypted pastebin in the browser, no account. · [demo](https://sealbin.maxgfr.fr/)
 - **[cursus](https://github.com/maxgfr/cursus)** — Study app: AI explanations from your sources, flashcards and quizzes. · [demo](https://maxgfr.github.io/cursus/)
-- **[amphi](https://github.com/maxgfr/amphi)** — Turn your lectures into summaries, quizzes and flashcards with AI. · [demo](https://maxgfr.github.io/amphi/)
+- **[amphi](https://github.com/maxgfr/amphi)** — Turn your lectures into summaries, quizzes and flashcards with AI. · [demo](https://amphi.maxgfr.fr/)
 - **[aparte](https://github.com/maxgfr/aparte)** — Private, encrypted AI chat in the browser, with your keys or local models. · [demo](https://maxgfr.github.io/aparte/)
 - **[slotmatch](https://github.com/maxgfr/slotmatch)** — Find a meeting slot across people and time zones. · [demo](https://slotmatch.maxgfr.fr/)
-- **[pdfvault](https://github.com/maxgfr/pdfvault)** — PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [demo](https://maxgfr.github.io/pdfvault/)
+- **[pdfvault](https://github.com/maxgfr/pdfvault)** — PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [demo](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Photo toolbox that never uploads your photos, with on-device AI. · [demo](https://maxgfr.github.io/pixvault/)
 - **[verbatim](https://github.com/maxgfr/verbatim)** — Transcribe and edit audio and video in the browser, nothing uploaded. · [demo](https://verbatim.maxgfr.fr/)
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Encrypted Word, Excel and PowerPoint editor in the browser. · [demo](https://maxgfr.github.io/sealoffice)
@@ -186,7 +186,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 
 ## 🧩 Other
 
-- **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — My GitHub stars, sorted and rebuilt daily by starsmith. · [demo](https://maxgfr.github.io/awesome-stars/)
+- **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — My GitHub stars, sorted and rebuilt daily by starsmith. · [demo](https://awesome-stars.maxgfr.fr/)
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Homebrew tap for my CLI tools.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Source of a writer's website. · [site](https://www.michelgolfier.fr)
 

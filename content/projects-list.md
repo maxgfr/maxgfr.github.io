@@ -90,13 +90,13 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[tok](https://github.com/maxgfr/tok)** — Compte les échanges et le score avec le micro et la caméra du téléphone (ping-pong, volley…). · [démo](https://tok.maxgfr.fr/)
 - **[lastdone](https://github.com/maxgfr/lastdone)** — Rappels récurrents qu'on pilote en parlant, grâce à un LLM qui tourne dans le navigateur. · [démo](https://lastdone.maxgfr.fr/)
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Moteur de tournois pour tout sport : brackets, ligues, poules, Elo. Dans le navigateur. · [démo](https://bracketeer.maxgfr.fr/)
-- **[regie](https://github.com/maxgfr/regie)** — Regarde plusieurs streams à la fois (Twitch, YouTube, Kick…), sans compte. · [démo](https://maxgfr.github.io/regie/)
+- **[regie](https://github.com/maxgfr/regie)** — Regarde plusieurs streams à la fois (Twitch, YouTube, Kick…), sans compte. · [démo](https://regie.maxgfr.fr/)
 - **[ephemeral](https://github.com/maxgfr/ephemeral)** — Réactions, sondages et questions en direct en WebRTC, sans backend. · [démo](https://ephemeral.maxgfr.fr/)
-- **[murmur](https://github.com/maxgfr/murmur)** — Bulle de chat IA qui répond à partir des pages de ton site. Une balise script. · [démo](https://maxgfr.github.io/murmur/)
+- **[murmur](https://github.com/maxgfr/murmur)** — Bulle de chat IA qui répond à partir des pages de ton site. Une balise script. · [démo](https://murmur.maxgfr.fr/)
 - **[notabot](https://github.com/maxgfr/notabot)** — Détection de bots open source et transparente, sans backend. · [démo](https://maxgfr.github.io/notabot/)
 - **[veil](https://github.com/maxgfr/veil)** — Salles privées P2P pour chat, fichiers et appels, chiffrées de bout en bout. · [démo](https://maxgfr.github.io/veil/)
 - **[hush](https://github.com/maxgfr/hush)** — Messagerie et partage de fichiers chiffrés post-quantiques, sans compte. · [démo](https://maxgfr.github.io/hush/)
-- **[agora](https://github.com/maxgfr/agora)** — Sondages anonymes et chiffrés : une personne, une voix. Sans serveur. · [démo](https://maxgfr.github.io/agora/)
+- **[agora](https://github.com/maxgfr/agora)** — Sondages anonymes et chiffrés : une personne, une voix. Sans serveur. · [démo](https://agora.maxgfr.fr/)
 - **[obscura](https://github.com/maxgfr/obscura)** — Studio d'enregistrement privé dans le navigateur, à la OBS. · [démo](https://maxgfr.github.io/obscura/)
 - **[nubes](https://github.com/maxgfr/nubes)** — Ton cloud perso dans un dépôt GitHub : glisse tes fichiers, synchronise tes dossiers. · [démo](https://maxgfr.github.io/nubes/)
 - **[stepcast](https://github.com/maxgfr/stepcast)** — Enregistre ton écran et l'IA en fait une démo interactive. · [démo](https://stepcast.maxgfr.fr/)
@@ -109,10 +109,10 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[ways](https://github.com/maxgfr/ways)** — Carte pour se déplacer, à la Google Maps, sur données ouvertes : transports, vélo, à pied, même hors ligne. · [démo](https://ways.maxgfr.fr/)
 - **[sealbin](https://github.com/maxgfr/sealbin)** — Pastebin chiffré dans le navigateur, sans compte. · [démo](https://sealbin.maxgfr.fr/)
 - **[cursus](https://github.com/maxgfr/cursus)** — Appli de révision : explications IA depuis tes sources, flashcards et quiz. · [démo](https://maxgfr.github.io/cursus/)
-- **[amphi](https://github.com/maxgfr/amphi)** — Transforme tes cours en résumés, quiz et flashcards avec l'IA. · [démo](https://maxgfr.github.io/amphi/)
+- **[amphi](https://github.com/maxgfr/amphi)** — Transforme tes cours en résumés, quiz et flashcards avec l'IA. · [démo](https://amphi.maxgfr.fr/)
 - **[aparte](https://github.com/maxgfr/aparte)** — Chat IA privé et chiffré dans le navigateur, avec tes clés ou des modèles locaux. · [démo](https://maxgfr.github.io/aparte/)
 - **[slotmatch](https://github.com/maxgfr/slotmatch)** — Trouve un créneau commun entre plusieurs personnes et fuseaux. · [démo](https://slotmatch.maxgfr.fr/)
-- **[pdfvault](https://github.com/maxgfr/pdfvault)** — Boîte à outils PDF qui n'envoie jamais tes fichiers : compresser, fusionner, signer, OCR… · [démo](https://maxgfr.github.io/pdfvault/)
+- **[pdfvault](https://github.com/maxgfr/pdfvault)** — Boîte à outils PDF qui n'envoie jamais tes fichiers : compresser, fusionner, signer, OCR… · [démo](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Boîte à outils photo qui n'envoie jamais tes photos, avec IA sur l'appareil. · [démo](https://maxgfr.github.io/pixvault/)
 - **[verbatim](https://github.com/maxgfr/verbatim)** — Transcris et monte audio et vidéo dans le navigateur, sans rien envoyer. · [démo](https://verbatim.maxgfr.fr/)
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Éditeur Word, Excel et PowerPoint chiffré dans le navigateur. · [démo](https://maxgfr.github.io/sealoffice)
@@ -186,7 +186,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 ## 🧩 Autres
 
-- **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — Mes stars GitHub, triées et mises à jour chaque jour par starsmith. · [démo](https://maxgfr.github.io/awesome-stars/)
+- **[awesome-stars](https://github.com/maxgfr/awesome-stars)** — Mes stars GitHub, triées et mises à jour chaque jour par starsmith. · [démo](https://awesome-stars.maxgfr.fr/)
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)** — Tap Homebrew pour mes outils CLI.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)** — Code source du site d'un écrivain. · [site](https://www.michelgolfier.fr)
 
