@@ -74,6 +74,9 @@ writeFileSync(
   join(out, 'robots.txt'),
   'User-agent: *\nAllow: /\n\nSitemap: https://maxgfr.github.io/cursus/sitemap.xml\n',
 );
+// Proof for Google Search Console that this address is ours. Removing it ends the proof.
+const proof = 'google2fd16212e7f6f816.html';
+writeFileSync(join(out, proof), `google-site-verification: ${proof}`);
 
 if (moved < 20 || !readFileSync(join(out, 'move/apps.js'), 'utf8').includes('loyalty-card-vault')) {
   throw new Error(`Only ${moved} pages, or no /move/: refusing to publish that.`);
