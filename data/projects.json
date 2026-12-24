@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 124,
-    "stars": 358
+    "stars": 359
   },
   "languages": [
     {
@@ -174,7 +174,14 @@
         "code-search",
         "developer-tools",
         "documentation",
-        "grounded-generation"
+        "grounded-generation",
+        "llm",
+        "open-source",
+        "qdrant",
+        "rag",
+        "semantic-search",
+        "skills",
+        "typescript"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -226,7 +233,19 @@
         "cli",
         "code-indexing",
         "code-navigation",
-        "codebase"
+        "codebase",
+        "context-window",
+        "developer-tools",
+        "documentation",
+        "knowledge-graph",
+        "llm",
+        "mermaid",
+        "monorepo",
+        "nodejs",
+        "rag",
+        "static-analysis",
+        "typescript",
+        "zero-dependencies"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -278,7 +297,19 @@
         "architecture-diagram",
         "claude-code",
         "cli",
-        "code-navigation"
+        "code-navigation",
+        "code-visualization",
+        "codebase",
+        "codex",
+        "developer-tools",
+        "documentation",
+        "erd",
+        "knowledge-graph",
+        "llm",
+        "offline",
+        "software-visualization",
+        "static-analysis",
+        "typescript"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -330,7 +361,11 @@
         "deep-research",
         "literature-review",
         "rag",
-        "research"
+        "research",
+        "skills",
+        "skills-sh",
+        "typescript",
+        "web-search"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -382,7 +417,15 @@
         "code-audit",
         "dependency-scanning",
         "devsecops",
-        "log-analysis"
+        "log-analysis",
+        "sast",
+        "sbom",
+        "security",
+        "skills",
+        "static-analysis",
+        "supply-chain-security",
+        "taint-analysis",
+        "vulnerability-scanner"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -434,7 +477,8 @@
         "ioc",
         "security",
         "skills",
-        "supply-chain"
+        "supply-chain",
+        "threat-intel"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -486,7 +530,13 @@
         "codemod",
         "developer-tools",
         "i18n",
-        "internationalization"
+        "internationalization",
+        "l10n",
+        "localization",
+        "static-analysis",
+        "translation",
+        "typescript",
+        "zero-dependency"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -538,7 +588,19 @@
         "geocoding",
         "gleif",
         "handelsregister",
-        "lead-generation"
+        "lead-generation",
+        "mcp",
+        "nace",
+        "open-data",
+        "openstreetmap",
+        "overpass-api",
+        "prospecting",
+        "sec-edgar",
+        "sirene",
+        "skills",
+        "skills-sh",
+        "vies",
+        "zero-dependency"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -590,7 +652,14 @@
         "dailymotion",
         "ffmpeg",
         "skills",
-        "skills-sh"
+        "skills-sh",
+        "subtitles",
+        "transcript",
+        "video",
+        "vimeo",
+        "whisper",
+        "youtube",
+        "yt-dlp"
       ],
       "created": "2026-09",
       "pushed": "2026-12",
@@ -642,7 +711,19 @@
         "claude-code",
         "crypto",
         "etf",
-        "fundamental-analysis"
+        "fundamental-analysis",
+        "investing",
+        "mcp",
+        "paper-trading",
+        "pea",
+        "portfolio",
+        "risk-management",
+        "skills-sh",
+        "stock-analysis",
+        "stock-screener",
+        "stocks",
+        "technical-analysis",
+        "value-investing"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -694,7 +775,15 @@
         "claude-code",
         "cli",
         "developer-tools",
-        "greenfield"
+        "greenfield",
+        "grounded-generation",
+        "prd",
+        "product-management",
+        "requirements",
+        "skills",
+        "software-requirements",
+        "srd",
+        "typescript"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -746,7 +835,15 @@
         "claude-code",
         "cli",
         "code-generation",
-        "developer-tools"
+        "developer-tools",
+        "nextjs",
+        "prd",
+        "rea",
+        "reconstruct",
+        "reverse-engineering",
+        "scaffolding",
+        "skills",
+        "typescript"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -798,7 +895,9 @@
         "llm",
         "skills-sh",
         "static-analysis",
-        "subagents"
+        "subagents",
+        "tdd",
+        "workflow"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -853,7 +952,18 @@
         "claude",
         "claude-code",
         "cli",
-        "codex"
+        "codex",
+        "coding-agent",
+        "developer-tools",
+        "freehand",
+        "homebrew",
+        "llm",
+        "ollama",
+        "openai",
+        "openrouter",
+        "pi",
+        "rust",
+        "terminal"
       ],
       "created": "2026-12",
       "pushed": "2026-12",
@@ -908,7 +1018,18 @@
         "compiler",
         "decision-management",
         "decision-table",
-        "deterministic"
+        "deterministic",
+        "dmn",
+        "dsl",
+        "feel",
+        "formal-verification",
+        "genai",
+        "golang",
+        "hot-reload",
+        "llm",
+        "rules-engine",
+        "smt",
+        "wasm"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -963,7 +1084,8 @@
         "pqbox",
         "rust",
         "volunteer-computing",
-        "webassembly"
+        "webassembly",
+        "webgpu"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -1018,7 +1140,13 @@
         "link-graph",
         "mcp",
         "mcp-server",
-        "monorepo"
+        "monorepo",
+        "repo-indexing",
+        "static-analysis",
+        "symbol-extraction",
+        "tree-sitter",
+        "typescript",
+        "zero-dependency"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -1070,7 +1198,11 @@
         "ocr",
         "pdf-extraction",
         "text-extraction",
-        "typescript"
+        "typescript",
+        "vendoring",
+        "web-retrieval",
+        "web-scraping",
+        "zero-dependency"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -1122,7 +1254,17 @@
         "codex",
         "config-sync",
         "conforme",
-        "copilot"
+        "copilot",
+        "cursor",
+        "devin",
+        "devtools",
+        "gemini",
+        "kiro",
+        "mcp",
+        "mistral",
+        "opencode",
+        "rust",
+        "zed"
       ],
       "created": "2026-04",
       "pushed": "2026-12",
@@ -1174,7 +1316,16 @@
         "cli",
         "codex",
         "credentials",
-        "dlp"
+        "dlp",
+        "gitleaks",
+        "hooks",
+        "llm",
+        "opencode",
+        "pqbox",
+        "redaction",
+        "secret-detection",
+        "secrets",
+        "security"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -1229,7 +1380,19 @@
         "claude-code",
         "claude-skills",
         "cli",
-        "codex"
+        "codex",
+        "context-compression",
+        "context-engineering",
+        "context-window",
+        "developer-tools",
+        "hooks",
+        "llm",
+        "log-compression",
+        "observability",
+        "openai",
+        "opencode",
+        "rust",
+        "token-optimization"
       ],
       "created": "2026-09",
       "pushed": "2026-12",
@@ -1281,7 +1444,13 @@
         "gguf-parser",
         "huggingface",
         "inference",
-        "llm"
+        "llm",
+        "local-llm",
+        "metal",
+        "mixture-of-experts",
+        "moe",
+        "quantization",
+        "rust"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -1333,7 +1502,17 @@
         "claude-code",
         "cli",
         "codex",
-        "homebrew"
+        "homebrew",
+        "keep-awake",
+        "linux",
+        "macos",
+        "no-sleep",
+        "posix",
+        "powershell",
+        "prevent-sleep",
+        "shell",
+        "systemd-inhibit",
+        "windows"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -1385,7 +1564,17 @@
         "codex",
         "ghostty",
         "homebrew",
-        "iterm2"
+        "iterm2",
+        "kilo-code",
+        "kitty",
+        "macos",
+        "mistral-vibe",
+        "opencode",
+        "rust",
+        "session-manager",
+        "session-restore",
+        "terminal",
+        "terminal-app"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -1437,7 +1626,17 @@
         "cli",
         "deepseek",
         "glm",
-        "homebrew"
+        "homebrew",
+        "kimi",
+        "llm",
+        "minimax",
+        "model-switching",
+        "openrouter",
+        "posix",
+        "provider",
+        "qwen",
+        "shell",
+        "zai"
       ],
       "created": "2026-04",
       "pushed": "2026-12",
@@ -1489,7 +1688,11 @@
         "developer-tools",
         "ghostty",
         "homebrew",
-        "model-switching"
+        "model-switching",
+        "notifications",
+        "openai",
+        "rust",
+        "terminal"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -1541,7 +1744,18 @@
         "bash",
         "claude-code",
         "cli",
-        "codex"
+        "codex",
+        "coding-agents",
+        "commit-message",
+        "conventional-commits",
+        "cursor",
+        "developer-tools",
+        "git",
+        "homebrew",
+        "merge-conflicts",
+        "pull-request",
+        "rebase",
+        "secret-scanning"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -1593,7 +1807,13 @@
         "cli",
         "commit-history",
         "developer-tools",
-        "gemini"
+        "gemini",
+        "git",
+        "github",
+        "homebrew",
+        "mistral",
+        "openai",
+        "skills"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -1648,7 +1868,8 @@
         "models",
         "openrouter",
         "pqbox",
-        "typescript"
+        "typescript",
+        "zod"
       ],
       "created": "2026-04",
       "pushed": "2026-12",
@@ -1703,7 +1924,19 @@
         "huggingface",
         "in-browser",
         "lifelong-learning",
-        "llama"
+        "llama",
+        "llm",
+        "memory-augmented-neural-networks",
+        "open-science",
+        "pointer-networks",
+        "pytorch",
+        "rust",
+        "self-distillation",
+        "small-language-model",
+        "test-time-training",
+        "typescript",
+        "wasm",
+        "webassembly"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -1758,7 +1991,18 @@
         "gguf",
         "huggingface",
         "llama-cpp",
-        "machine-learning"
+        "machine-learning",
+        "mlx",
+        "modernbert",
+        "pre-registration",
+        "quantization",
+        "reproducible-research",
+        "rust",
+        "systemone",
+        "tiny-ml",
+        "tutorial",
+        "wasm-simd",
+        "webassembly"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -1810,7 +2054,15 @@
         "android-app-bundle",
         "android-emulator",
         "apk",
-        "apple-silicon"
+        "apple-silicon",
+        "avd",
+        "bundletool",
+        "cli",
+        "devtools",
+        "emulator",
+        "hvf",
+        "macos",
+        "rust"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -1842,8 +2094,11 @@
     {
       "name": "brutifi",
       "url": "https://github.com/maxgfr/brutifi",
-      "home": null,
-      "homeLabel": null,
+      "home": "https://brutifi.maxgfr.fr/",
+      "homeLabel": {
+        "fr": "démo",
+        "en": "demo"
+      },
       "desc": {
         "fr": "Outil de test de sécurité WiFi en Rust, pour l'apprentissage et les audits autorisés.",
         "en": "WiFi security testing tool in Rust, for learning and authorized audits."
@@ -1862,7 +2117,17 @@
         "hashcat",
         "hcxtools",
         "iced",
-        "pentesting"
+        "pentesting",
+        "rust",
+        "simd",
+        "wifi",
+        "wifi-audit",
+        "wifi-bruteforce",
+        "wifi-hacking",
+        "wifi-security",
+        "wlan",
+        "wpa",
+        "wpa2"
       ],
       "created": "2026-01",
       "pushed": "2026-12",
@@ -1894,8 +2159,11 @@
     {
       "name": "rshc",
       "url": "https://github.com/maxgfr/rshc",
-      "home": null,
-      "homeLabel": null,
+      "home": "https://rshc.maxgfr.fr/",
+      "homeLabel": {
+        "fr": "démo",
+        "en": "demo"
+      },
       "desc": {
         "fr": "Réécriture en Rust de SHC : compile des scripts shell en binaires chiffrés.",
         "en": "Rust rewrite of SHC: compiles shell scripts into encrypted binaries."
@@ -1914,7 +2182,9 @@
         "rc4",
         "rust",
         "script-compiler",
-        "security"
+        "security",
+        "shc",
+        "shell"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -1966,7 +2236,9 @@
         "opensubtitles",
         "srt",
         "subtitle-tools",
-        "subtitles"
+        "subtitles",
+        "translation",
+        "vtt"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -2018,7 +2290,9 @@
         "hls",
         "homebrew",
         "m3u8",
-        "streaming"
+        "streaming",
+        "video-downloader",
+        "yt-dlp"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -2070,7 +2344,14 @@
         "cli",
         "cron",
         "diff",
-        "ecommerce-monitoring"
+        "ecommerce-monitoring",
+        "jq",
+        "notifications",
+        "price-tracking",
+        "shell",
+        "sneaker-bots",
+        "stock-monitoring",
+        "web-scraping"
       ],
       "created": "2026-02",
       "pushed": "2026-12",
@@ -2122,7 +2403,19 @@
         "maven",
         "npm",
         "nuget",
-        "osv"
+        "osv",
+        "php",
+        "purl",
+        "python",
+        "ruby",
+        "rust",
+        "sarif",
+        "sbom",
+        "sca",
+        "security",
+        "shell",
+        "supply-chain-security",
+        "vulnerability-scanner"
       ],
       "created": "2025-11",
       "pushed": "2026-12",
@@ -2174,7 +2467,11 @@
         "git",
         "github",
         "github-api",
-        "github-helpers"
+        "github-helpers",
+        "graphql",
+        "homebrew",
+        "maintenance",
+        "shell"
       ],
       "created": "2026-04",
       "pushed": "2026-12",
@@ -2226,7 +2523,9 @@
         "homebrew",
         "mattermost",
         "mattermost-cli",
-        "productivity"
+        "productivity",
+        "rest-api",
+        "shell"
       ],
       "created": "2026-12",
       "pushed": "2026-12",
@@ -2278,7 +2577,14 @@
         "homebrew",
         "ocr",
         "onnxruntime",
-        "paddleocr"
+        "paddleocr",
+        "pdf",
+        "poppler",
+        "pp-ocrv6",
+        "rapidocr",
+        "scanned-documents",
+        "scanned-pdf",
+        "searchable-pdf"
       ],
       "created": "2026-01",
       "pushed": "2026-12",
@@ -2333,7 +2639,19 @@
         "comics",
         "ffmpeg",
         "image-to-video",
-        "kokoro"
+        "kokoro",
+        "local-first",
+        "macos",
+        "manga",
+        "mangadex",
+        "mlx",
+        "ocr",
+        "offline",
+        "rust",
+        "text-to-speech",
+        "tts",
+        "video-generation",
+        "wan2"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -2440,7 +2758,8 @@
         "cli-tool",
         "p2p",
         "ratio",
-        "simulation"
+        "simulation",
+        "torrent"
       ],
       "created": "2026-02",
       "pushed": "2026-12",
@@ -2495,7 +2814,8 @@
         "node",
         "power-management",
         "preventing-sleep",
-        "typescript"
+        "typescript",
+        "unsleep"
       ],
       "created": "2022-12",
       "pushed": "2026-12",
@@ -2547,7 +2867,10 @@
         "cdp",
         "chrome-devtools-protocol",
         "leboncoin",
-        "scraping"
+        "scraping",
+        "stealth",
+        "stealth-scraping",
+        "web-scraping"
       ],
       "created": "2022-03",
       "pushed": "2026-12",
@@ -2602,7 +2925,17 @@
         "no-backend",
         "no-tracking",
         "offline-first",
-        "privacy"
+        "privacy",
+        "productivity",
+        "pwa",
+        "react",
+        "service-worker",
+        "tailwindcss",
+        "task-manager",
+        "todo",
+        "todo-app",
+        "typescript",
+        "vite"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -2657,7 +2990,19 @@
         "knowledge-base",
         "local-first",
         "no-backend",
-        "no-tracking"
+        "no-tracking",
+        "note-taking",
+        "notes",
+        "offline-first",
+        "pqbox",
+        "privacy",
+        "pwa",
+        "react",
+        "service-worker",
+        "tailwindcss",
+        "typescript",
+        "vite",
+        "web-crypto"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -2712,7 +3057,11 @@
         "pomodoro-timer",
         "productivity",
         "pwa",
-        "react"
+        "react",
+        "tailwindcss",
+        "time-tracking",
+        "typescript",
+        "vite"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -2767,7 +3116,19 @@
         "indexeddb",
         "llm",
         "local-first",
-        "no-backend"
+        "no-backend",
+        "offline-first",
+        "pqbox",
+        "pwa",
+        "react",
+        "running",
+        "sprint",
+        "strength-training",
+        "swimming",
+        "training-log",
+        "typescript",
+        "vite",
+        "workout-tracker"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -2822,7 +3183,19 @@
         "interval-timer",
         "local-first",
         "metronome",
-        "no-backend"
+        "no-backend",
+        "no-tracking",
+        "offline-first",
+        "privacy",
+        "pwa",
+        "react",
+        "stopwatch",
+        "tailwindcss",
+        "timer",
+        "typescript",
+        "vite",
+        "web-app",
+        "world-clock"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -2877,7 +3250,19 @@
         "local-first",
         "matkot",
         "mediapipe",
-        "no-backend"
+        "no-backend",
+        "offline-first",
+        "privacy",
+        "pwa",
+        "rally-counter",
+        "react",
+        "score-counter",
+        "sports",
+        "table-tennis",
+        "typescript",
+        "vite",
+        "volleyball",
+        "web-audio-api"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -2932,7 +3317,11 @@
         "privacy",
         "pwa",
         "react",
-        "reminders"
+        "reminders",
+        "typescript",
+        "vite",
+        "webgpu",
+        "webllm"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -2987,7 +3376,19 @@
         "elimination-bracket",
         "elo",
         "glicko2",
-        "league"
+        "league",
+        "local-first",
+        "mcp",
+        "model-context-protocol",
+        "petanque",
+        "react",
+        "round-robin",
+        "scheduling",
+        "swiss-system",
+        "tournament",
+        "tournament-bracket",
+        "tournament-management",
+        "typescript"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -3097,7 +3498,19 @@
         "live-polling",
         "no-backend",
         "no-tracking",
-        "nostr"
+        "nostr",
+        "peer-to-peer",
+        "pqbox",
+        "presence",
+        "privacy",
+        "q-and-a",
+        "realtime",
+        "serverless",
+        "static-site",
+        "trystero",
+        "vanilla-js",
+        "web-crypto",
+        "webrtc"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3152,7 +3565,17 @@
         "chatbot",
         "embeddable-widget",
         "github-pages",
-        "i18n"
+        "i18n",
+        "llm",
+        "llm-connect",
+        "no-backend",
+        "npm-package",
+        "privacy",
+        "rag",
+        "shadow-dom",
+        "static-site",
+        "typescript",
+        "web-components"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3207,7 +3630,13 @@
         "bun",
         "captcha",
         "captcha-alternative",
-        "llm"
+        "llm",
+        "llm-connect",
+        "open-source",
+        "privacy",
+        "proof-of-work",
+        "typescript",
+        "web-components"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3316,7 +3745,13 @@
         "ios",
         "nostr",
         "peer-to-peer",
-        "post-quantum-cryptography"
+        "post-quantum-cryptography",
+        "pqbox",
+        "privacy",
+        "pwa",
+        "rust",
+        "webrtc",
+        "webtorrent"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3371,7 +3806,17 @@
         "github-pages",
         "no-backend",
         "nostr",
-        "p2p"
+        "p2p",
+        "polls",
+        "pqbox",
+        "preact",
+        "privacy",
+        "proof-of-personhood",
+        "pwa",
+        "ring-signatures",
+        "sybil-resistance",
+        "typescript",
+        "webrtc"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3426,7 +3871,10 @@
         "privacy",
         "pwa",
         "rust",
-        "screen-recorder"
+        "screen-recorder",
+        "webcodecs",
+        "webgl",
+        "whip"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3481,7 +3929,9 @@
         "local-first",
         "pqbox",
         "pwa",
-        "rust"
+        "rust",
+        "sync",
+        "webassembly"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -3591,7 +4041,10 @@
         "pwa",
         "screen-recorder",
         "screen-recording",
-        "typescript"
+        "typescript",
+        "video-editing",
+        "video-processing",
+        "webrtc"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3623,7 +4076,7 @@
     {
       "name": "toolbelt",
       "url": "https://github.com/maxgfr/toolbelt",
-      "home": "https://maxgfr.github.io/toolbelt/",
+      "home": "https://toolbelt.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -3646,7 +4099,19 @@
         "diff",
         "github-pages",
         "hash",
-        "it-tools-alternative"
+        "it-tools-alternative",
+        "json",
+        "local-first",
+        "no-backend",
+        "offline-first",
+        "pqbox",
+        "preact",
+        "privacy",
+        "pwa",
+        "regex",
+        "text-tools",
+        "typescript",
+        "uuid"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3701,7 +4166,14 @@
         "github-pages",
         "health",
         "llm",
-        "llm-connect"
+        "llm-connect",
+        "llm-models",
+        "local-first",
+        "nutrition",
+        "privacy",
+        "react",
+        "typescript",
+        "vite"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3756,7 +4228,19 @@
         "cosmetics",
         "food",
         "health",
-        "llm"
+        "llm",
+        "llm-connect",
+        "llm-models",
+        "local-first",
+        "nutri-score",
+        "nutrition",
+        "open-beauty-facts",
+        "open-food-facts",
+        "privacy",
+        "pwa",
+        "react",
+        "typescript",
+        "vite"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3811,7 +4295,18 @@
         "drug-information",
         "github-pages",
         "health",
-        "llm"
+        "llm",
+        "llm-connect",
+        "local-first",
+        "medication-management",
+        "medicine",
+        "offline-first",
+        "open-data",
+        "pharmacy",
+        "privacy",
+        "pwa",
+        "react",
+        "typescript"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3866,7 +4361,18 @@
         "llm",
         "local-first",
         "map",
-        "maplibre"
+        "maplibre",
+        "mapstr-alternative",
+        "no-backend",
+        "offline-first",
+        "openfreemap",
+        "openstreetmap",
+        "places",
+        "pqbox",
+        "preact",
+        "privacy",
+        "pwa",
+        "typescript"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -3921,7 +4427,13 @@
         "local-first",
         "maplibre",
         "no-backend",
-        "openfreemap"
+        "openfreemap",
+        "openstreetmap",
+        "preact",
+        "privacy",
+        "pwa",
+        "transit",
+        "typescript"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -3976,7 +4488,15 @@
         "local-first",
         "nostr",
         "pastebin",
-        "pqbox"
+        "pqbox",
+        "preact",
+        "privacy",
+        "pwa",
+        "shiki",
+        "syntax-highlighting",
+        "typescript",
+        "wastebin",
+        "zero-knowledge"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4031,7 +4551,19 @@
         "flashcards",
         "fsrs",
         "github-pages",
-        "indexeddb"
+        "indexeddb",
+        "llm",
+        "local-first",
+        "no-backend",
+        "offline-first",
+        "pqbox",
+        "pwa",
+        "react",
+        "spaced-repetition",
+        "students",
+        "study",
+        "typescript",
+        "yjs"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4086,7 +4618,9 @@
         "local-first",
         "pqbox",
         "privacy",
-        "pwa"
+        "pwa",
+        "study-tools",
+        "typescript"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4141,7 +4675,19 @@
         "github-pages",
         "llm",
         "local-first",
-        "mcp"
+        "mcp",
+        "no-backend",
+        "offline-first",
+        "ollama",
+        "pqbox",
+        "privacy",
+        "pwa",
+        "rag",
+        "react",
+        "rust",
+        "typescript",
+        "webgpu",
+        "webllm"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4196,7 +4742,12 @@
         "icalendar",
         "ics",
         "interview-scheduling",
-        "local-first"
+        "local-first",
+        "meeting-planner",
+        "react",
+        "scheduling",
+        "timezone",
+        "typescript"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4251,7 +4802,8 @@
         "pqbox",
         "privacy",
         "pwa",
-        "rust"
+        "rust",
+        "wasm"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4283,7 +4835,7 @@
     {
       "name": "pixvault",
       "url": "https://github.com/maxgfr/pixvault",
-      "home": "https://maxgfr.github.io/pixvault/",
+      "home": "https://pixvault.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -4306,7 +4858,16 @@
         "heic",
         "image",
         "image-compression",
-        "image-converter"
+        "image-converter",
+        "jpeg-xl",
+        "offline",
+        "photo",
+        "privacy",
+        "pwa",
+        "react",
+        "wasm",
+        "webassembly",
+        "webp"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4361,7 +4922,18 @@
         "local-first",
         "onnx",
         "parakeet",
-        "privacy"
+        "privacy",
+        "pwa",
+        "react",
+        "rust",
+        "speech-to-text",
+        "srt",
+        "subtitles",
+        "transcription",
+        "video-editing",
+        "webassembly",
+        "webgpu",
+        "whisper"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4416,7 +4988,11 @@
         "post-quantum",
         "pptx",
         "pqbox",
-        "privacy"
+        "privacy",
+        "rust",
+        "wasm",
+        "webgpu",
+        "xlsx"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4471,7 +5047,13 @@
         "csv",
         "csv-files",
         "data-analysis",
-        "data-visualization"
+        "data-visualization",
+        "local-first",
+        "nextjs",
+        "openai",
+        "papaparse",
+        "privacy",
+        "self-hosted"
       ],
       "created": "2025-12",
       "pushed": "2026-12",
@@ -4526,7 +5108,10 @@
         "open-source",
         "pqbox",
         "react",
-        "schema"
+        "schema",
+        "sql",
+        "typescript",
+        "visualization"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -4581,7 +5166,14 @@
         "estate",
         "investor",
         "landlord",
-        "next"
+        "next",
+        "profitability",
+        "profitability-analysis",
+        "react",
+        "real-estate",
+        "real-estate-calculator",
+        "rental",
+        "typescript"
       ],
       "created": "2022-05",
       "pushed": "2026-12",
@@ -4636,7 +5228,15 @@
         "passphrase",
         "password-generator",
         "password-manager",
-        "pqbox"
+        "pqbox",
+        "privacy",
+        "pwa",
+        "qrcode",
+        "react",
+        "security",
+        "typescript",
+        "vite",
+        "web-crypto"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -4691,7 +5291,12 @@
         "loyalty-program",
         "no-cloud",
         "offline-first",
-        "pqbox"
+        "pqbox",
+        "pwa",
+        "vault",
+        "vite",
+        "zero-knowledge",
+        "zxing"
       ],
       "created": "2026-01",
       "pushed": "2026-12",
@@ -4743,7 +5348,9 @@
         "language-learning",
         "multilingual",
         "pqbox",
-        "rust"
+        "rust",
+        "sqlite",
+        "tauri"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -4795,7 +5402,13 @@
         "instagram-reels",
         "local-first",
         "remotion",
-        "rss"
+        "rss",
+        "short-form-video",
+        "social-media",
+        "tiktok",
+        "typescript",
+        "video-generation",
+        "youtube-shorts"
       ],
       "created": "2026-06",
       "pushed": "2026-12",
@@ -4850,7 +5463,18 @@
         "generative-ai",
         "kling",
         "ltx-video",
-        "nextjs"
+        "nextjs",
+        "open-source",
+        "postgresql",
+        "pqbox",
+        "seedance",
+        "self-hosted",
+        "text-to-video",
+        "trpc",
+        "ugc",
+        "veo",
+        "video-generation",
+        "wan-video"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -4905,7 +5529,10 @@
         "npm-package",
         "package",
         "package-version",
-        "release-notes"
+        "release-notes",
+        "typescript",
+        "utility",
+        "version"
       ],
       "created": "2022-11",
       "pushed": "2026-12",
@@ -4960,7 +5587,12 @@
         "local-first",
         "no-backend",
         "offline-first",
-        "pqbox"
+        "pqbox",
+        "project-management",
+        "pwa",
+        "react",
+        "scrum",
+        "typescript"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -5015,7 +5647,15 @@
         "local-first",
         "metadata",
         "onnx",
-        "privacy"
+        "privacy",
+        "provenance",
+        "pwa",
+        "steganography",
+        "unicode",
+        "watermark",
+        "watermark-removal",
+        "watermark-remover",
+        "zero-width"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -5070,7 +5710,9 @@
         "pwa",
         "video-downloader",
         "webapp",
-        "webassembly"
+        "webassembly",
+        "youtube",
+        "yt-dlp"
       ],
       "created": "2026-09",
       "pushed": "2026-12",
@@ -5102,7 +5744,7 @@
     {
       "name": "swarmdeck",
       "url": "https://github.com/maxgfr/swarmdeck",
-      "home": "https://maxgfr.github.io/swarmdeck/",
+      "home": "https://swarmdeck.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -5125,7 +5767,10 @@
         "opfs",
         "peer-to-peer",
         "pwa",
-        "self-hosted"
+        "self-hosted",
+        "torrent",
+        "webapp",
+        "webtorrent"
       ],
       "created": "2026-09",
       "pushed": "2026-12",
@@ -5235,7 +5880,14 @@
         "github-pages",
         "html5-game",
         "monster-taming",
-        "pixel-art"
+        "pixel-art",
+        "procedural-generation",
+        "rpg",
+        "seeded-generation",
+        "turn-based-combat",
+        "typescript",
+        "vite",
+        "zero-dependencies"
       ],
       "created": "2026-08",
       "pushed": "2026-12",
@@ -5290,7 +5942,10 @@
         "offline",
         "party-game",
         "pwa",
-        "two-player"
+        "two-player",
+        "typescript",
+        "vite",
+        "webrtc"
       ],
       "created": "2026-10",
       "pushed": "2026-12",
@@ -5345,7 +6000,9 @@
         "investing",
         "piotroski",
         "self-hosted",
-        "stock-screener"
+        "stock-screener",
+        "stocks",
+        "value-investing"
       ],
       "created": "2026-07",
       "pushed": "2026-12",
@@ -5400,7 +6057,14 @@
         "binance-history",
         "cryptocurrency",
         "data",
-        "historical-data"
+        "historical-data",
+        "history",
+        "javascript",
+        "kline",
+        "node",
+        "nodejs",
+        "trading",
+        "typescript"
       ],
       "created": "2022-03",
       "pushed": "2026-12",
@@ -5452,7 +6116,15 @@
         "cryptocurrency",
         "html-report",
         "json-strategy",
-        "macd"
+        "macd",
+        "nodejs",
+        "rsi",
+        "sharpe-ratio",
+        "strategy",
+        "technical-analysis",
+        "trading-bot",
+        "typescript",
+        "worker-pool"
       ],
       "created": "2026-03",
       "pushed": "2026-12",
@@ -5562,7 +6234,19 @@
         "llm",
         "local-llm",
         "lora",
-        "on-device-ai"
+        "on-device-ai",
+        "openai-compatible",
+        "quantization",
+        "qwen",
+        "react",
+        "rust",
+        "safetensors",
+        "slm",
+        "small-language-models",
+        "typescript",
+        "wasm",
+        "webassembly",
+        "webgpu"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -5617,7 +6301,19 @@
         "fips-203",
         "hybrid-encryption",
         "javascript",
-        "kyber"
+        "kyber",
+        "ml-dsa",
+        "ml-kem",
+        "npm",
+        "post-quantum",
+        "post-quantum-cryptography",
+        "pqbox",
+        "pypi",
+        "python",
+        "rust",
+        "slh-dsa",
+        "wasm",
+        "x-wing"
       ],
       "created": "2026-12",
       "pushed": "2026-12",
@@ -5672,7 +6368,14 @@
         "logistic-regression",
         "machine-learning",
         "neural-network",
-        "ols"
+        "ols",
+        "regression",
+        "ridge-regression",
+        "rust",
+        "statistics",
+        "typescript",
+        "wasm",
+        "zero-dependencies"
       ],
       "created": "2026-04",
       "pushed": "2026-12",
@@ -5727,7 +6430,8 @@
         "pearson-coefficient",
         "pearson-correlation",
         "pearson-correlation-coefficient",
-        "similarities"
+        "similarities",
+        "typescript"
       ],
       "created": "2022-12",
       "pushed": "2026-12",
@@ -5891,7 +6595,8 @@
         "javascript",
         "mean",
         "nodejs",
-        "standard-deviation"
+        "standard-deviation",
+        "typescript"
       ],
       "created": "2022-12",
       "pushed": "2026-12",
@@ -6001,7 +6706,8 @@
         "react",
         "react-components",
         "react-hooks",
-        "typescript"
+        "typescript",
+        "useful-functions"
       ],
       "created": "2022-12",
       "pushed": "2026-12",
@@ -6217,7 +6923,8 @@
         "react-native",
         "react-native-async-storage",
         "storage",
-        "typescript"
+        "typescript",
+        "wrapper"
       ],
       "created": "2022-12",
       "pushed": "2026-12",
@@ -6272,7 +6979,12 @@
         "instagram",
         "instagram-private-api",
         "javascript",
-        "js"
+        "js",
+        "ts",
+        "typescript",
+        "unfollowed",
+        "unfollowers",
+        "who-unfollowed-me"
       ],
       "created": "2022-11",
       "pushed": "2026-12",
@@ -6327,7 +7039,8 @@
         "js",
         "library",
         "nodejs",
-        "sdk"
+        "sdk",
+        "typescript"
       ],
       "created": "2020-07",
       "pushed": "2026-12",
@@ -6371,7 +7084,7 @@
       "cat": 9,
       "dex": 117,
       "dexLabel": "117",
-      "stars": 1,
+      "stars": 2,
       "forks": 1,
       "language": "JavaScript",
       "topics": [
@@ -6382,7 +7095,19 @@
         "anthropic",
         "automation",
         "claude",
-        "code-review"
+        "code-review",
+        "codex",
+        "coding-agent",
+        "github-action",
+        "github-actions",
+        "harness",
+        "llm",
+        "mcp",
+        "openclaw",
+        "opencode",
+        "pi",
+        "skills",
+        "workflow"
       ],
       "created": "2026-11",
       "pushed": "2026-12",
@@ -6390,18 +7115,18 @@
       "poke": {
         "type1": "steel",
         "type2": "electric",
-        "hp": 160,
-        "level": 33,
-        "rarity": "common",
+        "hp": 170,
+        "level": 34,
+        "rarity": "uncommon",
         "weakness": "fire",
         "moves": [
           {
             "name": "github action",
-            "dmg": 20
+            "dmg": 30
           },
           {
             "name": "harness",
-            "dmg": 40
+            "dmg": 50
           }
         ],
         "sprite": [
@@ -6490,7 +7215,9 @@
         "key",
         "package-json",
         "update",
-        "update-json"
+        "update-json",
+        "value",
+        "workflow"
       ],
       "created": "2022-03",
       "pushed": "2026-12",
@@ -6599,7 +7326,8 @@
         "github",
         "github-actions",
         "github-api",
-        "multi-deployments"
+        "multi-deployments",
+        "typescript"
       ],
       "created": "2022-03",
       "pushed": "2026-12",
@@ -6654,7 +7382,8 @@
         "curated-list",
         "github",
         "github-stars",
-        "search"
+        "search",
+        "stars"
       ],
       "created": "2021-10",
       "pushed": "2026-12",

@@ -5,7 +5,7 @@ title = "Projets open source"
 noindex = true
 +++
 
-Mes 124 dépôts publics, totalisant 358 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 124 dépôts publics, totalisant 359 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 

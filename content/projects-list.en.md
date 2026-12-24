@@ -9,7 +9,7 @@ canonical = "/projects/"
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).
 
-**📦 124 public repos · ⭐ 358 stars**
+**📦 124 public repos · ⭐ 359 stars**
 
 ---
 
@@ -63,8 +63,8 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 ## 🛠️ CLIs & system tools
 
 - **[andro](https://github.com/maxgfr/andro)** — Run Android apps from the macOS terminal on a disposable emulator (Rust).
-- **[brutifi](https://github.com/maxgfr/brutifi)** — WiFi security testing tool in Rust, for learning and authorized audits.
-- **[rshc](https://github.com/maxgfr/rshc)** — Rust rewrite of SHC: compiles shell scripts into encrypted binaries.
+- **[brutifi](https://github.com/maxgfr/brutifi)** — WiFi security testing tool in Rust, for learning and authorized audits. · [demo](https://brutifi.maxgfr.fr/)
+- **[rshc](https://github.com/maxgfr/rshc)** — Rust rewrite of SHC: compiles shell scripts into encrypted binaries. · [demo](https://rshc.maxgfr.fr/)
 - **[subtool](https://github.com/maxgfr/subtool)** — All-in-one subtitle CLI: download, translate, convert, sync and more.
 - **[snatch](https://github.com/maxgfr/snatch)** — Video downloader: yt-dlp first, browser extraction for stubborn sites.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Bash script that watches APIs and websites and notifies you on changes.
@@ -101,7 +101,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[nubes](https://github.com/maxgfr/nubes)** — Your own cloud in a GitHub repo: drop files anywhere, sync folders. · [demo](https://maxgfr.github.io/nubes/)
 - **[stepcast](https://github.com/maxgfr/stepcast)** — Record your screen and AI turns it into an interactive demo. · [demo](https://stepcast.maxgfr.fr/)
 - **[takeone](https://github.com/maxgfr/takeone)** — Record and edit videos by editing the text, Loom-style, in the browser. · [demo](https://takeone.maxgfr.fr/)
-- **[toolbelt](https://github.com/maxgfr/toolbelt)** — 100+ small tools in the browser, for devs and everyday life. · [demo](https://maxgfr.github.io/toolbelt/)
+- **[toolbelt](https://github.com/maxgfr/toolbelt)** — 100+ small tools in the browser, for devs and everyday life. · [demo](https://toolbelt.maxgfr.fr/)
 - **[calorie-ai-tracker](https://github.com/maxgfr/calorie-ai-tracker)** — AI calorie tracker: describe, snap or say a meal and get calories and macros. No account. · [demo](https://calorie-ai-tracker.maxgfr.fr/)
 - **[goodscan](https://github.com/maxgfr/goodscan)** — Open, sourced food and cosmetics scanner, Yuka-style: scan a barcode, get a score you can check. · [demo](https://goodscan.maxgfr.fr/)
 - **[medoc-ai](https://github.com/maxgfr/medoc-ai)** — Scan a medicine box and read its official leaflet, even offline, with optional AI. · [demo](https://medoc-ai.maxgfr.fr/)
@@ -113,7 +113,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[aparte](https://github.com/maxgfr/aparte)** — Private, encrypted AI chat in the browser, with your keys or local models. · [demo](https://aparte.maxgfr.fr/)
 - **[slotmatch](https://github.com/maxgfr/slotmatch)** — Find a meeting slot across people and time zones. · [demo](https://slotmatch.maxgfr.fr/)
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [demo](https://pdfvault.maxgfr.fr/)
-- **[pixvault](https://github.com/maxgfr/pixvault)** — Photo toolbox that never uploads your photos, with on-device AI. · [demo](https://maxgfr.github.io/pixvault/)
+- **[pixvault](https://github.com/maxgfr/pixvault)** — Photo toolbox that never uploads your photos, with on-device AI. · [demo](https://pixvault.maxgfr.fr/)
 - **[verbatim](https://github.com/maxgfr/verbatim)** — Transcribe and edit audio and video in the browser, nothing uploaded. · [demo](https://verbatim.maxgfr.fr/)
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Encrypted Word, Excel and PowerPoint editor in the browser. · [demo](https://maxgfr.github.io/sealoffice)
 - **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Analyze CSV files with AI, in the browser. · [demo](https://csv-ai-analyzer.maxgfr.fr/)
@@ -128,7 +128,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[kanbo](https://github.com/maxgfr/kanbo)** — Local-first kanban, sprints and roadmap, with a git repo as backend. · [demo](https://kanbo.maxgfr.fr/)
 - **[unmark](https://github.com/maxgfr/unmark)** — Removes watermarks from text and images, in the browser. · [demo](https://maxgfr.github.io/unmark/)
 - **[siphon](https://github.com/maxgfr/siphon)** — Video downloader in the browser: paste a link, get the file. · [demo](https://siphon.maxgfr.fr/)
-- **[swarmdeck](https://github.com/maxgfr/swarmdeck)** — Download and share torrents from a web page, on phone or desktop. · [demo](https://maxgfr.github.io/swarmdeck/)
+- **[swarmdeck](https://github.com/maxgfr/swarmdeck)** — Download and share torrents from a web page, on phone or desktop. · [demo](https://swarmdeck.maxgfr.fr/)
 
 ---
 
