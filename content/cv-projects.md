@@ -5,7 +5,7 @@ title = "Projets open source"
 noindex = true
 +++
 
-Mes 124 dépôts publics, totalisant 359 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 124 dépôts publics, totalisant 360 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -73,12 +73,12 @@ Mes 124 dépôts publics, totalisant 359 étoiles — [github.com/maxgfr](https:
 - **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Trouve les versions d'un paquet npm avec leurs notes de version.
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Moteur de tournois pour tout sport : brackets, ligues, poules, Elo. Dans le…
 - **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)** — Appli hors ligne et chiffrée pour tes cartes de fidélité.
+- **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Calculateur de rentabilité locative.
 - **[calorie-ai-tracker](https://github.com/maxgfr/calorie-ai-tracker)** — Suivi de calories par IA : décris, photographie ou dicte un repas, et obtiens…
 - **[cursus](https://github.com/maxgfr/cursus)** — Appli de révision : explications IA depuis tes sources, flashcards et quiz.
 - **[hush](https://github.com/maxgfr/hush)** — Messagerie et partage de fichiers chiffrés post-quantiques, sans compte.
 - **[kanbo](https://github.com/maxgfr/kanbo)** — Kanban, sprints et roadmap local-first, avec un dépôt git comme backend.
 - **[medoc-ai](https://github.com/maxgfr/medoc-ai)** — Scanne une boîte de médicament et lis sa notice officielle, même hors ligne…
-- **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Calculateur de rentabilité locative.
 - **[regie](https://github.com/maxgfr/regie)** — Regarde plusieurs streams à la fois (Twitch, YouTube, Kick…), sans compte.
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Éditeur Word, Excel et PowerPoint chiffré dans le navigateur.
 - **[siphon](https://github.com/maxgfr/siphon)** — Téléchargeur de vidéos dans le navigateur : colle un lien, récupère le…

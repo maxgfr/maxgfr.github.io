@@ -9,7 +9,7 @@ canonical = "/projects/"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 124 dépôts publics · ⭐ 359 étoiles**
+**📦 124 dépôts publics · ⭐ 360 étoiles**
 
 ---
 
@@ -115,7 +115,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — Boîte à outils PDF qui n'envoie jamais tes fichiers : compresser, fusionner, signer, OCR… · [démo](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Boîte à outils photo qui n'envoie jamais tes photos, avec IA sur l'appareil. · [démo](https://pixvault.maxgfr.fr/)
 - **[verbatim](https://github.com/maxgfr/verbatim)** — Transcris et monte audio et vidéo dans le navigateur, sans rien envoyer. · [démo](https://verbatim.maxgfr.fr/)
-- **[sealoffice](https://github.com/maxgfr/sealoffice)** — Éditeur Word, Excel et PowerPoint chiffré dans le navigateur. · [démo](https://maxgfr.github.io/sealoffice)
+- **[sealoffice](https://github.com/maxgfr/sealoffice)** — Éditeur Word, Excel et PowerPoint chiffré dans le navigateur. · [démo](https://sealoffice.maxgfr.fr/)
 - **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Analyse des fichiers CSV par IA, dans le navigateur. · [démo](https://csv-ai-analyzer.maxgfr.fr/)
 - **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)** — Visualise et analyse un schéma de base de données depuis du SQL, dans le navigateur. · [démo](https://db-schema-viewer.maxgfr.fr/)
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Calculateur de rentabilité locative. · [démo](https://real-estate-calculator.maxgfr.fr/)

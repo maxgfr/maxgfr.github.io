@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 124,
-    "stars": 359
+    "stars": 360
   },
   "languages": [
     {
@@ -4965,7 +4965,7 @@
     {
       "name": "sealoffice",
       "url": "https://github.com/maxgfr/sealoffice",
-      "home": "https://maxgfr.github.io/sealoffice",
+      "home": "https://sealoffice.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -5037,7 +5037,7 @@
       "dex": 82,
       "dexLabel": "082",
       "stars": 87,
-      "forks": 10,
+      "forks": 11,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -5155,7 +5155,7 @@
       "cat": 4,
       "dex": 84,
       "dexLabel": "084",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "TypeScript",
       "topics": [
@@ -5181,18 +5181,18 @@
       "poke": {
         "type1": "fairy",
         "type2": "water",
-        "hp": 110,
-        "level": 58,
-        "rarity": "common",
+        "hp": 120,
+        "level": 59,
+        "rarity": "uncommon",
         "weakness": "steel",
         "moves": [
           {
             "name": "apartments",
-            "dmg": 20
+            "dmg": 30
           },
           {
             "name": "calculation",
-            "dmg": 60
+            "dmg": 70
           }
         ],
         "sprite": [

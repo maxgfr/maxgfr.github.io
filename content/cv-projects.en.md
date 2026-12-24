@@ -5,7 +5,7 @@ title = "Open-source projects"
 noindex = true
 +++
 
-My 124 public repositories, totalling 359 stars — [github.com/maxgfr](https://github.com/maxgfr).
+My 124 public repositories, totalling 360 stars — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Agent skills
 
@@ -73,12 +73,12 @@ My 124 public repositories, totalling 359 stars — [github.com/maxgfr](https://
 - **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Find npm package versions with their release notes.
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Tournament engine for any sport: brackets, leagues, groups, Elo. In the…
 - **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)** — Offline app for your loyalty cards, encrypted.
+- **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Rental property ROI calculator.
 - **[calorie-ai-tracker](https://github.com/maxgfr/calorie-ai-tracker)** — AI calorie tracker: describe, snap or say a meal and get calories and macros…
 - **[cursus](https://github.com/maxgfr/cursus)** — Study app: AI explanations from your sources, flashcards and quizzes.
 - **[hush](https://github.com/maxgfr/hush)** — Post-quantum encrypted messaging and file sharing, no account.
 - **[kanbo](https://github.com/maxgfr/kanbo)** — Local-first kanban, sprints and roadmap, with a git repo as backend.
 - **[medoc-ai](https://github.com/maxgfr/medoc-ai)** — Scan a medicine box and read its official leaflet, even offline, with…
-- **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Rental property ROI calculator.
 - **[regie](https://github.com/maxgfr/regie)** — Watch several streams at once (Twitch, YouTube, Kick…), no account.
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Encrypted Word, Excel and PowerPoint editor in the browser.
 - **[siphon](https://github.com/maxgfr/siphon)** — Video downloader in the browser: paste a link, get the file.

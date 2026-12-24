@@ -9,7 +9,7 @@ canonical = "/projects/"
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).
 
-**📦 124 public repos · ⭐ 359 stars**
+**📦 124 public repos · ⭐ 360 stars**
 
 ---
 
@@ -115,7 +115,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [demo](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Photo toolbox that never uploads your photos, with on-device AI. · [demo](https://pixvault.maxgfr.fr/)
 - **[verbatim](https://github.com/maxgfr/verbatim)** — Transcribe and edit audio and video in the browser, nothing uploaded. · [demo](https://verbatim.maxgfr.fr/)
-- **[sealoffice](https://github.com/maxgfr/sealoffice)** — Encrypted Word, Excel and PowerPoint editor in the browser. · [demo](https://maxgfr.github.io/sealoffice)
+- **[sealoffice](https://github.com/maxgfr/sealoffice)** — Encrypted Word, Excel and PowerPoint editor in the browser. · [demo](https://sealoffice.maxgfr.fr/)
 - **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Analyze CSV files with AI, in the browser. · [demo](https://csv-ai-analyzer.maxgfr.fr/)
 - **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)** — Visualize and analyze a database schema from SQL, in the browser. · [demo](https://db-schema-viewer.maxgfr.fr/)
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Rental property ROI calculator. · [demo](https://real-estate-calculator.maxgfr.fr/)
