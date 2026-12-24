@@ -387,7 +387,7 @@ const MARKINGS = [
   { cells: [[5, 3], [4, 4]], shade: 3 }, // cheek slash
 ];
 
-// A 10×10 creature. Returns one SVG path per shade (1..3 = the type's
+// A 12×12 creature. Returns one SVG path per shade (1..3 = the type's
 // light/base/dark) so the template emits three <path>s and CSS owns the colours.
 function spritePaths(name) {
   const half = SPRITE / 2;

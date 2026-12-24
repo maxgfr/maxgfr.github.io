@@ -32,10 +32,10 @@
 
         <div class="dex-panel">
             {# The sprite is drawn from three run-length-encoded paths in the data,
-               one per shade. crispEdges keeps a 10×10 grid looking like pixel art
+               one per shade. crispEdges keeps a 12×12 grid looking like pixel art
                instead of a blurred smudge when it scales up. #}
             <div class="dex-art">
-                <svg class="dex-sprite" viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges">
+                <svg class="dex-sprite" viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges">
                     {% for pv_path in pv_poke.sprite %}
                     {% if pv_path %}<path class="dex-px dex-px{{ loop.index }}" d="{{ pv_path }}"/>{% endif %}
                     {% endfor %}

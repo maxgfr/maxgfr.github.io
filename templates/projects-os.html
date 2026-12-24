@@ -193,7 +193,7 @@
                     data-type="{{ repo.poke.type1 }}">
                     <a class="os-app-link" href="{{ repo.home | default(value=repo.url) }}" target="_blank" rel="noopener external">
                         <span class="os-tile" aria-hidden="true">
-                            <svg class="os-sprite" viewBox="0 0 10 10" shape-rendering="crispEdges">
+                            <svg class="os-sprite" viewBox="0 0 12 12" shape-rendering="crispEdges">
                                 {% for pv_path in repo.poke.sprite %}
                                 {% if pv_path %}<path class="os-px{{ loop.index }}" d="{{ pv_path }}"/>{% endif %}
                                 {% endfor %}
