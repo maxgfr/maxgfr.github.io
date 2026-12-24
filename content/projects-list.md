@@ -73,7 +73,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost dans le terminal : tout marquer comme lu, nettoyer, envoyer et exporter.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.
 - **[manga-anim](https://github.com/maxgfr/manga-anim)** — Transforme des planches de manga en vidéos narrées, en local sur Apple Silicon (Rust). · [démo](https://manga-anim.maxgfr.fr/)
-- **[otpx](https://github.com/maxgfr/otpx)** — Tes codes 2FA dans le terminal et le navigateur, chiffrés et synchronisés (Rust). · [démo](https://maxgfr.github.io/otpx/)
+- **[otpx](https://github.com/maxgfr/otpx)** — Tes codes 2FA dans le terminal et le navigateur, chiffrés et synchronisés (Rust). · [démo](https://otpx.maxgfr.fr/)
 - **[ratio-master](https://github.com/maxgfr/ratio-master)** — Outil de ratio torrent qui dialogue avec les trackers BitTorrent.
 - **[unsleep](https://github.com/maxgfr/unsleep)** — Petit exécutable qui empêche la mise en veille. · [npm](https://www.npmjs.com/package/unsleep)
 - **[leboncoin-cdp](https://github.com/maxgfr/leboncoin-cdp)** — Publie et gère tes annonces Leboncoin depuis du markdown, sans détection de bot.
@@ -94,8 +94,8 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[ephemeral](https://github.com/maxgfr/ephemeral)** — Réactions, sondages et questions en direct en WebRTC, sans backend. · [démo](https://ephemeral.maxgfr.fr/)
 - **[murmur](https://github.com/maxgfr/murmur)** — Bulle de chat IA qui répond à partir des pages de ton site. Une balise script. · [démo](https://murmur.maxgfr.fr/)
 - **[notabot](https://github.com/maxgfr/notabot)** — Détection de bots open source et transparente, sans backend. · [démo](https://notabot.maxgfr.fr/)
-- **[veil](https://github.com/maxgfr/veil)** — Salles privées P2P pour chat, fichiers et appels, chiffrées de bout en bout. · [démo](https://maxgfr.github.io/veil/)
-- **[hush](https://github.com/maxgfr/hush)** — Messagerie et partage de fichiers chiffrés post-quantiques, sans compte. · [démo](https://maxgfr.github.io/hush/)
+- **[veil](https://github.com/maxgfr/veil)** — Salles privées P2P pour chat, fichiers et appels, chiffrées de bout en bout. · [démo](https://veil.maxgfr.fr/)
+- **[hush](https://github.com/maxgfr/hush)** — Messagerie et partage de fichiers chiffrés post-quantiques, sans compte. · [démo](https://hush.maxgfr.fr/)
 - **[agora](https://github.com/maxgfr/agora)** — Sondages anonymes et chiffrés : une personne, une voix. Sans serveur. · [démo](https://agora.maxgfr.fr/)
 - **[obscura](https://github.com/maxgfr/obscura)** — Studio d'enregistrement privé dans le navigateur, à la OBS. · [démo](https://maxgfr.github.io/obscura/)
 - **[nubes](https://github.com/maxgfr/nubes)** — Ton cloud perso dans un dépôt GitHub : glisse tes fichiers, synchronise tes dossiers. · [démo](https://maxgfr.github.io/nubes/)
@@ -110,7 +110,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[sealbin](https://github.com/maxgfr/sealbin)** — Pastebin chiffré dans le navigateur, sans compte. · [démo](https://sealbin.maxgfr.fr/)
 - **[cursus](https://github.com/maxgfr/cursus)** — Appli de révision : explications IA depuis tes sources, flashcards et quiz. · [démo](https://maxgfr.github.io/cursus/)
 - **[amphi](https://github.com/maxgfr/amphi)** — Transforme tes cours en résumés, quiz et flashcards avec l'IA. · [démo](https://amphi.maxgfr.fr/)
-- **[aparte](https://github.com/maxgfr/aparte)** — Chat IA privé et chiffré dans le navigateur, avec tes clés ou des modèles locaux. · [démo](https://maxgfr.github.io/aparte/)
+- **[aparte](https://github.com/maxgfr/aparte)** — Chat IA privé et chiffré dans le navigateur, avec tes clés ou des modèles locaux. · [démo](https://aparte.maxgfr.fr/)
 - **[slotmatch](https://github.com/maxgfr/slotmatch)** — Trouve un créneau commun entre plusieurs personnes et fuseaux. · [démo](https://slotmatch.maxgfr.fr/)
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — Boîte à outils PDF qui n'envoie jamais tes fichiers : compresser, fusionner, signer, OCR… · [démo](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Boîte à outils photo qui n'envoie jamais tes photos, avec IA sur l'appareil. · [démo](https://maxgfr.github.io/pixvault/)

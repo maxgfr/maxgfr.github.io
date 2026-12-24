@@ -73,7 +73,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost from the terminal: mark all as read, clean up, send and export.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Makes scanned PDFs and photos searchable and copyable with local OCR.
 - **[manga-anim](https://github.com/maxgfr/manga-anim)** — Turns manga pages into narrated videos, locally on Apple Silicon (Rust). · [demo](https://manga-anim.maxgfr.fr/)
-- **[otpx](https://github.com/maxgfr/otpx)** — Your 2FA codes in the terminal and the browser, encrypted and synced (Rust). · [demo](https://maxgfr.github.io/otpx/)
+- **[otpx](https://github.com/maxgfr/otpx)** — Your 2FA codes in the terminal and the browser, encrypted and synced (Rust). · [demo](https://otpx.maxgfr.fr/)
 - **[ratio-master](https://github.com/maxgfr/ratio-master)** — Torrent ratio tool that talks to BitTorrent trackers.
 - **[unsleep](https://github.com/maxgfr/unsleep)** — Tiny executable that keeps the machine awake. · [npm](https://www.npmjs.com/package/unsleep)
 - **[leboncoin-cdp](https://github.com/maxgfr/leboncoin-cdp)** — Publish and manage your Leboncoin listings from markdown, without bot detection.
@@ -94,8 +94,8 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[ephemeral](https://github.com/maxgfr/ephemeral)** — Live reactions, polls and Q&A over WebRTC, with no backend. · [demo](https://ephemeral.maxgfr.fr/)
 - **[murmur](https://github.com/maxgfr/murmur)** — AI chat bubble that answers from your site's own pages. One script tag. · [demo](https://murmur.maxgfr.fr/)
 - **[notabot](https://github.com/maxgfr/notabot)** — Open source, transparent bot detection with no backend. · [demo](https://notabot.maxgfr.fr/)
-- **[veil](https://github.com/maxgfr/veil)** — Private P2P rooms for chat, files and calls, end-to-end encrypted. · [demo](https://maxgfr.github.io/veil/)
-- **[hush](https://github.com/maxgfr/hush)** — Post-quantum encrypted messaging and file sharing, no account. · [demo](https://maxgfr.github.io/hush/)
+- **[veil](https://github.com/maxgfr/veil)** — Private P2P rooms for chat, files and calls, end-to-end encrypted. · [demo](https://veil.maxgfr.fr/)
+- **[hush](https://github.com/maxgfr/hush)** — Post-quantum encrypted messaging and file sharing, no account. · [demo](https://hush.maxgfr.fr/)
 - **[agora](https://github.com/maxgfr/agora)** — Anonymous, encrypted polls: one person, one vote. No server. · [demo](https://agora.maxgfr.fr/)
 - **[obscura](https://github.com/maxgfr/obscura)** — Private recording studio in the browser, OBS-style. · [demo](https://maxgfr.github.io/obscura/)
 - **[nubes](https://github.com/maxgfr/nubes)** — Your own cloud in a GitHub repo: drop files anywhere, sync folders. · [demo](https://maxgfr.github.io/nubes/)
@@ -110,7 +110,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[sealbin](https://github.com/maxgfr/sealbin)** — Encrypted pastebin in the browser, no account. · [demo](https://sealbin.maxgfr.fr/)
 - **[cursus](https://github.com/maxgfr/cursus)** — Study app: AI explanations from your sources, flashcards and quizzes. · [demo](https://maxgfr.github.io/cursus/)
 - **[amphi](https://github.com/maxgfr/amphi)** — Turn your lectures into summaries, quizzes and flashcards with AI. · [demo](https://amphi.maxgfr.fr/)
-- **[aparte](https://github.com/maxgfr/aparte)** — Private, encrypted AI chat in the browser, with your keys or local models. · [demo](https://maxgfr.github.io/aparte/)
+- **[aparte](https://github.com/maxgfr/aparte)** — Private, encrypted AI chat in the browser, with your keys or local models. · [demo](https://aparte.maxgfr.fr/)
 - **[slotmatch](https://github.com/maxgfr/slotmatch)** — Find a meeting slot across people and time zones. · [demo](https://slotmatch.maxgfr.fr/)
 - **[pdfvault](https://github.com/maxgfr/pdfvault)** — PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [demo](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Photo toolbox that never uploads your photos, with on-device AI. · [demo](https://maxgfr.github.io/pixvault/)

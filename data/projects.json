@@ -2365,7 +2365,7 @@
     {
       "name": "otpx",
       "url": "https://github.com/maxgfr/otpx",
-      "home": "https://maxgfr.github.io/otpx/",
+      "home": "https://otpx.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -2977,7 +2977,7 @@
       "dex": 55,
       "dexLabel": "055",
       "stars": 3,
-      "forks": 0,
+      "forks": 1,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -2995,8 +2995,8 @@
       "poke": {
         "type1": "fighting",
         "type2": "water",
-        "hp": 170,
-        "level": 35,
+        "hp": 180,
+        "level": 37,
         "rarity": "uncommon",
         "weakness": "psychic",
         "moves": [
@@ -3239,7 +3239,7 @@
     {
       "name": "veil",
       "url": "https://github.com/maxgfr/veil",
-      "home": "https://maxgfr.github.io/veil/",
+      "home": "https://veil.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -3293,7 +3293,7 @@
     {
       "name": "hush",
       "url": "https://github.com/maxgfr/hush",
-      "home": "https://maxgfr.github.io/hush/",
+      "home": "https://hush.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -4118,7 +4118,7 @@
     {
       "name": "aparte",
       "url": "https://github.com/maxgfr/aparte",
-      "home": "https://maxgfr.github.io/aparte/",
+      "home": "https://aparte.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
