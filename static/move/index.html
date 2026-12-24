@@ -60,6 +60,30 @@ function tied(value, seen = new Set()) {
   return Object.values(value).some((entry) => tied(entry, seen));
 }
 
+/**
+ * The same value, the bytes of its Blobs read. Safari keeps a Blob that goes from one database to another
+ * as a link to the first one: it would be empty once that one is deleted.
+ */
+async function fresh(value, seen = new Set()) {
+  if (value === null || typeof value !== "object" || seen.has(value)) return value;
+  if (value instanceof Blob) {
+    const bytes = await value.arrayBuffer().catch(() => null);
+    if (!bytes) return value; // It was already lost where it is.
+    const { type, name, lastModified } = value;
+    return value instanceof File ? new File([bytes], name, { type, lastModified }) : new Blob([bytes], { type });
+  }
+  seen.add(value);
+  if (value instanceof Map) for (const [key, v] of [...value]) value.set(key, await fresh(v, seen));
+  else if (value instanceof Set) {
+    const all = [...value];
+    value.clear();
+    for (const v of all) value.add(await fresh(v, seen));
+  } else if (Array.isArray(value) || Object.getPrototypeOf(value) === Object.prototype) {
+    for (const key of Object.keys(value)) value[key] = await fresh(value[key], seen);
+  }
+  return value;
+}
+
 let skipped = 0;
 const BATCH = 50;
 async function sendDatabase({ name }) {
@@ -84,7 +108,7 @@ async function sendDatabase({ name }) {
         if (keys.length === 0) break;
         const sent = values.map((value) => !tied(value));
         const kept = (list) => list.filter((_, i) => sent[i]);
-        await send("records", { store, keys: kept(keys), values: kept(values) });
+        await send("records", { store, keys: kept(keys), values: await fresh(kept(values)) });
         count += kept(keys).length;
         skipped += keys.length - kept(keys).length;
         range = IDBKeyRange.lowerBound(keys.at(-1), true);
