@@ -258,6 +258,10 @@ async function main() {
         throw new Error(`${out} is not a PDF — the page probably failed to load.`);
       }
       const pages = pageCount(out);
+      // Chrome killed for lingering may have been in the middle of writing.
+      if (!pages || !readFileSync(out).subarray(-1024).includes('%%EOF')) {
+        throw new Error(`${out} is cut short: Chrome was stopped before the end of it.`);
+      }
       results.push({ name, out, pages, bytes: statSync(out).size, maxPages });
       console.log(`ok — ${pages ?? '?'} page(s)`);
     }
