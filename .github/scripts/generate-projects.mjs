@@ -706,9 +706,8 @@ function buildData(repos, now) {
         stars: repo.stargazers_count,
         forks: repo.forks_count,
         language: repo.language || null,
-        // Capped at 8: the views show at most four, and the full ~16 would triple
-        // this file for nothing.
-        topics: (repo.topics || []).slice(0, 8),
+        // All of them: the cards show four, but every view searches them.
+        topics: repo.topics || [],
         created: ym(repo.created_at),
         pushed: ym(repo.pushed_at),
         license: (repo.license && repo.license.spdx_id !== 'NOASSERTION' && repo.license.spdx_id) || null,
