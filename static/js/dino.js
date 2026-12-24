@@ -281,6 +281,8 @@
 
     function gameOver() {
         state.isGameOver = true;
+        // Another tab may have set a higher one since this page was opened.
+        state.highScore = Math.max(state.highScore, readHighScore());
         if (state.score > state.highScore) {
             state.highScore = state.score;
             try {
