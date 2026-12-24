@@ -105,10 +105,14 @@ function linkKey(url) {
   return 'site';
 }
 
+// Zola reads every page as a Tera template: a description that holds {{, {% or {# would
+// be run, or stop the build. Written as a Tera string, it comes out as it is.
+const literal = (text) => text.replace(/\{[{%#]/g, (open) => `{{ "${open}" }}`);
+
 function bullet(repo, lang) {
   const d = (CONFIG.descriptions || {})[repo.name];
   const desc = (d && d[lang]) || repo.description || (lang === 'fr' ? 'Sans description.' : 'No description.');
-  let line = `- **[${repo.name}](${repo.html_url})** — ${desc.trim()}`;
+  let line = `- **[${repo.name}](${repo.html_url})** — ${literal(desc.trim())}`;
   const hp = (repo.homepage || '').trim();
   if (hp) line += ` · [${T[lang].labels[linkKey(hp)]}](${hp})`;
   return line;
@@ -181,7 +185,7 @@ function cvBullet(repo, lang) {
   const d = (CONFIG.descriptions || {})[repo.name];
   const desc = (d && d[lang]) || repo.description || '';
   const line = `- **[${repo.name}](${repo.html_url})**`;
-  return desc ? `${line} — ${clamp(desc)}` : line;
+  return desc ? `${line} — ${literal(clamp(desc))}` : line;
 }
 
 // The CV lists the whole catalogue: every public repo, grouped by theme in
