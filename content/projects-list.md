@@ -64,7 +64,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 - **[andro](https://github.com/maxgfr/andro)** — Lance des applis Android depuis le terminal macOS sur un émulateur jetable (Rust).
 - **[brutifi](https://github.com/maxgfr/brutifi)** — Outil de test de sécurité WiFi en Rust, pour l'apprentissage et les audits autorisés. · [démo](https://brutifi.maxgfr.fr/)
-- **[rshc](https://github.com/maxgfr/rshc)** — Réécriture en Rust de SHC : compile des scripts shell en binaires chiffrés. · [démo](http://rshc.maxgfr.fr/)
+- **[rshc](https://github.com/maxgfr/rshc)** — Réécriture en Rust de SHC : compile des scripts shell en binaires chiffrés. · [démo](https://rshc.maxgfr.fr/)
 - **[subtool](https://github.com/maxgfr/subtool)** — CLI tout-en-un pour les sous-titres : télécharger, traduire, convertir, synchroniser et plus.
 - **[snatch](https://github.com/maxgfr/snatch)** — Téléchargeur de vidéos : yt-dlp d'abord, extraction navigateur pour les sites récalcitrants.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Script Bash qui surveille API et sites web et prévient en cas de changement.
