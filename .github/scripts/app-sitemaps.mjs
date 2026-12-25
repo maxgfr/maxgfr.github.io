@@ -8,7 +8,8 @@
 //
 // The apps and their addresses come from data/projects.json, rebuilt every day. An app
 // joins the index when its homepage becomes https://<app>.maxgfr.fr/: each of those
-// publishes a sitemap.xml at its root.
+// publishes a sitemap.xml at its root, except the ones named below. A homepage in http://
+// has no certificate yet: its https:// address does not answer.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,8 +21,8 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const { repos } = JSON.parse(readFileSync(join(root, 'data', 'projects.json'), 'utf8'));
 const hosts = new Set();
 for (const { home } of repos) {
-  const host = home && URL.canParse(home) ? new URL(home).hostname : '';
-  if (host.endsWith('.maxgfr.fr')) hosts.add(host);
+  const { protocol, hostname } = home && URL.canParse(home) ? new URL(home) : {};
+  if (protocol === 'https:' && hostname.endsWith('.maxgfr.fr')) hosts.add(hostname);
 }
 if (!hosts.size) throw new Error('No app on a subdomain in data/projects.json: refusing to publish an empty index.');
 
@@ -29,11 +30,12 @@ const site = 'https://maxgfr.fr';
 const sorted = [...hosts].sort();
 const write = (name, xml) => writeFileSync(join(resolve(out), name), `<?xml version="1.0" encoding="UTF-8"?>\n${xml}\n`);
 
-// The preview is /og.png, except for these.
-const previews = { ephemeral: 'site/og.png', troupe: 'social.png' };
+// The preview is /og.png, except for these; null is for an app that publishes none.
+const previews = { ephemeral: 'site/og.png', troupe: 'social.png', unmark: null };
 const pictures = sorted.map((host) => {
   const app = host.slice(0, -'.maxgfr.fr'.length);
-  const urls = [`https://${host}/${previews[app] ?? 'og.png'}`];
+  const preview = app in previews ? previews[app] : 'og.png';
+  const urls = preview ? [`https://${host}/${preview}`] : [];
   if (existsSync(join(root, 'static', 'apps', `${app}.webp`))) urls.push(`${site}/apps/${app}.webp`);
   const images = urls.map((url) => `<image:image><image:loc>${url}</image:loc></image:image>`);
   return `<url><loc>https://${host}/</loc>${images.join('')}</url>`;
@@ -45,7 +47,9 @@ ${pictures.join('\n')}
 </urlset>`,
 );
 
-const list = [`${site}/sitemap-images.xml`, ...sorted.map((host) => `https://${host}/sitemap.xml`)];
+const noSitemap = new Set(['unmark.maxgfr.fr']);
+const withSitemap = sorted.filter((host) => !noSitemap.has(host));
+const list = [`${site}/sitemap-images.xml`, ...withSitemap.map((host) => `https://${host}/sitemap.xml`)];
 write(
   'sitemap-apps.xml',
   `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
