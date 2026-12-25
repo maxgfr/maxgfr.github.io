@@ -10,7 +10,7 @@ seo_title = "Applications web gratuites et open source | Maxime Golfier"
 
 [[extra.groups]]
 title = "Vie privée et sécurité"
-apps = ["hush", "veil", "agora", "sealbin", "genpass", "otpx", "aparte", "loyalty-card-vault", "nubes", "nuee", "pqbox"]
+apps = ["hush", "veil", "agora", "sealbin", "genpass", "otpx", "aparte", "loyalty-card-vault", "nubes", "nuee", "pqbox", "unmark"]
 
 [[extra.groups]]
 title = "Documents, notes et organisation"
