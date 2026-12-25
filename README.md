@@ -175,7 +175,7 @@ The site is ready for GitHub Pages. The `public/` directory contains the built s
 
 ## License
 
-This project is open source and available under the [GPLv3 License](LICENSE).
+This project is open source and available under the [MIT license](LICENSE).
 
 ## Agent skill
 
