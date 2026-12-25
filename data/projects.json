@@ -1033,7 +1033,7 @@
       ],
       "created": "2026-06",
       "pushed": "2026-12",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "poke": {
         "type1": "dragon",
         "type2": "ice",
@@ -1089,7 +1089,7 @@
       ],
       "created": "2026-10",
       "pushed": "2026-12",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "poke": {
         "type1": "fairy",
         "type2": "fire",
@@ -2710,7 +2710,7 @@
       ],
       "created": "2026-11",
       "pushed": "2026-12",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "poke": {
         "type1": "fighting",
         "type2": "fire",
@@ -4567,7 +4567,7 @@
       ],
       "created": "2026-10",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "electric",
         "type2": "water",
@@ -4751,7 +4751,7 @@
       ],
       "created": "2026-10",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "rock",
         "type2": "water",
@@ -5177,7 +5177,7 @@
       ],
       "created": "2022-05",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "fairy",
         "type2": "water",
@@ -5412,7 +5412,7 @@
       ],
       "created": "2026-06",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "ghost",
         "type2": "water",
@@ -5829,7 +5829,7 @@
       ],
       "created": "2026-11",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "bug",
         "type2": "water",
@@ -6128,7 +6128,7 @@
       ],
       "created": "2026-03",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "dark",
         "type2": "water",
@@ -7387,7 +7387,7 @@
       ],
       "created": "2021-10",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "psychic",
         "type2": "electric",
@@ -7437,7 +7437,7 @@
       ],
       "created": "2025-12",
       "pushed": "2026-12",
-      "license": null,
+      "license": "MIT",
       "poke": {
         "type1": "ghost",
         "type2": "poison",
