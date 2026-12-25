@@ -63,7 +63,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 ## 🛠️ CLIs & system tools
 
 - **[andro](https://github.com/maxgfr/andro)** — Run Android apps from the macOS terminal on a disposable emulator (Rust).
-- **[brutifi](https://github.com/maxgfr/brutifi)** — WiFi security testing tool in Rust, for learning and authorized audits. · [demo](http://brutifi.maxgfr.fr/)
+- **[brutifi](https://github.com/maxgfr/brutifi)** — WiFi security testing tool in Rust, for learning and authorized audits. · [demo](https://brutifi.maxgfr.fr/)
 - **[rshc](https://github.com/maxgfr/rshc)** — Rust rewrite of SHC: compiles shell scripts into encrypted binaries. · [demo](http://rshc.maxgfr.fr/)
 - **[subtool](https://github.com/maxgfr/subtool)** — All-in-one subtitle CLI: download, translate, convert, sync and more.
 - **[snatch](https://github.com/maxgfr/snatch)** — Video downloader: yt-dlp first, browser extraction for stubborn sites.
