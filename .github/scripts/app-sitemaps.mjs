@@ -31,7 +31,7 @@ const sorted = [...hosts].sort();
 const write = (name, xml) => writeFileSync(join(resolve(out), name), `<?xml version="1.0" encoding="UTF-8"?>\n${xml}\n`);
 
 // The preview is /og.png, except for these; null is for an app that publishes none.
-const previews = { ephemeral: 'site/og.png', troupe: 'social.png', unmark: null };
+const previews = { brutifi: 'assets/og.png', ephemeral: 'site/og.png', rshc: 'assets/og.png', troupe: 'social.png', unmark: null };
 const pictures = sorted.map((host) => {
   const app = host.slice(0, -'.maxgfr.fr'.length);
   const preview = app in previews ? previews[app] : 'og.png';
