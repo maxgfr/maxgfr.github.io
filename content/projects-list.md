@@ -36,7 +36,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 
 - **[harn](https://github.com/maxgfr/harn)** — Un agent de code minimal en un petit binaire : un shell, un contexte éditable et un compteur pour le modèle, avec tes modèles, ton abonnement ChatGPT ou le CLI Claude (Rust). · [démo](https://harn.maxgfr.fr/)
 - **[feelc](https://github.com/maxgfr/feelc)** — Moteur de règles métier en Go : un LLM écrit les règles, le moteur les prouve et les exécute. · [démo](https://feelc.maxgfr.fr/)
-- **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://maxgfr.github.io/nuee/)
+- **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://nuee.maxgfr.fr/)
 - **[codeindex](https://github.com/maxgfr/codeindex)** — Indexeur de dépôt zéro-dépendance : symboles, imports et graphe de liens, en CLI et serveur MCP. · [démo](https://codeindex.maxgfr.fr/)
 - **[webindex](https://github.com/maxgfr/webindex)** — Transforme une URL, un document ou une vidéo en texte propre et citable, en CLI et serveur MCP.
 - **[conforme](https://github.com/maxgfr/conforme)** — Synchronise ta config d'IA de code entre Claude Code, Cursor et d'autres (Rust).
@@ -63,8 +63,8 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 ## 🛠️ CLIs & outils système
 
 - **[andro](https://github.com/maxgfr/andro)** — Lance des applis Android depuis le terminal macOS sur un émulateur jetable (Rust).
-- **[brutifi](https://github.com/maxgfr/brutifi)** — Outil de test de sécurité WiFi en Rust, pour l'apprentissage et les audits autorisés. · [démo](https://brutifi.maxgfr.fr/)
-- **[rshc](https://github.com/maxgfr/rshc)** — Réécriture en Rust de SHC : compile des scripts shell en binaires chiffrés. · [démo](https://rshc.maxgfr.fr/)
+- **[brutifi](https://github.com/maxgfr/brutifi)** — Outil de test de sécurité WiFi en Rust, pour l'apprentissage et les audits autorisés. · [démo](http://brutifi.maxgfr.fr/)
+- **[rshc](https://github.com/maxgfr/rshc)** — Réécriture en Rust de SHC : compile des scripts shell en binaires chiffrés. · [démo](http://rshc.maxgfr.fr/)
 - **[subtool](https://github.com/maxgfr/subtool)** — CLI tout-en-un pour les sous-titres : télécharger, traduire, convertir, synchroniser et plus.
 - **[snatch](https://github.com/maxgfr/snatch)** — Téléchargeur de vidéos : yt-dlp d'abord, extraction navigateur pour les sites récalcitrants.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Script Bash qui surveille API et sites web et prévient en cas de changement.
@@ -83,7 +83,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 ## 🌐 Applications web & PWA
 
 - **[today](https://github.com/maxgfr/today)** — Todolist du jour où les tâches non finies attendent ta décision. Privée, hors ligne. · [démo](https://today.maxgfr.fr/)
-- **[nook](https://github.com/maxgfr/nook)** — Notion chiffré et local-first dans le navigateur, sans aucune requête réseau. · [démo](https://maxgfr.github.io/nook/)
+- **[nook](https://github.com/maxgfr/nook)** — Notion chiffré et local-first dans le navigateur, sans aucune requête réseau. · [démo](https://nook.maxgfr.fr/)
 - **[basilico](https://github.com/maxgfr/basilico)** — Minuteur Pomodoro avec tâches et stats, en PWA et extension Chrome. Sans tracking. · [démo](https://basilico.maxgfr.fr/)
 - **[cadence](https://github.com/maxgfr/cadence)** — Carnet d'entraînement pour tout sport, sur téléphone. · [démo](https://cadence.maxgfr.fr/)
 - **[tick](https://github.com/maxgfr/tick)** — Minuteurs, chrono, intervalles, métronome et alarmes dans le navigateur. · [démo](https://tick.maxgfr.fr/)
@@ -97,8 +97,8 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[veil](https://github.com/maxgfr/veil)** — Salles privées P2P pour chat, fichiers et appels, chiffrées de bout en bout. · [démo](https://veil.maxgfr.fr/)
 - **[hush](https://github.com/maxgfr/hush)** — Messagerie et partage de fichiers chiffrés post-quantiques, sans compte. · [démo](https://hush.maxgfr.fr/)
 - **[agora](https://github.com/maxgfr/agora)** — Sondages anonymes et chiffrés : une personne, une voix. Sans serveur. · [démo](https://agora.maxgfr.fr/)
-- **[obscura](https://github.com/maxgfr/obscura)** — Studio d'enregistrement privé dans le navigateur, à la OBS. · [démo](https://maxgfr.github.io/obscura/)
-- **[nubes](https://github.com/maxgfr/nubes)** — Ton cloud perso dans un dépôt GitHub : glisse tes fichiers, synchronise tes dossiers. · [démo](https://maxgfr.github.io/nubes/)
+- **[obscura](https://github.com/maxgfr/obscura)** — Studio d'enregistrement privé dans le navigateur, à la OBS. · [démo](https://obscura.maxgfr.fr/)
+- **[nubes](https://github.com/maxgfr/nubes)** — Ton cloud perso dans un dépôt GitHub : glisse tes fichiers, synchronise tes dossiers. · [démo](https://nubes.maxgfr.fr/)
 - **[stepcast](https://github.com/maxgfr/stepcast)** — Enregistre ton écran et l'IA en fait une démo interactive. · [démo](https://stepcast.maxgfr.fr/)
 - **[takeone](https://github.com/maxgfr/takeone)** — Enregistre et monte tes vidéos en éditant le texte, à la Loom, dans le navigateur. · [démo](https://takeone.maxgfr.fr/)
 - **[toolbelt](https://github.com/maxgfr/toolbelt)** — Plus de 100 petits outils dans le navigateur, pour les devs et le quotidien. · [démo](https://toolbelt.maxgfr.fr/)
@@ -126,7 +126,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[troupe](https://github.com/maxgfr/troupe)** — Studio auto-hébergé de courtes vidéos IA. · [démo](https://troupe.maxgfr.fr/)
 - **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Trouve les versions d'un paquet npm avec leurs notes de version. · [démo](https://release-notes-finder.maxgfr.fr/)
 - **[kanbo](https://github.com/maxgfr/kanbo)** — Kanban, sprints et roadmap local-first, avec un dépôt git comme backend. · [démo](https://kanbo.maxgfr.fr/)
-- **[unmark](https://github.com/maxgfr/unmark)** — Retire les watermarks des textes et images, dans le navigateur. · [démo](https://maxgfr.github.io/unmark/)
+- **[unmark](https://github.com/maxgfr/unmark)** — Retire les watermarks des textes et images, dans le navigateur. · [démo](https://unmark.maxgfr.fr/)
 - **[siphon](https://github.com/maxgfr/siphon)** — Téléchargeur de vidéos dans le navigateur : colle un lien, récupère le fichier. · [démo](https://siphon.maxgfr.fr/)
 - **[swarmdeck](https://github.com/maxgfr/swarmdeck)** — Télécharge et partage des torrents depuis une page web, sur mobile ou ordinateur. · [démo](https://swarmdeck.maxgfr.fr/)
 
