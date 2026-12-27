@@ -13,18 +13,19 @@ seo_title = "Expérience : beta.gouv.fr, IBM, deux startups | Maxime Golfier"
 
 **2021-09 – Présent** | Freelance | Remote
 
-Code du travail numérique (code.travail.gouv.fr) : migration complète vers le DSFR, accessibilité RGAA portée à 100 %, simulateurs juridiques développés en TDD, intégration de LLM adossés à Légifrance.
+Code du travail numérique : migration complète vers le DSFR, accessibilité RGAA portée à 100 %, simulateurs juridiques en TDD, LLM adossés à Légifrance. Egapro : index d'égalité professionnelle des entreprises.
 
 - Conception et implémentation de fonctionnalités front-end et back-end en TypeScript et Next.js, en respectant les standards du numérique public (design système de l'état DSFR)
-- Migration complète du site vers le DSFR (Design System de l'État), avec reprise des composants, harmonisation UI et maintien des exigences d'accessibilité et de performance
+- Migration complète de code.travail.gouv.fr vers le DSFR (Design System de l'État), avec reprise des composants, harmonisation UI et maintien des exigences d'accessibilité et de performance
 - Mise en œuvre d'une accessibilité conforme au RGAA, avec une conformité atteinte à 100% (navigation clavier, lecteurs d'écran, contrastes, sémantique HTML)
 - Développement de simulateurs métiers liés au droit du travail (rupture conventionnelle, indemnité de licenciement, préavis de retraite, etc.), avec une approche TDD (Test Driven Development)
 - Écriture de tests unitaires et d'intégration avec Jest, garantissant la fiabilité des règles métier et des calculs
 - Développement de l'application SRDT en collaboration avec les Services de Renseignements en Droit du Travail, destinée à faciliter l'accès à l'information juridique
 - Intégration et expérimentation de LLMs (Large Language Models) pour l'assistance à la recherche et à la restitution d'informations juridiques, en s'appuyant exclusivement sur des sources officielles : Légifrance et Code du travail numérique
 - Travail étroit avec des experts juridiques afin de garantir la fiabilité, la traçabilité et la conformité légale des réponses générées
+- Egapro (egapro.travail.gouv.fr), où les entreprises déclarent leur index d'égalité professionnelle : évolutions et corrections, montées de version, déploiement sur Kubernetes
 
-**Compétences :** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress), CI/CD, accessibilité (RGAA), DSFR, PostgreSQL, Hasura
+**Compétences :** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress), CI/CD, accessibilité (RGAA), DSFR, PostgreSQL, Hasura, Kubernetes
 
 ---
 

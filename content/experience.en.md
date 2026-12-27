@@ -13,18 +13,19 @@ seo_title = "Experience: beta.gouv.fr, IBM, two startups | Maxime Golfier"
 
 **2021-09 – Present** | Freelance | Remote
 
-Code du travail numérique (code.travail.gouv.fr): full migration to the DSFR, RGAA accessibility taken to 100%, legal simulators built with TDD, LLM integration grounded in Légifrance.
+Code du travail numérique: full migration to the DSFR, RGAA accessibility taken to 100%, legal simulators built with TDD, LLMs grounded in Légifrance. Egapro: gender equality index of companies.
 
 - Design and implementation of front-end and back-end features in TypeScript and Next.js, respecting public digital standards (state design system DSFR)
-- Complete migration of the site to DSFR (Design System de l'État), with component recovery, UI harmonization, and maintenance of accessibility and performance requirements
+- Complete migration of code.travail.gouv.fr to DSFR (Design System de l'État), with component recovery, UI harmonization, and maintenance of accessibility and performance requirements
 - Implementation of accessibility compliant with RGAA, with 100% compliance achieved (keyboard navigation, screen readers, contrasts, HTML semantics)
 - Development of business simulators related to labor law (mutual agreement termination, severance pay, retirement notice, etc.), with a TDD (Test Driven Development) approach
 - Writing unit and integration tests with Jest, ensuring the reliability of business rules and calculations
 - Development of the SRDT application in collaboration with Labor Law Information Services, designed to facilitate access to legal information
 - Integration and experimentation of LLMs (Large Language Models) for assistance in searching and retrieving legal information, relying exclusively on official sources: Légifrance and Code du travail numérique
 - Close collaboration with legal experts to ensure the reliability, traceability, and legal compliance of generated responses
+- Egapro (egapro.travail.gouv.fr), where companies declare their gender equality index: new features and fixes, technical upgrades, deployment on Kubernetes
 
-**Skills:** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress), CI/CD, accessibility (RGAA), DSFR, PostgreSQL, Hasura
+**Skills:** TypeScript, Next.js (React), TDD (Jest), e2e testing (Cypress), CI/CD, accessibility (RGAA), DSFR, PostgreSQL, Hasura, Kubernetes
 
 ---
 

@@ -53,7 +53,7 @@ Severance pay, mutual termination, retirement notice: I build simulators where a
 
 ## Some references
 
-- **beta.gouv.fr**, since 2021: freelance full-stack developer on the [Code du travail numérique](https://code.travail.gouv.fr/)
+- **beta.gouv.fr**, since 2021: freelance full-stack developer on the [Code du travail numérique](https://code.travail.gouv.fr/) and on [Egapro](https://egapro.travail.gouv.fr/)
 - **Sinaps**, 2018 to 2022: CTO and co-founder of a social network for content creators, from the infrastructure to the roadmap
 - **IBM France**, 2017 to 2020: junior IT architect, cloud, AI and blockchain prototypes on Kubernetes
 

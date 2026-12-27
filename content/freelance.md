@@ -55,7 +55,7 @@ Indemnités de licenciement, rupture conventionnelle, préavis de retraite : je 
 
 ## Quelques références
 
-- **beta.gouv.fr**, depuis 2021 : développeur full-stack freelance sur le [Code du travail numérique](https://code.travail.gouv.fr/)
+- **beta.gouv.fr**, depuis 2021 : développeur full-stack freelance sur le [Code du travail numérique](https://code.travail.gouv.fr/) et sur [Egapro](https://egapro.travail.gouv.fr/)
 - **Sinaps**, de 2018 à 2022 : CTO et cofondateur d'un réseau social pour créateurs de contenus, de l'infrastructure à la feuille de route
 - **IBM France**, de 2017 à 2020 : architecte IT junior, prototypes cloud, IA et blockchain sur Kubernetes
 
