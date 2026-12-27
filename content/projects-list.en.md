@@ -9,7 +9,7 @@ canonical = "/projects/"
 
 A selection of my open-source projects, auto-updated from my [GitHub](https://github.com/maxgfr).
 
-**📦 124 public repos · ⭐ 360 stars**
+**📦 125 public repos · ⭐ 360 stars**
 
 ---
 
@@ -158,6 +158,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 
 - **[webslm](https://github.com/maxgfr/webslm)** — Runs small Hugging Face language models in the browser, Node or a server (Rust/WASM). · [demo](https://webslm.maxgfr.fr/)
 - **[pqbox](https://github.com/maxgfr/pqbox)** — Post-quantum encryption and signatures for Rust, Python and JS. · [demo](https://pqbox.maxgfr.fr/)
+- **[localkeep](https://github.com/maxgfr/localkeep)** — Encrypted backup and sync for web apps, on your own GitHub or S3. · [demo](https://maxgfr.github.io/localkeep/)
 - **[regressio](https://github.com/maxgfr/regressio)** — Zero-dependency TypeScript regression and stats library, with a Rust/WASM engine. · [demo](https://regressio.maxgfr.fr/)
 - **[similarities](https://github.com/maxgfr/similarities)** — Find similarities between arrays. · [npm](https://www.npmjs.com/package/similarities)
 - **[condorcet-winner](https://github.com/maxgfr/condorcet-winner)** — Condorcet voting algorithm in TypeScript. · [npm](https://www.npmjs.com/package/condorcet-winner)

@@ -5,7 +5,7 @@ title = "Projets open source"
 noindex = true
 +++
 
-Mes 124 dépôts publics, totalisant 360 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
+Mes 125 dépôts publics, totalisant 360 étoiles — [github.com/maxgfr](https://github.com/maxgfr).
 
 ### 🪄 Skills d'agent
 
@@ -145,6 +145,7 @@ Mes 124 dépôts publics, totalisant 360 étoiles — [github.com/maxgfr](https:
 - **[node-simple-context](https://github.com/maxgfr/node-simple-context)** — Contexte minimaliste pour Node, inspiré de React Context.
 - **[react-essentials-functions](https://github.com/maxgfr/react-essentials-functions)** — Hooks et composants React utiles.
 - **[ts-essentials-functions](https://github.com/maxgfr/ts-essentials-functions)** — Fonctions TypeScript essentielles, zéro-dépendance.
+- **[localkeep](https://github.com/maxgfr/localkeep)** — Sauvegarde et synchro chiffrées pour applis web, sur ton GitHub ou ton S3.
 - **[pqbox](https://github.com/maxgfr/pqbox)** — Chiffrement et signatures post-quantiques pour Rust, Python et JS.
 - **[regressio](https://github.com/maxgfr/regressio)** — Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur…
 - **[rn-simple-modal](https://github.com/maxgfr/rn-simple-modal)** — Modale React Native légère.
