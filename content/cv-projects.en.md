@@ -68,7 +68,7 @@ My 125 public repositories, totalling 360 stars — [github.com/maxgfr](https://
 
 ### 🌐 Web apps & PWAs
 
-- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Analyze CSV files with AI, in the browser.
+- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Ask AI about a CSV or Excel file, in the browser, and share the analysis.
 - **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)** — Visualize and analyze a database schema from SQL, in the browser.
 - **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)** — Find npm package versions with their release notes.
 - **[bracketeer](https://github.com/maxgfr/bracketeer)** — Tournament engine for any sport: brackets, leagues, groups, Elo. In the…

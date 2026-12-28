@@ -7,11 +7,11 @@
   "languages": [
     {
       "name": "TypeScript",
-      "count": 68
+      "count": 69
     },
     {
       "name": "JavaScript",
-      "count": 23
+      "count": 22
     },
     {
       "name": "Rust",
@@ -3048,7 +3048,7 @@
       "dexLabel": "050",
       "stars": 0,
       "forks": 0,
-      "language": "JavaScript",
+      "language": "TypeScript",
       "topics": [
         "chrome-extension",
         "focus-timer",
@@ -3068,7 +3068,7 @@
       "license": "MIT",
       "poke": {
         "type1": "rock",
-        "type2": "electric",
+        "type2": "water",
         "hp": 100,
         "level": 22,
         "rarity": "common",
@@ -5030,8 +5030,8 @@
         "en": "demo"
       },
       "desc": {
-        "fr": "Analyse des fichiers CSV par IA, dans le navigateur.",
-        "en": "Analyze CSV files with AI, in the browser."
+        "fr": "Interroge un fichier CSV ou Excel avec l'IA, dans le navigateur, et partage l'analyse.",
+        "en": "Ask AI about a CSV or Excel file, in the browser, and share the analysis."
       },
       "cat": 4,
       "dex": 82,
@@ -6345,7 +6345,7 @@
     {
       "name": "localkeep",
       "url": "https://github.com/maxgfr/localkeep",
-      "home": "https://maxgfr.github.io/localkeep/",
+      "home": "https://localkeep.maxgfr.fr/",
       "homeLabel": {
         "fr": "démo",
         "en": "demo"
@@ -6362,9 +6362,12 @@
       "language": "TypeScript",
       "topics": [
         "backup",
+        "codeberg",
         "encryption",
         "end-to-end-encryption",
         "github",
+        "gitlab",
+        "google-drive",
         "indexeddb",
         "local-first",
         "localstorage",
@@ -6373,7 +6376,8 @@
         "s3",
         "sync",
         "typescript",
-        "web-component"
+        "web-component",
+        "webdav"
       ],
       "created": "2026-12",
       "pushed": "2026-12",
@@ -6381,8 +6385,8 @@
       "poke": {
         "type1": "dark",
         "type2": "water",
-        "hp": 100,
-        "level": 18,
+        "hp": 120,
+        "level": 22,
         "rarity": "common",
         "weakness": "fighting",
         "moves": [
@@ -6391,8 +6395,8 @@
             "dmg": 60
           },
           {
-            "name": "localstorage",
-            "dmg": 60
+            "name": "codeberg",
+            "dmg": 50
           }
         ],
         "sprite": [

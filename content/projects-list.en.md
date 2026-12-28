@@ -116,7 +116,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 - **[pixvault](https://github.com/maxgfr/pixvault)** — Photo toolbox that never uploads your photos, with on-device AI. · [demo](https://pixvault.maxgfr.fr/)
 - **[verbatim](https://github.com/maxgfr/verbatim)** — Transcribe and edit audio and video in the browser, nothing uploaded. · [demo](https://verbatim.maxgfr.fr/)
 - **[sealoffice](https://github.com/maxgfr/sealoffice)** — Encrypted Word, Excel and PowerPoint editor in the browser. · [demo](https://sealoffice.maxgfr.fr/)
-- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Analyze CSV files with AI, in the browser. · [demo](https://csv-ai-analyzer.maxgfr.fr/)
+- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)** — Ask AI about a CSV or Excel file, in the browser, and share the analysis. · [demo](https://csv-ai-analyzer.maxgfr.fr/)
 - **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)** — Visualize and analyze a database schema from SQL, in the browser. · [demo](https://db-schema-viewer.maxgfr.fr/)
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)** — Rental property ROI calculator. · [demo](https://real-estate-calculator.maxgfr.fr/)
 - **[genpass](https://github.com/maxgfr/genpass)** — Password generator and encrypted vault that works offline. · [demo](https://genpass.maxgfr.fr/)
@@ -158,7 +158,7 @@ A selection of my open-source projects, auto-updated from my [GitHub](https://gi
 
 - **[webslm](https://github.com/maxgfr/webslm)** — Runs small Hugging Face language models in the browser, Node or a server (Rust/WASM). · [demo](https://webslm.maxgfr.fr/)
 - **[pqbox](https://github.com/maxgfr/pqbox)** — Post-quantum encryption and signatures for Rust, Python and JS. · [demo](https://pqbox.maxgfr.fr/)
-- **[localkeep](https://github.com/maxgfr/localkeep)** — Encrypted backup and sync for web apps, on your own GitHub or S3. · [demo](https://maxgfr.github.io/localkeep/)
+- **[localkeep](https://github.com/maxgfr/localkeep)** — Encrypted backup and sync for web apps, on your own GitHub or S3. · [demo](https://localkeep.maxgfr.fr/)
 - **[regressio](https://github.com/maxgfr/regressio)** — Zero-dependency TypeScript regression and stats library, with a Rust/WASM engine. · [demo](https://regressio.maxgfr.fr/)
 - **[similarities](https://github.com/maxgfr/similarities)** — Find similarities between arrays. · [npm](https://www.npmjs.com/package/similarities)
 - **[condorcet-winner](https://github.com/maxgfr/condorcet-winner)** — Condorcet voting algorithm in TypeScript. · [npm](https://www.npmjs.com/package/condorcet-winner)
