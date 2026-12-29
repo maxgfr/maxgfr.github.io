@@ -2,7 +2,7 @@
   "generated": "2026-12",
   "totals": {
     "repos": 125,
-    "stars": 360
+    "stars": 361
   },
   "languages": [
     {
@@ -1234,8 +1234,11 @@
     {
       "name": "conforme",
       "url": "https://github.com/maxgfr/conforme",
-      "home": null,
-      "homeLabel": null,
+      "home": "https://conforme.maxgfr.fr/",
+      "homeLabel": {
+        "fr": "démo",
+        "en": "demo"
+      },
       "desc": {
         "fr": "Synchronise ta config d'IA de code entre Claude Code, Cursor et d'autres (Rust).",
         "en": "Syncs your AI coding config across Claude Code, Cursor and more (Rust)."
@@ -2383,8 +2386,11 @@
     {
       "name": "package-checker.sh",
       "url": "https://github.com/maxgfr/package-checker.sh",
-      "home": null,
-      "homeLabel": null,
+      "home": "https://package-checker.maxgfr.fr/",
+      "homeLabel": {
+        "fr": "démo",
+        "en": "demo"
+      },
       "desc": {
         "fr": "Scanne les projets JS à la recherche de paquets npm vulnérables.",
         "en": "Scans JS projects for vulnerable npm packages."
@@ -2856,7 +2862,7 @@
       "cat": 3,
       "dex": 47,
       "dexLabel": "047",
-      "stars": 2,
+      "stars": 3,
       "forks": 1,
       "language": "HTML",
       "topics": [
@@ -2878,18 +2884,18 @@
       "poke": {
         "type1": "ghost",
         "type2": "ground",
-        "hp": 120,
-        "level": 63,
+        "hp": 130,
+        "level": 64,
         "rarity": "uncommon",
         "weakness": "dark",
         "moves": [
           {
             "name": "browser automation",
-            "dmg": 50
+            "dmg": 60
           },
           {
             "name": "leboncoin",
-            "dmg": 80
+            "dmg": 90
           }
         ],
         "sprite": [
@@ -6034,10 +6040,10 @@
     {
       "name": "binance-historical",
       "url": "https://github.com/maxgfr/binance-historical",
-      "home": "https://www.npmjs.com/package/binance-historical",
+      "home": "https://binance-historical.maxgfr.fr/",
       "homeLabel": {
-        "fr": "npm",
-        "en": "npm"
+        "fr": "démo",
+        "en": "demo"
       },
       "desc": {
         "fr": "Récupère les bougies historiques depuis l'API Binance.",

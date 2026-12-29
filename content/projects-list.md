@@ -9,7 +9,7 @@ canonical = "/projects/"
 
 Une sélection de mes projets open source, mise à jour automatiquement depuis mon [GitHub](https://github.com/maxgfr).
 
-**📦 125 dépôts publics · ⭐ 360 étoiles**
+**📦 125 dépôts publics · ⭐ 361 étoiles**
 
 ---
 
@@ -39,7 +39,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[nuee](https://github.com/maxgfr/nuee)** — Transforme les appareils d'un groupe de confiance en cloud privé et éphémère, à partir d'un lien. · [démo](https://nuee.maxgfr.fr/)
 - **[codeindex](https://github.com/maxgfr/codeindex)** — Indexeur de dépôt zéro-dépendance : symboles, imports et graphe de liens, en CLI et serveur MCP. · [démo](https://codeindex.maxgfr.fr/)
 - **[webindex](https://github.com/maxgfr/webindex)** — Transforme une URL, un document ou une vidéo en texte propre et citable, en CLI et serveur MCP.
-- **[conforme](https://github.com/maxgfr/conforme)** — Synchronise ta config d'IA de code entre Claude Code, Cursor et d'autres (Rust).
+- **[conforme](https://github.com/maxgfr/conforme)** — Synchronise ta config d'IA de code entre Claude Code, Cursor et d'autres (Rust). · [démo](https://conforme.maxgfr.fr/)
 - **[secretgate](https://github.com/maxgfr/secretgate)** — Pare-feu local qui masque tes secrets aux agents de code avant qu'ils n'atteignent le LLM.
 - **[scopelet](https://github.com/maxgfr/scopelet)** — Skill avec CLI Rust qui filtre les données en local avant de les envoyer au modèle (Codex, Claude Code). · [démo](https://scopelet.maxgfr.fr/)
 - **[sift](https://github.com/maxgfr/sift)** — Dit quelle quantization d'un LLM tient sur ta machine et à quelle vitesse, avant téléchargement (Rust).
@@ -68,7 +68,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[subtool](https://github.com/maxgfr/subtool)** — CLI tout-en-un pour les sous-titres : télécharger, traduire, convertir, synchroniser et plus.
 - **[snatch](https://github.com/maxgfr/snatch)** — Téléchargeur de vidéos : yt-dlp d'abord, extraction navigateur pour les sites récalcitrants.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Script Bash qui surveille API et sites web et prévient en cas de changement.
-- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scanne les projets JS à la recherche de paquets npm vulnérables.
+- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scanne les projets JS à la recherche de paquets npm vulnérables. · [démo](https://package-checker.maxgfr.fr/)
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des forks, etc.
 - **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost dans le terminal : tout marquer comme lu, nettoyer, envoyer et exporter.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.
@@ -148,7 +148,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 ## 📈 Trading & finance
 
 - **[crible](https://github.com/maxgfr/crible)** — Screener d'actions auto-hébergé aux scores transparents, sans clé d'API. · [démo](https://crible.maxgfr.fr/)
-- **[binance-historical](https://github.com/maxgfr/binance-historical)** — Récupère les bougies historiques depuis l'API Binance. · [npm](https://www.npmjs.com/package/binance-historical)
+- **[binance-historical](https://github.com/maxgfr/binance-historical)** — Récupère les bougies historiques depuis l'API Binance. · [démo](https://binance-historical.maxgfr.fr/)
 - **[ai-strategy-backtester](https://github.com/maxgfr/ai-strategy-backtester)** — Décris une stratégie crypto en langage naturel et backteste-la.
 - **[supertrend](https://github.com/maxgfr/supertrend)** — Implémentation de l'indicateur SuperTrend. · [npm](https://www.npmjs.com/package/supertrend)
 
