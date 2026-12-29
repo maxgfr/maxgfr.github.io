@@ -68,7 +68,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[subtool](https://github.com/maxgfr/subtool)** — CLI tout-en-un pour les sous-titres : télécharger, traduire, convertir, synchroniser et plus.
 - **[snatch](https://github.com/maxgfr/snatch)** — Téléchargeur de vidéos : yt-dlp d'abord, extraction navigateur pour les sites récalcitrants.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Script Bash qui surveille API et sites web et prévient en cas de changement.
-- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scanne les projets JS à la recherche de paquets npm vulnérables. · [démo](https://package-checker.maxgfr.fr/)
+- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Script Bash qui trouve les dépendances vulnérables de 12 écosystèmes, hors ligne. · [démo](https://package-checker.maxgfr.fr/)
 - **[github-helpers](https://github.com/maxgfr/github-helpers)** — Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des forks, etc.
 - **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)** — Mattermost dans le terminal : tout marquer comme lu, nettoyer, envoyer et exporter.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)** — Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.

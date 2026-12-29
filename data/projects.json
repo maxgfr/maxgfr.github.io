@@ -2392,8 +2392,8 @@
         "en": "demo"
       },
       "desc": {
-        "fr": "Scanne les projets JS à la recherche de paquets npm vulnérables.",
-        "en": "Scans JS projects for vulnerable npm packages."
+        "fr": "Script Bash qui trouve les dépendances vulnérables de 12 écosystèmes, hors ligne.",
+        "en": "Bash script that finds vulnerable dependencies in 12 ecosystems, offline."
       },
       "cat": 3,
       "dex": 39,
@@ -2430,7 +2430,7 @@
         "type1": "dark",
         "type2": "steel",
         "hp": 180,
-        "level": 40,
+        "level": 43,
         "rarity": "uncommon",
         "weakness": "fighting",
         "moves": [

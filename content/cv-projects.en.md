@@ -53,7 +53,7 @@ My 125 public repositories, totalling 361 stars — [github.com/maxgfr](https://
 - **[brutifi](https://github.com/maxgfr/brutifi)** — WiFi security testing tool in Rust, for learning and authorized audits.
 - **[andro](https://github.com/maxgfr/andro)** — Run Android apps from the macOS terminal on a disposable emulator (Rust).
 - **[manga-anim](https://github.com/maxgfr/manga-anim)** — Turns manga pages into narrated videos, locally on Apple Silicon (Rust).
-- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Scans JS projects for vulnerable npm packages.
+- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)** — Bash script that finds vulnerable dependencies in 12 ecosystems, offline.
 - **[leboncoin-cdp](https://github.com/maxgfr/leboncoin-cdp)** — Publish and manage your Leboncoin listings from markdown, without bot…
 - **[subtool](https://github.com/maxgfr/subtool)** — All-in-one subtitle CLI: download, translate, convert, sync and more.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)** — Bash script that watches APIs and websites and notifies you on changes.
