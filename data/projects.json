@@ -1299,8 +1299,11 @@
     {
       "name": "secretgate",
       "url": "https://github.com/maxgfr/secretgate",
-      "home": null,
-      "homeLabel": null,
+      "home": "https://secretgate.maxgfr.fr",
+      "homeLabel": {
+        "fr": "démo",
+        "en": "demo"
+      },
       "desc": {
         "fr": "Pare-feu local qui masque tes secrets aux agents de code avant qu'ils n'atteignent le LLM.",
         "en": "Local firewall that hides your secrets from coding agents before they reach the LLM."
@@ -5996,7 +5999,7 @@
       "dex": 98,
       "dexLabel": "098",
       "stars": 13,
-      "forks": 0,
+      "forks": 1,
       "language": "Python",
       "topics": [
         "duckdb",
@@ -6016,8 +6019,8 @@
       "poke": {
         "type1": "ground",
         "type2": "grass",
-        "hp": 210,
-        "level": 38,
+        "hp": 220,
+        "level": 40,
         "rarity": "rare",
         "weakness": "water",
         "moves": [

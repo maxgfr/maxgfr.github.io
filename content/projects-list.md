@@ -40,7 +40,7 @@ Une sélection de mes projets open source, mise à jour automatiquement depuis m
 - **[codeindex](https://github.com/maxgfr/codeindex)** — Indexeur de dépôt zéro-dépendance : symboles, imports et graphe de liens, en CLI et serveur MCP. · [démo](https://codeindex.maxgfr.fr/)
 - **[webindex](https://github.com/maxgfr/webindex)** — Transforme une URL, un document ou une vidéo en texte propre et citable, en CLI et serveur MCP.
 - **[conforme](https://github.com/maxgfr/conforme)** — Synchronise ta config d'IA de code entre Claude Code, Cursor et d'autres (Rust). · [démo](https://conforme.maxgfr.fr/)
-- **[secretgate](https://github.com/maxgfr/secretgate)** — Pare-feu local qui masque tes secrets aux agents de code avant qu'ils n'atteignent le LLM.
+- **[secretgate](https://github.com/maxgfr/secretgate)** — Pare-feu local qui masque tes secrets aux agents de code avant qu'ils n'atteignent le LLM. · [démo](https://secretgate.maxgfr.fr)
 - **[scopelet](https://github.com/maxgfr/scopelet)** — Skill avec CLI Rust qui filtre les données en local avant de les envoyer au modèle (Codex, Claude Code). · [démo](https://scopelet.maxgfr.fr/)
 - **[sift](https://github.com/maxgfr/sift)** — Dit quelle quantization d'un LLM tient sur ta machine et à quelle vitesse, avant téléchargement (Rust).
 - **[claudfeine](https://github.com/maxgfr/claudfeine)** — Garde la machine éveillée pendant une session Claude Code ou Codex.
